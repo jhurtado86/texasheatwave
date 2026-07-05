@@ -24,7 +24,15 @@ const MIME = {
 };
 
 http.createServer((req, res) => {
-  let filePath = path.join(__dirname, req.url === '/' ? 'index.html' : req.url);
+  // Strip query string / hash, then resolve directory paths to their index.html
+  // so localhost matches Vercel's directory-index behavior (/about/ -> about/index.html).
+  const urlPath = req.url.split('?')[0].split('#')[0];
+  let filePath = path.join(__dirname, urlPath === '/' ? 'index.html' : urlPath);
+  try {
+    if (fs.statSync(filePath).isDirectory()) {
+      filePath = path.join(filePath, 'index.html');
+    }
+  } catch { /* non-existent path falls through to the 404 in fs.stat below */ }
   const ext = path.extname(filePath).toLowerCase();
   const contentType = MIME[ext] || 'application/octet-stream';
 
