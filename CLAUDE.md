@@ -1,100 +1,239 @@
-# CLAUDE.md — Nexor AI Website Template
+# CLAUDE.md — Texas Heatwave AC and Heating
 
-## What This Is
+> Client build, populated from the intake handover (July 4, 2026) on the Nexor template
+> skeleton. This file is the SINGLE SOURCE OF TRUTH for Claude Code. Claude Code reads ONLY
+> this file + `SEO-CONTENT-PROMPT.md` — it does NOT read WORKFLOW.md or the SOP. Every builder
+> rule therefore lives here. `[NEEDS INPUT]` = confirm with client, never invent. Items flagged
+> `[NEEDS INPUT]` are not build blockers unless called out under Blockers.
 
-This is the **Nexor AI** website template: a generic, brandless **home‑services business** site
-built to be customized per client. Every page ships with neutral placeholder content
-(`Your Business Name`, `Service One`–`Service Six`, `[City]`, `[Region]`, `(555) 000-0000`,
-`hello@yourbusiness.com`) and a neutral placeholder color system. When onboarding a real client,
-swap the placeholders for that client's real business identity, services, service area, colors,
-logo, photos, and copy — but **keep the structure, section rhythm, nav pattern, dark sections,
-footer layout, and design system intact**.
+## ⚠ READ FIRST — THIS IS A TWO-LOCATION BUILD (differs from the template)
 
-> Treat the placeholder tokens as fill‑in‑the‑blank fields. Do not invent client facts; ask the
-> operator or leave the placeholder until real content is provided.
+The Nexor template assumes **one physical location + six `/areas/` city pages**. This client is
+**one unified brand with TWO physical locations** (Harlingen, TX and Houston, TX). Wherever the
+template assumes a single NAP, a single homepage LocalBusiness, or an `/areas/` city tree, that
+assumption changes. Deviations are flagged inline below as **⚠ TWO-LOCATION DEVIATION**. Headline:
 
-### Placeholder token reference
+- **Root homepage (`/`) is brand-level and carries NO single NAP** — no LocalBusiness with one
+  street address.
+- **Two location hub pages** (`/harlingen/`, `/houston/`), each a full mini-homepage with its
+  OWN LocalBusiness schema, OWN NAP block, OWN embedded map, and OWN GMB "website" field.
+- **Satellite city pages live at flat root-level slugs** (`/katy/`, not `/areas/katy.html`), each
+  referencing its HUB's LocalBusiness `@id`, not the root.
 
-| Token | Meaning |
-| --- | --- |
-| `Your Business Name` | The client's business name (wordmark + everywhere) |
-| `Service One` … `Service Six` | The six core services (one dedicated page each) |
-| `service-one.html` … `service-six.html` | Service page filenames under `/services/` |
-| `[City]` | Primary city / physical-location city |
-| `[City 2]` … `[City 6]` | Additional service-area cities, in priority order |
-| `city-one.html` … `city-six.html` | City page filenames under `/areas/` |
-| `[Region]` | The broader region the business serves |
-| `(555) 000-0000` / `tel:+15550000000` | Phone (display / link) |
-| `hello@yourbusiness.com` | Contact email |
-| `yourbusiness.com` | Canonical domain (used in canonical/OG URLs + sitemap) |
+### FIRST ACTION IN CLAUDE CODE (before any build, no edits)
+Recon completed July 4, 2026. Confirmed truth of the cloned repo:
+- **Repo:** `jhurtado86/texasheatwave` (dedicated client repo, not nexor-template). Clean tree
+  on `main`. `serve.mjs` + `screenshot.mjs` present in root.
+- **Template ships FLAT `.html` files:** `index.html`, `about.html`, `thank-you.html`,
+  `services/service-one.html … service-six.html`, `areas/city-one.html … city-six.html`,
+  `robots.txt`, `sitemap.xml`. No `contact.html` (correct).
+- **DECISION (locked): convert to DIRECTORY-STYLE URLs** to match the locked architecture —
+  every page becomes `folder/index.html` served at a trailing-slash URL (`/harlingen/`,
+  `/services/ac-repair/`, `/san-benito/`). Vercel serves directory `index.html` natively.
+  This is a one-time mechanical restructure of the flat template files, done as its own step
+  BEFORE page content work. Patch `serve.mjs` if needed so localhost preview resolves
+  directory URLs the same way (preview must match production).
+- **⚠ STALE AUTO-GLASS SEED:** this template was seeded from the OptiGlass (auto-glass) build.
+  `brand_assets/work/` holds McAllen windshield/headlight photos and the hero/CTA backgrounds
+  are auto-glass. Juan is removing the hero/CTA images and the `work/` folder. Before building
+  on any template page, GREP the `.html` bodies for `windshield|glass|OptiGlass|McAllen|auto`
+  and report any auto-glass copy still in page content — do not assume the HTML is
+  brand-neutral just because the tokens are generic.
+- **Logo:** `IMG_0405.png` is NOT in the repo yet (deferred). Palette extraction is on hold
+  until the logo lands. Until then, use the styled-text wordmark and the approximate palette
+  below — do NOT hardcode final hex from the approximations; flag the homepage's color
+  application as provisional pending logo extraction.
 
-### Placeholder color system (swap per client)
+Reconcile the real tree to the Site Architecture below during the restructure step, then record
+any remaining discrepancy here before writing page content.
 
-Defined once via CSS custom properties / Tailwind config and reused everywhere. Neutral by design
-so a client palette drops in cleanly:
+## Business Identity
 
-- **Neutral dark** `#1A1A2E` — dark backgrounds, dark sections, footer, structural surfaces.
-- **Accent** `#E63946` — CTAs, highlights, accent text/icons. This is the single "pop" color and
-  the easiest thing to rebrand: change the accent token and the site re-skins.
-- Whites for body backgrounds, neutral grays for muted text.
+- **Business name — LOCKED (July 4, 2026). Client is NOT editing GMB, so names are handled
+  per-surface:**
+  - **Brand canonical (human-facing chrome): "Texas Heatwave AC and Heating"** — root wordmark,
+    every `<title>` brand suffix, `og:site_name`, footer, and the root `Organization` schema
+    `name`. Matches the domain and the Houston GMB. Uses **"and," not "&"** — never `&` in a
+    machine-readable `name` (a logo may style an ampersand visually only).
+  - **Per-location NAP + LocalBusiness `name` = each location's OWN GMB string (mirror exactly),
+    because the two GMB listings differ and we are not changing them:**
+    - `/harlingen/` NAP block + `HVACBusiness` `name` → **"Texas HeatWave A/C and Heating"**
+    - `/houston/`  NAP block + `HVACBusiness` `name` → **"Texas Heatwave AC and Heating"**
+  - **⚠ INTENTIONAL — do NOT "normalize" this in any audit/cleanup pass.** The Harlingen page
+    will legitimately show its structured NAP/schema name ("...HeatWave A/C...") differently from
+    its human-facing title suffix (brand canonical). Deliberate citation matching, not a typo.
+    Pre-launch audit checks each location's NAP against ITS OWN GMB, not against each other.
+  - Repo slug "Texas Heatwave" is a slug only, never used in copy.
+- **Industry / trade:** HVAC — residential and commercial
+- **Owner:** Miguel Ajpacaja (confirmed). Do not infer additional owners/roles from social.
+- **Staff / other family / team:** [NEEDS INPUT — names + roles, confirmed in writing]
+- **Relationship claims:** "Family-owned and operated" confirmed and safe as a tone signal.
+  "Husband-and-wife," "couple," or any specific relationship claim PROHIBITED without written
+  confirmation.
+- **Supplier / franchise / dealer relationship:** [NEEDS INPUT — none stated]
+- **Founded year:** 2023 (confirmed). Pre-founding experience: "Over 10 years of industry
+  experience" (confirmed) — never phrase as "since [year]" or as a founding date.
+- **Licenses / certifications:** TDLR **TACLA 132429E** (Texas A/C & refrigeration contractor).
+  "Certified by the state of Texas" usable WITH the license number.
+- **Insured:** confirmed. "Fully licensed and insured" — use freely.
+- **Official tagline:** [NEEDS INPUT — none confirmed]
+- **Review / reputation status:** [NEEDS INPUT] — no review widgets, ratings, counts, or
+  `aggregateRating` schema until confirmed and actually displayed.
 
-Do not reintroduce a hardcoded brand palette until the client's real colors are confirmed. When
-they are, update the CSS custom properties + Tailwind `theme.extend.colors` first, then sweep any
-remaining inline color literals.
+### Locations (two)
 
-### Integration placeholders (wire up per client)
+**HARLINGEN**
+- GMB listing name = **NAP/schema name for this page**: "Texas HeatWave A/C and Heating"
+  (mirror exactly; do not normalize to the brand canonical).
+- Address: 3713 Fugaz Dr, Harlingen, TX 78550
+- Phone (display): (956) 536-8353 — `tel:+19565368353`
+- GMB "website" field → `https://www.texasheatwaveac.com/harlingen/`
 
-The template ships with clearly-marked placeholder comments where third‑party embeds go. Replace
-the comment with the client's real embed when available:
+**HOUSTON**
+- GMB listing name = **NAP/schema name for this page**: "Texas Heatwave AC and Heating"
+  (equals the brand canonical).
+- Address: 18603 Oak Breeze Dr, Houston, TX 77084
+- Phone (display): (832) 455-0157 — `tel:+18324550157`
+- GMB "website" field → `https://www.texasheatwaveac.com/houston/`
 
-- `<!-- GHL CONTACT FORM EMBED GOES HERE -->`
-- `<!-- GHL CHAT WIDGET SCRIPT GOES HERE -->`
-- `<!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->`
-- `<!-- GHL REVIEW WIDGET EMBED GOES HERE -->`
-- `<!-- GOOGLE MAPS EMBED GOES HERE -->`
-- Social share image: `brand_assets/og-image.jpg` (1200×630) — create before launch.
+**SHARED ACROSS BOTH**
+- Email: texasheatwaveac@gmail.com
+- Hours: Monday–Saturday 8:00 AM – 6:00 PM; Sunday closed (both locations)
 
-## Business Identity (per client)
+> **Canonical display-phone rule (⚠ TWO-LOCATION VARIANT):** there is no single site-wide phone.
+> Each number is canonical to its own location. On brand-level pages (root, service pages, About)
+> show BOTH numbers with a clear location label, or route through the location switcher — never
+> show one location's number as the brand default. Phone appears in three verified places PER
+> LOCATION where that location is the subject: E.164 `tel:` href, JSON-LD `telephone`, meta/OG
+> description.
 
-Fill every field from the onboarding form. Leave [NEEDS INPUT] for anything
-not yet confirmed — never invent or infer.
+## Canonical Host (LOCKED — non-negotiable)
 
-- Business name: [NEEDS INPUT]
-- Industry / trade: [NEEDS INPUT]
-- Owner: [NEEDS INPUT — confirm directly with client, do not infer from
-  social posts or social media frequency]
-- Staff / team on lot or in office: [NEEDS INPUT — names + roles. Confirm
-  whether each person is an owner or staff member. Do NOT assume ownership
-  from how often someone appears in social posts.]
-- Relationship claims (e.g. "husband-and-wife team"): PROHIBITED unless
-  the client explicitly confirms in writing. "Family-run" and "locally
-  owned" are acceptable tone signals without implying specific structure.
-  Do not use "couple," "husband and wife," or any relationship claim
-  without explicit written confirmation.
-- Supplier / franchise / dealer relationship: [NEEDS INPUT]
-- Physical address (or "service-area only — no public address"): [NEEDS INPUT]
-- Phone: [NEEDS INPUT] — display format + E.164 tel: href
-- Email: [NEEDS INPUT]
-- Domain: [NEEDS INPUT]
-- Founded year: [NEEDS INPUT]
-- Licenses / certifications: [NEEDS INPUT]
-- Official tagline: [NEEDS INPUT]
-- Review / reputation status: [NEEDS INPUT — do not add widgets until
-  confirmed]
+- Canonical host: `https://www.texasheatwaveac.com` (www).
+- Non-www (`texasheatwaveac.com`) → **301 permanent redirect** to www.
+- EVERY absolute URL — canonical, `og:url`, twitter, JSON-LD `url`/`@id`/`BreadcrumbList`,
+  `sitemap.xml`, `robots.txt` — uses `www.texasheatwaveac.com`, no exceptions. Internal links
+  root-relative.
+- Set `www.texasheatwaveac.com` as **Primary in Vercel on day one**, not at launch. Code and
+  Vercel agree from the first deploy.
+- Audit before launch: diff canonicals vs sitemap `<loc>` vs `og:url` → must return empty. Domain
+  string matches the registered domain. No localhost/staging URL survives in any absolute field.
 
-## Site Architecture
+## Brand Palette (verify hex from logo on build day)
 
-- Homepage (`index.html`)
-- About (`about.html`)
-- Contact / Thank You (`thank-you.html` — `noindex, nofollow`)
-- 6 service pages at `/services/service-[one..six].html`
-- 6 city pages at `/areas/city-[one..six].html`
+Derived from the client logo `IMG_0405.png`. Approximations below — **Claude Code must extract
+exact hex from the logo via Python on build day (white-balance sanity check) before hardcoding.**
+
+- **Primary — deep navy blue** `~#1B3A6B` — dominant UI: nav, dark sections, footer, headings on
+  light.
+- **Accent — orange-gold** `~#E8821A` — the single "pop": CTAs, highlights, hero accent, icons.
+  Needs an **on-light contrast fallback** — as small text/dividers on white it goes low-contrast;
+  fall back to primary navy or a darkened accent. As fill / text-on-dark it's fine.
+- **Semantic red** `~#C41230` — **emergency/urgency ONLY** (Emergency HVAC page, same-day/24-hr
+  badges). Never decorative, never a default primary.
+- **Neutrals:** white/silver on dark; near-black `#1A1A1A` body text; neutral grays muted text.
+
+Tokens live once in `:root` + Tailwind `theme.extend.colors`, referenced everywhere — never
+per-page hardcoded hexes. One canonical dark-section background token. If the template ships a
+deprecated-alias block, remap old names onto these values rather than editing every selector.
+
+## Site Architecture (LOCKED)
+
+> **⚠ TWO-LOCATION DEVIATION throughout.** Directory-style trailing-slash URLs — LOCKED (see
+> First Action). Each page is a `folder/index.html`. The template ships FLAT `.html` files, so a
+> dedicated restructure step converts them into these folders BEFORE any content work. Mapping:
+>
+> | Template file (current, flat) | Becomes |
+> |---|---|
+> | `index.html` | `/` (stays root `index.html`) |
+> | `about.html` | `/about/index.html` |
+> | `thank-you.html` | `/thank-you/index.html` |
+> | *(net-new — no template file)* | `/harlingen/index.html` |
+> | *(net-new — no template file)* | `/houston/index.html` |
+> | `services/service-one.html` … `service-six.html` | the 6 `/services/<slug>/index.html` |
+> | `areas/city-one.html` … `city-six.html` | 6 of the 7 satellites `/<slug>/index.html` |
+> | *(net-new — 7th satellite)* | `/the-woodlands/index.html` |
+>
+> The two location hubs are net-new (single-location template has no equivalent). After migrating
+> content, DELETE the empty `services/` and `areas/` flat files — leave no
+> `service-one.html`/`city-one.html` orphans (grep gate). Patch `serve.mjs` if needed so
+> localhost resolves directory URLs the same as Vercel (preview must match production).
+
+```
+/                                   Root brand homepage — brand-level, NO single NAP
+/harlingen/                         Location hub — full mini-homepage, own LocalBusiness/NAP/map/GMB
+/houston/                           Location hub — full mini-homepage, own LocalBusiness/NAP/map/GMB
+
+/services/ac-repair/                Service (shared / brand-wide, v1)
+/services/ac-installation-replacement/
+/services/heating-repair-installation/
+/services/hvac-maintenance-tune-ups/
+/services/emergency-hvac-service/
+/services/indoor-air-quality/       (thermostats + smart thermostats fold in here)
+
+  Harlingen-cluster satellites (flat root-level slugs):
+/san-benito/   /weslaco/   /brownsville/
+
+  Houston-cluster satellites (flat root-level slugs):
+/katy/   /cypress/   /spring/   /the-woodlands/
+
+/about/                             Brand-level About
+/thank-you/                         noindex,nofollow — excluded from sitemap, disallowed in robots.txt
+```
+
+- 6 service pages, shared/brand-wide for v1 (both metros in body). Per-city forks DEFERRED to v2.
+- 7 satellite city pages, split 3 (Harlingen) / 4 (Houston).
+- Root homepage brand-level only — no PostalAddress, no single location's phone as "the" number.
+
+### Navigation
+- **Locations switcher** in nav showing **Harlingen** and **Houston** ONLY. Satellites never in nav.
+- Services nav surfaces the six service pages.
+- Each location hub has its own **"Areas We Serve"** section linking DOWN to that hub's satellites.
+  Each satellite links back UP to its hub.
+- Footer carries the full areas list for BOTH clusters on every page.
+- **⚠ Mark the Locations switcher and each hub's "Areas We Serve" block as SHARED ZONES** — never
+  modified during a satellite clone-and-localize pass.
+
+## Services
+
+**Six dedicated service pages (v1):** AC Repair · AC Installation & Replacement · Heating Repair &
+Installation · HVAC Maintenance & Tune-Ups · Emergency HVAC Service · Indoor Air Quality.
+
+**Full confirmed service list (surface in copy / offer catalog):** AC repair · AC installation &
+replacement · heating repair & installation · preventive HVAC maintenance · seasonal tune-ups ·
+emergency HVAC · indoor air quality · air purifier & UV light install (**Reme Halo confirmed
+active**) · air filter & media cabinet install · thermostat & smart-thermostat upgrades (**folds
+under the Indoor Air Quality page**, no dedicated page).
+
+> **Template sections to DELETE / omit for this client**
+> - **Attic insulation** — scraped but NOT client-confirmed. Do not include anywhere.
+> - **Insurance & Financing carrier-logo module** (template home-services artifact) — no confirmed
+>   financing program. Remove unless confirmed. Never invent carriers or terms.
+
+## Locked Language (do not drift in any copy pass)
+
+- **Guarantee:** "100% satisfaction guarantee." **30 days labor on small repairs.** Manufacturer
+  warranty available on certain parts — **customer must ask if they qualify** (no blanket
+  parts-warranty claim).
+- **Tune-up promo:** "2 Performance Tune-Ups per Year — $99." CONFIRMED ACTIVE. Place ONLY inside a
+  `<!-- PROMO-START -->` / `<!-- PROMO-END -->` comment zone so it rotates without touching
+  permanent copy. The $99 figure is allowed only inside that zone.
+- **Mission voice:** reliable, affordable, friendly, honest, respectful; fast turnaround;
+  community-focused; residential and commercial.
+- **Owner bio (About):** Miguel came up through the HVAC trade, learned hands-on, founded Texas
+  Heatwave in 2023 to build a company reflecting his values. First-person voice OK on About.
+- **Confirmed claims — use freely:** "Fully licensed and insured" · "Family-owned and operated" ·
+  "Over 10 years of industry experience" · "Certified by the state of Texas" (with TDLR TACLA
+  132429E).
+- **Frozen / prohibited until written confirmation:** specific relationship claims; additional
+  owner/staff names; any financing APR/rate/monthly figure; any review counts/ratings; experience
+  framed as "since [year]."
 
 ## Always Do First
 
-Invoke the **frontend-design** skill before writing any frontend code, if available in the
-current environment. (Note: this skill may not be installed in Claude Code's environment —
-proceed without it if unavailable.)
+Invoke the **frontend-design** skill before writing any frontend code, if available in the current
+environment. (Note: this skill may not be installed in Claude Code's environment — proceed without
+it if unavailable; do not block on it.)
 
 ## Content Writing Methodology
 
@@ -104,139 +243,179 @@ writing mission, all optimization guidelines (Google Algorithm + AI Systems), th
 approach, content structure, language guidelines, quality signals, and the Words to Avoid list. The
 Local SEO Requirements below govern TECHNICAL implementation and work in tandem. If wording/content
 approach ever conflicts, `SEO-CONTENT-PROMPT.md` takes precedence.
+> Verify `SEO-CONTENT-PROMPT.md` is present in project knowledge / repo before a copy session — it
+> was NOT in the on-disk project mirror at intake.
 
 ## Local SEO Requirements (technical)
 
-This is a local service business template — local SEO is the primary lead driver once customized.
+This is a local service business — local SEO is the primary lead driver.
 
 ### Per-page metadata (every page)
-- Unique `<title>` under 60 chars: `"[Page Topic] | Your Business Name in [City]"`
-- Unique `<meta name="description">` under 160 chars: include a service, a city, and a CTA with phone
-- `<meta name="keywords">` with relevant local terms (service + city combinations)
-- `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">`
-- `<link rel="canonical">` pointing to that page's own URL
-- `<html lang="en">` and a proper viewport meta
+- Unique `<title>` under 60 chars (see patterns below).
+- Unique `<meta name="description">` under 160 chars: a service, a city, and a CTA with phone.
+- `<meta name="keywords">` with local service+city terms.
+- `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">` (except thank-you).
+- `<link rel="canonical">` to that page's own www URL.
+- `<html lang="en">` and a proper viewport meta.
 
 ### Open Graph + Twitter (every page)
-- `og:title`, `og:description`, `og:url`, `og:type`, `og:image`, `og:locale`, `og:site_name`
-- `twitter:card` (summary_large_image), `twitter:title`, `twitter:description`, `twitter:image`
-- `og:image` / `twitter:image` → 1200×630 social share image (flag if not yet created)
+- `og:title`, `og:description`, `og:url` (www), `og:type`, `og:image`, `og:locale`, `og:site_name`.
+- `twitter:card` (summary_large_image), `twitter:title`, `twitter:description`, `twitter:image`.
+- `og:image` / `twitter:image` → 1200×630 (`brand_assets/og-image.jpg`) — flag: not yet created.
 
 ### Structured Data (JSON-LD)
-- Homepage: `LocalBusiness` schema. Include `name`, `telephone`, `email`, `priceRange`,
-  `openingHoursSpecification`, `areaServed` (the cities), `hasOfferCatalog` (the six services).
-  Add `PostalAddress` and `aggregateRating` only when the client has a real address / real reviews.
-- Service pages: `Service` schema referencing the parent business.
-- City pages: `areaServed` for that specific city.
-- Validate at search.google.com/test/rich-results before launch.
 
-Schema patterns locked across 4 builds:
-- Service pages: always 3 JSON-LD blocks — Service + FAQPage +
-  BreadcrumbList. FAQPage is non-optional (minimum 6 Q&As).
-- City pages: always 3 JSON-LD blocks — LocalBusiness ref (same @id as
-  homepage, not a full re-declaration) + FAQPage + BreadcrumbList.
-  FAQPage is non-optional (minimum 4 city-scoped Q&As).
-- areaServed scoping: homepage LocalBusiness carries the full city list.
-  Individual city page schemas: areaServed = that city only. Never copy
-  the full list into a city page — it dilutes city-specific relevance.
-- Inventory / gallery pages: ImageGallery or CollectionPage schema only.
-  Never Service. Never in hasOfferCatalog.
-- aggregateRating: include ONLY when reviews are actually displayed.
-- PostalAddress: include ONLY when the client has a public physical
-  address. Omit entirely for service-area-only businesses.
-- Thank-you trio (verify as a single atomic unit before launch):
-  noindex/nofollow meta + excluded from sitemap.xml + Disallow in
-  robots.txt. All three must be present together — any one without
-  the other two = misconfigured.
-- Per-page title collision: flagship service page title must be
-  differentiated from the homepage title even when they share the same
-  primary keyword (e.g. add "for Sale," "Near You," or similar).
+> **⚠ TWO-LOCATION SCHEMA MODEL (replaces the template's single-homepage LocalBusiness):**
+> - **Root `/` (brand level):** an **`Organization`** node
+>   (`@id: https://www.texasheatwaveac.com/#organization`), `name` = brand canonical, `logo`,
+>   `url`, `sameAs` (both GMB profiles when available), `areaServed` = FULL combined city list.
+>   **No `PostalAddress`** (no single NAP). Root does NOT declare a LocalBusiness.
+> - **`/harlingen/`:** `HVACBusiness`
+>   (`@id: https://www.texasheatwaveac.com/harlingen/#localbusiness`), Harlingen `PostalAddress` +
+>   `telephone` + `geo` + `openingHoursSpecification`, `parentOrganization` → `/#organization`,
+>   `areaServed` = Harlingen + San Benito + Weslaco + Brownsville. `name` = Harlingen GMB string.
+> - **`/houston/`:** `HVACBusiness`
+>   (`@id: https://www.texasheatwaveac.com/houston/#localbusiness`), Houston `PostalAddress` +
+>   `telephone` + `geo` + `openingHoursSpecification`, `parentOrganization` → `/#organization`,
+>   `areaServed` = Houston + Katy + Cypress + Spring + The Woodlands. `name` = Houston GMB string.
+> - **Satellite pages:** reference the parent HUB's `@id` (NOT a full re-declaration, NOT root).
+>   `/katy/` → `/houston/#localbusiness`; `/san-benito/` → `/harlingen/#localbusiness`.
+> - **`hasOfferCatalog` (six services):** carry on EACH location `HVACBusiness` node (both offer all
+>   six); optionally reference from the root `Organization`. [CONFIRM at strategy lock.]
+> - **`aggregateRating`:** OMIT everywhere until reviews confirmed displayed.
+> - **License:** `additionalProperty` → TDLR TACLA 132429E on each location node.
+
+Schema patterns locked across builds:
+- **Service pages:** always 3 JSON-LD blocks — Service + FAQPage + BreadcrumbList. FAQPage
+  non-optional (min **6** Q&As). Service references the parent business.
+- **Satellite city pages:** always 3 blocks — LocalBusiness ref (same `@id` as the HUB, not a full
+  re-declaration) + FAQPage + BreadcrumbList. FAQPage non-optional (min **4** city-scoped Q&As).
+- **Location hub pages:** the `HVACBusiness` node above + BreadcrumbList; FAQPage recommended.
+- **areaServed scoping:** root Organization carries the full list; each hub carries its own cluster;
+  each satellite = that city only. Never copy the full list onto a satellite (dilutes relevance).
+- aggregateRating: only when reviews are actually displayed.
+- PostalAddress: both locations have public addresses → include on both hub nodes. Never on root.
+- **Thank-you trio (atomic, verify together):** noindex/nofollow meta + excluded from sitemap.xml +
+  Disallow in robots.txt. Any one without the other two = misconfigured.
+- Per-page title collision: flagship service page title must differ from the homepage title even
+  when they share the primary keyword (add "Near You," etc.).
 
 ### Visible on-page SEO
-- Exactly ONE `<h1>` per page with the page's primary keyword
-- H2/H3 for hierarchy, no skipped levels
-- City names appear in human-readable body text, not just metadata
-- Service + city combinations appear naturally in copy
-- All images need descriptive alt text including service/location context where relevant
+- Exactly ONE `<h1>` per page with the page's primary keyword.
+- H2/H3 for hierarchy, no skipped levels.
+- City names in human-readable body text, not just metadata.
+- Service + city combinations appear naturally in copy.
+- All images need descriptive alt text including service/location context where relevant.
 
-### City pages — anti-duplicate rule (critical when customizing)
-- Each city page MUST have 30–40% unique content minimum
-- Do NOT just swap the city name across otherwise-identical pages — Google penalizes doorway pages
-- Reference local landmarks, neighborhoods, highways, or area-specific details per city
-- Unique intro paragraph + unique "why [City] chooses us" angle per page
+### City pages — anti-duplicate rule (applies to the 7 satellites)
+- Each satellite MUST have 30–40% unique content minimum.
+- Do NOT just swap the city name — Google penalizes doorway pages.
+- Reference local landmarks, neighborhoods, highways, or area-specific details per city.
+- Unique intro paragraph + unique "why [City] chooses us" angle per page.
+- Clone source: build the deepest/highest-volume satellite per cluster first as the CITY-PAGE
+  TEMPLATE, then clone-and-localize via the CITY-SWAP zones.
 
 ### Technical SEO files
-- `sitemap.xml` listing all indexable pages (homepage, about, all service + city pages; exclude thank-you)
-- `robots.txt` allowing crawl, disallowing the thank-you page, pointing to the sitemap
-- Thank-you page must have `<meta name="robots" content="noindex, nofollow">`
+- `sitemap.xml`: root, both hubs, all 6 service pages, all 7 satellites, About. Exclude thank-you.
+- `robots.txt`: allow crawl, disallow `/thank-you/`, point to
+  `https://www.texasheatwaveac.com/sitemap.xml`.
+- Thank-you page must have `<meta name="robots" content="noindex, nofollow">`.
 
-### Title/description patterns
-- Homepage: `"[Primary Service] & [Secondary] in [City] | Your Business Name"`
-- Service page: `"[Service] in [City] | Your Business Name"`
-- City page: `"[Primary Service] in [City] | Your Business Name"`
+### Title/description patterns (⚠ two-location variants)
+- **Root homepage:** `AC Repair & HVAC in Harlingen & Houston, TX | Texas Heatwave AC and Heating`
+- **Location hub:** `HVAC & AC Repair in [Harlingen|Houston], TX | Texas Heatwave AC and Heating`
+- **Service page (shared):** `[Service] in Harlingen & Houston, TX | Texas Heatwave AC and Heating`
+- **Satellite city page:** `[Primary Service] in [City], TX | Texas Heatwave AC and Heating`
 
 ## Final CTA Section Pattern (every page)
 
 All pages end with the same final CTA section just before the footer:
-- Background: `brand_assets/cta-background.jpg` with a dark overlay (~55–65% opacity) for text readability
-- Headline + supporting copy + dual CTAs (Call + Get a Free Quote)
-- Same treatment across all pages for brand consistency
+- Background: `brand_assets/cta-background.jpg` with a dark overlay (~55–65% opacity) for
+  readability.
+- Headline + supporting copy + dual CTAs (Call + Get a Free Quote).
+- Same treatment across all pages for brand consistency.
+- **⚠ On brand-level pages the "Call" CTA must resolve the two-location phone ambiguity** (dual
+  call buttons labeled by city, or route through the location switcher) — never hardcode one
+  location's number as the brand default.
 
 ## Brand Assets
 
-Always check the `brand_assets/` folder before designing. It may hold logos, color guides, style
-guides, or images. If real assets exist there, use them — do not use placeholders where real assets
-are available. If a logo is present, use it. If a palette is defined, use those exact values.
+Always check the `brand_assets/` folder before designing. If real assets exist there, use them —
+do not use placeholders where real assets are available. If a logo is present, use it. If a palette
+is defined, use those exact values. Document EXACT filenames from `ls brand_assets/` — do not assume
+`_2x_` vs `@2x` conventions.
 
-- Hero background: `brand_assets/Hero_background.jpg`
-- Final-CTA background: `brand_assets/cta-background.jpg`
-- Logo: styled text wordmark (`Your Business Name`) until a client logo is provided.
+> **⚠ STALE AUTO-GLASS SEED — cleanup (recon July 4, 2026):** the repo was seeded from the
+> OptiGlass auto-glass build. `brand_assets/work/` held McAllen windshield/headlight photos and
+> the hero/CTA backgrounds were auto-glass. **Juan is removing the hero/CTA images and the
+> `work/` folder.** Do NOT reference any of those old files. Also grep the `.html` page bodies
+> for `windshield|glass|OptiGlass|McAllen|auto` before building on a template page — the tokens
+> are generic but the seeded page copy may not be.
+
+- Logo: `IMG_0405.png` — **NOT in the repo yet (deferred by Juan).** Until it lands, use the
+  styled-text wordmark and treat color application as PROVISIONAL — do not hardcode final hex.
+  When the logo arrives: verify the exact filename on disk, extract palette via Python
+  (`pip install pillow colorthief` first — not installed in the env), check against the expected
+  navy `~#1B3A6B` / orange-gold `~#E8821A`, then lock tokens. Size the nav bar off the logo
+  height — do not assume a fixed default. Handle on-dark legibility via a plate/sizing, not a
+  white-filter swap.
+- Hero background: **removed** (was auto-glass). PENDING [NEEDS INPUT] — use a placehold.co
+  placeholder at final hero dimensions, flag for swap.
+- Final-CTA background: **removed** (was auto-glass). PENDING [NEEDS INPUT] — placeholder, flag.
+- og-image: `brand_assets/og-image.jpg` (1200×630) — not yet created, flag before launch.
+
+### Integration placeholders (wire per client — all PENDING)
+- `<!-- GHL CONTACT FORM EMBED GOES HERE -->`
+- `<!-- GHL CHAT WIDGET SCRIPT GOES HERE -->` (before `</body>`)
+- `<!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->` (in `<head>`)
+- `<!-- GHL REVIEW WIDGET EMBED GOES HERE -->` (only after reputation confirmed)
+- `<!-- GOOGLE MAPS EMBED GOES HERE -->` — **two maps: Harlingen map on `/harlingen/`, Houston map
+  on `/houston/`.**
 
 ## Photo Tier Allocation (default — override per client)
 
-Lock at strategy session. Do not re-derive per build session.
+Lock at strategy session. Do not re-derive per build session. No inventory/gallery page on this
+build. `[CONFIRM]` flagship service = the primary moneymaker (default assumption: **AC Repair** for
+lead volume; **AC Installation & Replacement** is the higher-ticket alternative — confirm which is
+flagship before building service pages).
 
 | Page type | Body photos | Hero |
 |-----------|-------------|------|
 | Flagship service (primary moneymaker) | 5 | ✓ |
 | Secondary push service | 3 | ✓ |
 | Standard service | 2 | ✓ |
-| City pages | 1 | ✓ |
+| Location hub (`/harlingen/`, `/houston/`) — mini-homepage | 3 | ✓ |
+| Satellite city page | 1 | ✓ |
 | About | 2 | ✓ |
-| Inventory / gallery | No limit (reuse accepted) | ✓ |
 
 Rules:
-- One-photo-one-slot across all non-inventory pages — no photo appears
-  twice on the same page.
-- Cross-page reuse accepted on inventory; minimized elsewhere.
-- Reuse priority: prefer photos already on the inventory page when
-  cross-page reuse is unavoidable.
-- Excluded photo types (apply everywhere including inventory): readable
-  license plates, strong tilt/rotation, stained/damaged interiors.
-- Owner/people photo slots: use aspect-[3/4] container +
-  object-position: center top. Portrait orientation is the norm for
-  headshots; landscape containers crop faces too tightly.
-- Logo filenames: document EXACT filenames confirmed by ls brand_assets/
-  — do not assume naming conventions (_2x_ vs @2x differ by tool).
+- One-photo-one-slot across all pages — no photo appears twice on the same page.
+- Cross-page reuse minimized. If a real photo is location-specific, do not reuse it across the
+  other metro's pages (a Harlingen job photo should not appear on a Houston page).
+- Excluded photo types: readable license plates, strong tilt/rotation, stained/damaged interiors.
+- Owner/people photo slots: `aspect-[3/4]` container + `object-position: center top`. Portrait is
+  the norm for headshots; landscape crops faces too tightly.
+- Logo filenames: document EXACT filenames confirmed by `ls brand_assets/`.
+- All photos PENDING [NEEDS INPUT] — build with placehold.co at exact final dimensions, write FINAL
+  alt text now, swap real photos in a later find-and-replace pass. Flag pending; do not treat a page
+  as incomplete for missing photos.
 
 ## Hero & Asset Patterns
 
-### Hero background (default — all clients)
-Full-bleed static image: full-viewport min-h-screen, left-anchored
-hero-outer/hero-text-block container, background image + dark overlay +
-edge vignette + text-shadows. This is the default for every page on
-every build, including the homepage.
+### Hero background (default — all pages)
+Full-bleed static image: full-viewport min-h-screen, left-anchored hero-outer/hero-text-block
+container, background image + dark overlay + edge vignette + text-shadows. Default for every page,
+including the root homepage and both location hubs.
 
 ### Hero video (enhancement — only when client provides a usable clip)
-Homepage hero only. Replaces the static image on the homepage; static
-image becomes the poster/fallback. Mandatory sequence — never skip steps:
+Root homepage hero only. Replaces the static image on the homepage; static image becomes the
+poster/fallback. Mandatory sequence — never skip steps:
 1. Trim only first → save as preview file → client approves in/out points
 2. Compress separately (H.264, strip audio, ~2-3MB target)
 3. Wire into the hero last, replacing the static image source
-gitignore: raw source file + trim preview. Only the final compressed
-clip gets committed.
+gitignore: raw source file + trim preview. Only the final compressed clip gets committed.
 
-### City-page clone pattern
+### Satellite city-page clone pattern
 Four CITY-SWAP comment zones mark unique content per city:
 ```
 <!-- CITY-SWAP: intro -->
@@ -244,22 +423,20 @@ Four CITY-SWAP comment zones mark unique content per city:
 <!-- CITY-SWAP: why-city -->
 <!-- CITY-SWAP: faq -->
 ```
-Everything else is a SHARED zone. The Areas We Serve dropdown (desktop
-+ mobile) must be explicitly marked and NEVER touched during a city-page
-clone pass:
+Everything else is a SHARED zone. The Locations switcher and each hub's "Areas We Serve" section
+must be explicitly marked and NEVER touched during a satellite clone pass:
 ```
-<!-- SHARED ZONE: Areas We Serve dropdown —
-     do NOT modify during city-page clone-and-localize pass -->
+<!-- SHARED ZONE: Locations switcher / Areas We Serve —
+     do NOT modify during satellite clone-and-localize pass -->
 ```
 
 ### Screenshot discipline
-Claude Code MUST save actual PNG files to ./temporary screenshots/ and
-report the exact file path. Prose descriptions of a page are not a
-substitute for a real screenshot. Non-negotiable.
+Claude Code MUST save actual PNG files to `./temporary screenshots/` and report the exact file
+path. Prose descriptions of a page are not a substitute for a real screenshot. Non-negotiable.
 
 ## Reference Images
 
-For THIS template we build ORIGINAL pages from the brief, NOT matching a provided reference. The
+For THIS build we create ORIGINAL pages from the brief, NOT matching a provided reference. The
 reference-matching rules apply ONLY when a reference image is explicitly provided.
 
 If a reference image is provided: match layout, spacing, typography, and color exactly. Swap in
@@ -285,25 +462,32 @@ If no reference image: design from scratch with high craft (see guardrails below
 - After screenshotting, read the PNG from `temporary screenshots/` with the Read tool and analyze it.
 - When comparing, be specific: "heading is 32px but reference shows ~24px", "card gap is 16px but should be 24px".
 - Check: spacing/padding, font size/weight/line-height, colors (exact hex), alignment, border-radius, shadows, image sizing.
+- Minimum 2 screenshot/correction rounds before reporting a page done.
 
 ## Output Defaults
 
 - Self-contained HTML files, styles inline in `<style>`/Tailwind config, unless the user says otherwise.
 - Tailwind CSS via CDN: `<script src="https://cdn.tailwindcss.com"></script>`.
-- Placeholder images: https://placehold.co/WIDTHxHEIGHT.
+- Placeholder images: https://placehold.co/WIDTHxHEIGHT (at exact final dimensions).
 - Mobile-first responsive.
 
 ## Anti-Generic Guardrails
 
 - **Colors**: Never use default Tailwind palette (indigo-500, blue-600, etc.). Drive everything from
-  the brand tokens and derive shades from them.
+  the brand tokens and derive shades from them. Never ship red as a decorative/default primary.
+- **Section rhythm**: deliberate alternating light/dark; pure-white content backgrounds; exactly one
+  dark section per file (footer) plus the dark hero. Navy bands + gray fills are the generic tell.
 - **Shadows**: Never use flat `shadow-md`. Use layered, color-tinted shadows with low opacity.
 - **Typography**: Never use the same font for headings and body. Pair a display/serif with a clean
   sans. Tight tracking (-0.03em) on large headings, generous line-height (1.7) on body.
 - **Gradients**: Layer multiple radial gradients. Add grain/texture via SVG noise filter for depth.
+  Never describe "a gradient for text placement" to an image generator (it paints a literal black
+  panel) — describe natural directional lighting shadow instead.
 - **Animations**: Only animate `transform` and `opacity`. Never `transition-all`. Spring-style easing.
 - **Interactive states**: Every clickable element needs hover, focus-visible, and active states. No exceptions.
-- **Images**: Add a gradient overlay (`bg-gradient-to-t from-black/60`) and a color treatment layer with `mix-blend-multiply`.
+- **Images**: aspect-ratio containers (default 4/3), never fixed `h-[Npx]` (crops/zooms). Add a
+  gradient overlay (`bg-gradient-to-t from-black/60`) and a `mix-blend-multiply` color treatment.
+  Overlay opacity ~0.7 for legible text over photos.
 - **Spacing**: Intentional, consistent spacing tokens — not random Tailwind steps.
 - **Depth**: Surfaces use a layering system (base → elevated → floating), not all on one z-plane.
 
@@ -314,45 +498,50 @@ If no reference image: design from scratch with high craft (see guardrails below
 - Do not stop after one screenshot pass.
 - Do not use `transition-all`.
 - Do not use default Tailwind blue/indigo as the primary color.
-- Do not publish fixed prices for quote-driven products (carports, custom
-  builds, configured/sized items). Route pricing intent to quote/visit/call.
-  Applies in body copy, FAQ answers, AND JSON-LD Offer blocks.
-- Do not state or imply any APR, interest rate, specific monthly payment,
-  or credit score threshold for financing — unless explicitly confirmed in
-  this file. Keep financing language general (affordable, flexible,
-  no-credit-check). EXCEPTION: a time-limited promo strip in a clearly
-  marked PROMO-START/END comment zone (outside permanent copy) may contain
-  specific figures since it is designed to be rotated without touching
-  page content.
-- Do not use "husband-and-wife team," "couple," or any relationship claim
-  without explicit written confirmation from the client. "Family-run" is
-  a tone signal, not a factual claim — safe without confirmation.
-- Product upgrades that carry exclusions must be documented as a PAIRED
-  entry in CLAUDE.md: the upgrade description AND its exclusion list
-  together. They cannot be decoupled during a build prompt.
-- Do not add review widgets, star ratings, or review counts until
-  reputation status is confirmed with the client.
-- Do not infer ownership, roles, or relationships from social media posts.
-  Confirm directly.
+- Do not publish fixed prices for quote-driven work — route pricing intent to quote/visit/call.
+  Applies in body copy, FAQ answers, AND JSON-LD Offer blocks. EXCEPTION: the $99 tune-up promo
+  inside its PROMO-START/END zone.
+- Do not state or imply any APR, interest rate, specific monthly payment, or credit score threshold
+  for financing unless explicitly confirmed in this file. Keep financing language general — and only
+  if financing is confirmed to exist at all.
+- Do not use "husband-and-wife team," "couple," or any relationship claim without explicit written
+  confirmation. "Family-owned and operated" is a safe tone signal.
+- Product upgrades that carry exclusions must be documented as a PAIRED entry in CLAUDE.md: the
+  upgrade description AND its exclusion list together. They cannot be decoupled during a build prompt.
+- Do not add review widgets, star ratings, or review counts (or `aggregateRating`) until reputation
+  status is confirmed with the client.
+- Do not infer ownership, roles, or relationships from social media posts. Confirm directly.
+- Do not include attic insulation.
+- Do not hardcode one location's phone as the brand-wide number on brand-level pages.
 
-## Git Discipline
+## Git & Deploy Discipline
 
 - Commit or push only when the user asks. If on the default branch, branch first.
-- Keep the placeholder tokens consistent across files when editing — a renamed service or city must
-  update its filename, all hrefs, nav/footer labels, schema, title/meta, and breadcrumb together.
-- Three-command pre-commit check every commit without exception:
-  git status (scope), git branch (on main), git remote -v (correct
-  client repo — not nexor-template). Never skip.
-- Logical commit separation: CLAUDE.md → own commit; brand_assets/ →
-  own commit; page builds → grouped by phase. Never mix client-layer
-  decisions with build work in one commit.
-- Commit assets immediately on placement. Do not batch asset commits
-  with page edits.
-- Set the canonical host as Primary in Vercel on day one — not at
-  launch. Code and Vercel must agree from the first deploy.
-- Submit sitemap to GSC as the full URL:
-  https://www.domain.com/sitemap.xml — not the bare filename.
-- GSC indexing priority order: services → primary city → remaining
-  cities → about. Daily cap ~10-12 URL inspections. Spread across days.
-- Re-check homepage canonical fields in GSC after 3-5 days post-launch —
-  first real confirmation that the host migration held.
+- **Repoint `origin` to the dedicated client repo BEFORE any commits** (not `nexor-template`).
+  Verify the Vercel project's Git integration target before the first deploy — a hidden integration
+  pointing at nexor-template has caused a live outage before.
+- Keep tokens consistent across files when editing — a renamed service or city must update its
+  filename, all hrefs, nav/footer labels, schema, title/meta, and breadcrumb together.
+- Three-command pre-commit check every commit without exception: `git status` (scope),
+  `git branch` (correct branch, not template main), `git remote -v` (correct client repo — not
+  nexor-template). Never skip.
+- Logical commit separation: CLAUDE.md → own commit; brand_assets/ → own commit; page builds →
+  grouped by phase. Never mix client-layer decisions with build work in one commit.
+- Commit assets immediately on placement. Do not batch asset commits with page edits.
+- Vercel = dashboard-only (plain HTML auto-detects "Other," no build command, root `./`). gitignore
+  raw video intermediates. Set `www.texasheatwaveac.com` as Primary in Vercel on day one.
+- Submit sitemap to GSC as the full URL: `https://www.texasheatwaveac.com/sitemap.xml` — not the
+  bare filename.
+- GSC indexing priority order: service pages → `/harlingen/` → `/houston/` → satellite cities →
+  about. Daily cap ~10–12 URL inspections. Spread across days.
+- Re-check homepage + both location canonical fields in GSC after 3–5 days post-launch — first real
+  confirmation that the host migration held.
+
+## Zero-Remaining Grep — hard deploy gate
+
+Before "done," grep returns ZERO for: placeholder tokens (`Your Business Name`, `Service One`–`Six`,
+`[City]`, `[Region]`, `(555) 000-0000`, `hello@yourbusiness.com`, `yourbusiness.com`,
+`city-one`…`city-six`, `service-one`…`service-six`); any localhost/staging URL in an absolute field;
+old/placeholder color tokens; `[NEEDS INPUT]` in shipped copy. Additional checks: `hasOfferCatalog`
+service count == 6 (live service-page count); E.164 numbers well-formed (`+19565368353`,
+`+18324550157`); each location NAP string matches its OWN GMB exactly.
