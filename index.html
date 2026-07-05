@@ -230,7 +230,17 @@
     }
     .hero-eyebrow { color: rgba(255,255,255,0.72); }
     .hero-eyebrow .dot { color: var(--accent); }
-    @media (max-width: 767px) { .hero-text-block h1 { font-size: 2.2rem !important; } }
+    @media (max-width: 767px) {
+      .hero-text-block h1 { font-size: 2.2rem !important; }
+      /* Mobile-only: shift hero focal point right so the AC condenser (right of the source) stays in frame, plus a slightly stronger left-to-right overlay so the copy stays legible over the busier coil. Desktop keeps its left-weighted 'center' framing + lighter overlay (unchanged). Photo/unit stays visible — not flat black. */
+      .hero-bg {
+        background-position: 76% center;
+        background-image:
+          linear-gradient(90deg, rgba(12,22,40,0.88) 0%, rgba(12,22,40,0.66) 38%, rgba(12,22,40,0.44) 68%, rgba(12,22,40,0.30) 100%),
+          linear-gradient(180deg, rgba(12,22,40,0.22) 0%, rgba(12,22,40,0.04) 42%, rgba(12,22,40,0.12) 70%, rgba(12,22,40,0.58) 100%),
+          url("/brand_assets/hero.jpg");
+      }
+    }
 
     /* ===== Section title accent ===== */
     .eyebrow {
