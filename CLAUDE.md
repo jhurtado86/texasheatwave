@@ -27,22 +27,22 @@ Recon completed July 4, 2026. Confirmed truth of the cloned repo:
 - **Template ships FLAT `.html` files:** `index.html`, `about.html`, `thank-you.html`,
   `services/service-one.html … service-six.html`, `areas/city-one.html … city-six.html`,
   `robots.txt`, `sitemap.xml`. No `contact.html` (correct).
-- **DECISION (locked): convert to DIRECTORY-STYLE URLs** to match the locked architecture —
-  every page becomes `folder/index.html` served at a trailing-slash URL (`/harlingen/`,
-  `/services/ac-repair/`, `/san-benito/`). Vercel serves directory `index.html` natively.
-  This is a one-time mechanical restructure of the flat template files, done as its own step
-  BEFORE page content work. Patch `serve.mjs` if needed so localhost preview resolves
-  directory URLs the same way (preview must match production).
-- **⚠ STALE AUTO-GLASS SEED:** this template was seeded from the OptiGlass (auto-glass) build.
-  `brand_assets/work/` holds McAllen windshield/headlight photos and the hero/CTA backgrounds
-  are auto-glass. Juan is removing the hero/CTA images and the `work/` folder. Before building
-  on any template page, GREP the `.html` bodies for `windshield|glass|OptiGlass|McAllen|auto`
-  and report any auto-glass copy still in page content — do not assume the HTML is
-  brand-neutral just because the tokens are generic.
-- **Logo:** `IMG_0405.png` is NOT in the repo yet (deferred). Palette extraction is on hold
-  until the logo lands. Until then, use the styled-text wordmark and the approximate palette
-  below — do NOT hardcode final hex from the approximations; flag the homepage's color
-  application as provisional pending logo extraction.
+- **DONE (commits `6c75bf2` restructure, `eeba942` serve.mjs, `e3aa499` asset removal):**
+  converted to DIRECTORY-STYLE URLs — every page is `folder/index.html` at a trailing-slash URL
+  (`/harlingen/`, `/services/ac-repair/`, `/san-benito/`). `serve.mjs` patched for directory
+  resolution. Stale auto-glass assets removed. **Auto-glass grep = ZERO seeded copy** (the ~750
+  "glass" hits were the Tailwind accent-color token `glass`/`--glass-*`, not auto-glass copy —
+  rename that token to a brand-neutral name during the recolor). Page bodies remain pristine
+  neutral placeholder. Internal links/canonicals/sitemap still point to old flat paths — rewrite
+  during each page's content pass (a moved page updates filename + hrefs + nav/footer + schema +
+  title/meta + breadcrumb together).
+- **Logo: LANDED + palette LOCKED (July 4, 2026).** Files in `brand_assets/`:
+  `texasheatwave-logo.png` (master, trimmed transparent), `texasheatwave-logo-nav.png` (186×180,
+  for ~90px nav display @2x), `texasheatwave-logo-footer.png` (248×240, for ~120px footer @2x).
+  Transparent PNG — sits on the navy nav/footer with no white box. It is a busy near-square Texas
+  emblem: give it generous nav height (~88–96px); "AC & HEATING" banner text gets hard to read
+  below ~80px. Verify legibility on navy in the screenshot pass. Palette extracted from the logo
+  via Python — see Brand Palette (no longer approximate; values are final).
 
 Reconcile the real tree to the Site Architecture below during the restructure step, then record
 any remaining discrepancy here before writing page content.
@@ -119,23 +119,33 @@ any remaining discrepancy here before writing page content.
 - Audit before launch: diff canonicals vs sitemap `<loc>` vs `og:url` → must return empty. Domain
   string matches the registered domain. No localhost/staging URL survives in any absolute field.
 
-## Brand Palette (verify hex from logo on build day)
+## Brand Palette (LOCKED — extracted from logo July 4, 2026)
 
-Derived from the client logo `IMG_0405.png`. Approximations below — **Claude Code must extract
-exact hex from the logo via Python on build day (white-balance sanity check) before hardcoding.**
+Extracted from `brand_assets/texasheatwave-logo.png` via Python. The logo is a saturated
+Texas-flag emblem; the site uses a **tasteful derived palette** (professional, usable on large
+surfaces) rather than the literal loud flag colors — and per the harvest rule, red stays semantic,
+never decorative. Define once in `:root` + Tailwind `theme.extend.colors`; reference everywhere.
 
-- **Primary — deep navy blue** `~#1B3A6B` — dominant UI: nav, dark sections, footer, headings on
-  light.
-- **Accent — orange-gold** `~#E8821A` — the single "pop": CTAs, highlights, hero accent, icons.
-  Needs an **on-light contrast fallback** — as small text/dividers on white it goes low-contrast;
-  fall back to primary navy or a darkened accent. As fill / text-on-dark it's fine.
-- **Semantic red** `~#C41230` — **emergency/urgency ONLY** (Emergency HVAC page, same-day/24-hr
-  badges). Never decorative, never a default primary.
-- **Neutrals:** white/silver on dark; near-black `#1A1A1A` body text; neutral grays muted text.
+**Site tokens (use these):**
+- **Primary — deep navy `#1B3A6B`** — dominant UI: nav, footer, dark sections, headings on light.
+- **Accent — gold `#FFA11D`** (the logo's "HEATWAVE" gold) — the single "pop": CTA fills, button
+  backgrounds, hero accent, icons, on-dark highlights.
+- **Accent-ink — `#B86A10`** (darkened gold) — **on-light fallback**: use for accent-colored TEXT,
+  links, and dividers on white, where `#FFA11D` fails contrast. `#FFA11D` is fills/on-dark only.
+- **Emergency red `#C41230`** — emergency/urgency ONLY (Emergency HVAC page, same-day/24-hr
+  badges). Never decorative, never a primary.
+- **Neutrals:** white body backgrounds; near-black `#1A1A1A` body text; neutral grays for muted
+  text; white/silver for text on dark.
+- **Optional interactive blue `#025ED6`** (the logo's flag blue) — permitted ONLY as a
+  link/hover/focus interactive accent if desired; NOT a surface color. Skip if it competes with
+  the gold accent.
 
-Tokens live once in `:root` + Tailwind `theme.extend.colors`, referenced everywhere — never
-per-page hardcoded hexes. One canonical dark-section background token. If the template ships a
-deprecated-alias block, remap old names onto these values rather than editing every selector.
+**Rename the seeded Tailwind `glass` token** (`glass`, `--glass-primary/hover/light/pale/ultra`,
+`text-glass-*`) to a brand-neutral name (e.g. `accent`) during the recolor — it's a leftover from
+the auto-glass seed, not auto-glass copy, but the name is misleading.
+
+**Logo's literal colors (reference only — do NOT use as UI surfaces):** flag blue `#025ED6`,
+flag red `#F50300`, gold `#FFA11D` + highlight `#FFE44F`, chrome `#FEFEFE`.
 
 ## Site Architecture (LOCKED)
 
@@ -352,13 +362,12 @@ is defined, use those exact values. Document EXACT filenames from `ls brand_asse
 > for `windshield|glass|OptiGlass|McAllen|auto` before building on a template page — the tokens
 > are generic but the seeded page copy may not be.
 
-- Logo: `IMG_0405.png` — **NOT in the repo yet (deferred by Juan).** Until it lands, use the
-  styled-text wordmark and treat color application as PROVISIONAL — do not hardcode final hex.
-  When the logo arrives: verify the exact filename on disk, extract palette via Python
-  (`pip install pillow colorthief` first — not installed in the env), check against the expected
-  navy `~#1B3A6B` / orange-gold `~#E8821A`, then lock tokens. Size the nav bar off the logo
-  height — do not assume a fixed default. Handle on-dark legibility via a plate/sizing, not a
-  white-filter swap.
+- Logo: **LANDED in `brand_assets/`** (July 4, 2026). Files: `texasheatwave-logo.png` (master,
+  trimmed transparent, 806×781), `texasheatwave-logo-nav.png` (186×180, nav @~90px), and
+  `texasheatwave-logo-footer.png` (248×240, footer @~120px). Transparent — no plate needed on
+  navy. Size the nav bar off the logo height (~88–96px); busy near-square emblem, so verify the
+  "AC & HEATING" banner stays legible in the screenshot pass. (Original upload was
+  `texasheatwavelogo.png`, NOT the `IMG_0405.png` named in intake — intake reference was wrong.)
 - Hero background: **removed** (was auto-glass). PENDING [NEEDS INPUT] — use a placehold.co
   placeholder at final hero dimensions, flag for swap.
 - Final-CTA background: **removed** (was auto-glass). PENDING [NEEDS INPUT] — placeholder, flag.
@@ -375,9 +384,9 @@ is defined, use those exact values. Document EXACT filenames from `ls brand_asse
 ## Photo Tier Allocation (default — override per client)
 
 Lock at strategy session. Do not re-derive per build session. No inventory/gallery page on this
-build. `[CONFIRM]` flagship service = the primary moneymaker (default assumption: **AC Repair** for
-lead volume; **AC Installation & Replacement** is the higher-ticket alternative — confirm which is
-flagship before building service pages).
+build. **Flagship service = AC Repair (LOCKED July 4, 2026)** — highest lead volume / most calls;
+gets 5 body photos and becomes the SERVICE-PAGE clone template. AC Installation & Replacement is
+the secondary push service (higher ticket). All other service pages are standard tier.
 
 | Page type | Body photos | Hero |
 |-----------|-------------|------|
