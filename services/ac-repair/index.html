@@ -81,6 +81,9 @@
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    /* Anchor landing offset so #quote clears the sticky nav when a "Get a Free Quote" button scrolls to it */
+    #quote { scroll-margin-top: 96px; }
+    @media (min-width: 1024px) { #quote { scroll-margin-top: 116px; } }
     body { font-family: 'Nunito', sans-serif; background: #fff; color: var(--ink); }
     h1,h2,h3,h4 { font-family: 'Barlow', sans-serif; }
 
@@ -376,6 +379,43 @@
     .faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 12px; }
     .faq-item .faq-a { padding: 0 24px 22px; color: var(--slate); line-height: 1.7; }
 
+    /* ===== Request a Free Quote (GHL LeadConnector inline form) — SHARED block cloned by every service page ===== */
+    .quote-form-card {
+      position: relative;
+      background: linear-gradient(180deg, #F6F9FD 0%, #EEF3FA 100%);
+      border: 1px solid rgba(27,58,107,0.10);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 1px 3px rgba(27,58,107,0.06), 0 18px 44px rgba(27,58,107,0.14), 0 30px 70px rgba(27,58,107,0.08);
+    }
+    /* slim gold top accent ties the form card to the brand */
+    .quote-form-card::before {
+      content: ''; position: absolute; left: 24px; right: 24px; top: 0; height: 3px;
+      border-radius: 0 0 3px 3px;
+      background: linear-gradient(90deg, var(--accent) 0%, #FFC062 100%);
+    }
+    /* CRITICAL: the iframe uses height:100%, so its container needs a real height or it collapses.
+       min-height reserves space before form_embed.js loads; once the loader posts the true content
+       height and sets the iframe's inline height, the container grows past this floor to fit it. */
+    .quote-form-embed { width: 100%; min-height: 654px; }
+    @media (max-width: 640px) { .quote-form-embed { min-height: 700px; } }
+
+    /* Call fallback on the light form section (.btn-call is styled for dark backgrounds only) */
+    .quote-call {
+      display: inline-flex; align-items: center; gap: 11px;
+      padding: 11px 17px; border-radius: 10px; background: #fff;
+      border: 1.5px solid rgba(27,58,107,0.18);
+      font-family: 'Barlow', sans-serif; font-weight: 800; color: var(--navy);
+      box-shadow: 0 1px 2px rgba(27,58,107,0.05), 0 6px 16px rgba(27,58,107,0.06);
+      transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s, background 0.18s;
+    }
+    .quote-call:hover { border-color: var(--accent); background: #FFF7EA; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(27,58,107,0.06), 0 12px 26px rgba(255,161,29,0.16); }
+    .quote-call:active { transform: translateY(0); }
+    .quote-call:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .quote-call svg { color: var(--accent-ink); flex-shrink: 0; }
+    .quote-call .qc-city { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); line-height: 1.2; }
+    .quote-call .qc-num  { display: block; font-size: 15px; line-height: 1.2; letter-spacing: -0.01em; }
+
     /* ===== Final CTA (SHARED chrome: brand_assets/cta-background.jpeg — same as homepage) ===== */
     .final-cta {
       position: relative; background: var(--navy-deep);
@@ -474,7 +514,7 @@
           <!-- /SHARED ZONE: Locations switcher -->
 
           <a href="/about/" class="nav-link">About</a>
-          <a href="#locations" class="btn-primary">Get a Free Quote</a>
+          <a href="#quote" class="btn-primary">Get a Free Quote</a>
         </div>
 
         <!-- Mobile hamburger -->
@@ -511,7 +551,7 @@
         </div>
         <!-- /SHARED ZONE: Locations switcher (mobile) -->
         <a href="/about/" class="mobile-nav-link">About</a>
-        <a href="#locations" class="btn-primary w-full mt-3">Get a Free Quote</a>
+        <a href="#quote" class="btn-primary w-full mt-3">Get a Free Quote</a>
       </div>
     </div>
   </nav>
@@ -542,7 +582,7 @@
 
         <!-- Dual CTA — resolves the two-location phone ambiguity -->
         <div class="flex flex-col sm:flex-row flex-wrap items-start gap-3.5 mb-8">
-          <a href="#locations" class="btn-primary text-base">Get a Free Quote</a>
+          <a href="#quote" class="btn-primary text-base">Get a Free Quote</a>
           <a href="tel:+19565368353" class="btn-call">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
             <span><span class="call-city">Call Harlingen</span><span class="call-num">(956) 536-8353</span></span>
@@ -752,7 +792,7 @@
   <!-- NOTE: This is the SERVICE-PAGE hub-linking band. It routes local AC-repair intent DOWN to the two hubs,
        which carry the LocalBusiness schema + NAP + map. It is NOT the SHARED Locations switcher in the nav,
        and it does NOT duplicate the hubs' NAP blocks — it only links to /harlingen/ and /houston/.
-       id="locations" is the site-wide anchor target for the nav + hero + CTA "Get a Free Quote" buttons. -->
+       ("Get a Free Quote" buttons now target the #quote form section, not this band.) -->
   <section id="locations" class="on-dark py-20 lg:py-28" style="background:linear-gradient(180deg, #14294D 0%, #1B3A6B 55%, #14294D 100%);" aria-labelledby="serve-heading">
     <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
       <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
@@ -904,6 +944,65 @@
     </div>
   </section>
 
+  <!-- ============================= REQUEST A FREE QUOTE (GHL inline form — SHARED template block, cloned by every service page) ============================= -->
+  <section id="quote" class="atmo wash-navy-bl bg-white py-20 lg:py-28 border-t border-[color:var(--line)]" aria-labelledby="quote-heading">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+        <!-- Pitch / trust column -->
+        <div class="lg:col-span-5 fade-up">
+          <span class="eyebrow mb-4">Get started</span>
+          <h2 id="quote-heading" class="font-display font-800 text-navy text-3xl lg:text-[2.6rem] leading-tight tracking-tight mb-5">
+            Request a free quote
+          </h2>
+          <p class="text-slate text-lg leading-body mb-7">
+            Tell us what's going on with your system and the best way to reach you — we'll get right back with a free, no-obligation quote. Serving Harlingen, Houston, and the surrounding areas.
+          </p>
+
+          <div class="check-list">
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>Free, no-obligation</b> quotes</span></div>
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>Fast response</b> — often same day</span></div>
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>Fully licensed</b> &amp; insured</span></div>
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>100% satisfaction</b> guarantee</span></div>
+          </div>
+
+          <div class="mt-8 pt-7 border-t border-[color:var(--line)]">
+            <p class="text-navy font-semibold mb-4">Prefer to talk to someone? Call your nearest location:</p>
+            <div class="flex flex-col sm:flex-row gap-3">
+              <a href="tel:+19565368353" class="quote-call">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span><span class="qc-city">Call Harlingen</span><span class="qc-num">(956) 536-8353</span></span>
+              </a>
+              <a href="tel:+18324550157" class="quote-call">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span><span class="qc-city">Call Houston</span><span class="qc-num">(832) 455-0157</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <div class="lg:col-span-7 fade-up">
+          <div class="quote-form-card">
+            <div class="quote-form-embed">
+              <!-- LeadConnector inline form embed (fields + submit are managed in GHL — do NOT style the iframe internals) -->
+              <iframe src="https://api.leadconnectorhq.com/widget/form/Ygbi8T9yyLacoVAVs0KH"
+                style="width:100%;height:100%;border:none;border-radius:10px"
+                id="inline-Ygbi8T9yyLacoVAVs0KH" data-layout="{'id':'INLINE'}"
+                data-trigger-type="alwaysShow" data-trigger-value=""
+                data-activation-type="alwaysActivated" data-activation-value=""
+                data-deactivation-type="neverDeactivate" data-deactivation-value=""
+                data-form-name="Website Form (Trial)" data-height="654"
+                data-layout-iframe-id="inline-Ygbi8T9yyLacoVAVs0KH"
+                data-form-id="Ygbi8T9yyLacoVAVs0KH" title="Website Form (Trial)"></iframe>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
   <!-- ============================= FINAL CTA (SHARED pattern) ============================= -->
   <section class="final-cta on-dark relative" aria-labelledby="cta-heading">
     <div class="relative z-[2] max-w-[1240px] mx-auto px-5 lg:px-8 py-24 lg:py-32 text-center">
@@ -916,7 +1015,7 @@
           Whether you're in Harlingen or Houston, our licensed, insured team is ready to find the problem and fix it fast. Call your nearest location or request a free quote — we'll take it from there.
         </p>
         <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3.5">
-          <a href="#locations" class="btn-primary text-base">Get a Free Quote</a>
+          <a href="#quote" class="btn-primary text-base">Get a Free Quote</a>
           <a href="tel:+19565368353" class="btn-call">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
             <span><span class="call-city">Call Harlingen</span><span class="call-num">(956) 536-8353</span></span>
@@ -926,7 +1025,6 @@
             <span><span class="call-city">Call Houston</span><span class="call-num">(832) 455-0157</span></span>
           </a>
         </div>
-        <!-- GHL CONTACT FORM EMBED GOES HERE (optional quick-quote form) -->
       </div>
     </div>
   </section>
@@ -1141,6 +1239,9 @@
     // Footer year
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+
+  <!-- LeadConnector form embed loader (loaded once — resizes the inline quote form) -->
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
 
   <!-- GHL CHAT WIDGET SCRIPT GOES HERE (before </body>) -->
 </body>
