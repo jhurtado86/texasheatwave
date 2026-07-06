@@ -279,8 +279,9 @@
     .frame-portrait  { aspect-ratio: 4/5; }
     .frame-landscape { aspect-ratio: 4/3; }
     @media (min-width: 1024px) {
-      .frame-portrait  { aspect-ratio: 4/5; height: 100%; }
-      .frame-landscape { aspect-ratio: 4/3; height: 100%; }
+      /* both frames size off column WIDTH (not a forced row height) so they never overflow their column in a tall two-column band */
+      .frame-portrait  { width: 100%; aspect-ratio: 4/5; }
+      .frame-landscape { width: 100%; aspect-ratio: 4/3; }
     }
 
     /* ===== Intro trust checklist / problem list ===== */
