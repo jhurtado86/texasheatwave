@@ -3,54 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home Services in [City], TX | Your Business Name</title>
-  <meta name="description" content="Professional home services in [City], TX — same-day appointments, free estimates, and clear, upfront pricing. Call Your Business Name at (555) 000-0000." />
-  <meta name="keywords" content="home services [City] TX, home services [City], local home services [City], mobile home services [City], professional home services [City], home services near me [City], Your Business Name [City]" />
+  <title>HVAC &amp; AC Repair in San Benito, TX | Texas Heatwave AC and Heating</title>
+  <meta name="description" content="Reliable HVAC &amp; AC repair in San Benito, TX from Texas Heatwave — family-owned, licensed &amp; insured, honest pricing. Call our Harlingen team at (956) 536-8353." />
+  <meta name="keywords" content="AC repair San Benito TX, HVAC San Benito, air conditioning repair San Benito TX, heating repair San Benito, HVAC service Rio Grande Valley, AC installation San Benito, emergency HVAC San Benito, Texas Heatwave AC and Heating" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://yourbusiness.com/areas/city-one.html" />
+  <link rel="canonical" href="https://www.texasheatwaveac.com/san-benito/" />
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Home Services in [City], TX | Your Business Name" />
-  <meta property="og:description" content="Professional home services in [City], TX. Same-day appointments, free estimates, clear upfront pricing, and mobile service to your door. Call (555) 000-0000." />
-  <meta property="og:url" content="https://yourbusiness.com/areas/city-one.html" />
+  <meta property="og:title" content="HVAC &amp; AC Repair in San Benito, TX | Texas Heatwave AC and Heating" />
+  <meta property="og:description" content="Family-owned, licensed &amp; insured HVAC service for San Benito &amp; the Rio Grande Valley. AC repair, installation, heating &amp; more. Call (956) 536-8353." />
+  <meta property="og:url" content="https://www.texasheatwaveac.com/san-benito/" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="https://yourbusiness.com/brand_assets/og-image.jpg" /><!-- PLACEHOLDER: create 1200×630 social share image -->
+  <!-- PLACEHOLDER OG IMAGE: brand_assets/og-image.jpg (1200x630) NOT yet created — flag before launch -->
+  <meta property="og:image" content="https://placehold.co/1200x630/1B3A6B/FFA11D?text=Texas+Heatwave+%C2%B7+San+Benito%2C+TX" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:locale" content="en_US" />
-  <meta property="og:site_name" content="Your Business Name" />
+  <meta property="og:site_name" content="Texas Heatwave AC and Heating" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Home Services in [City], TX | Your Business Name" />
-  <meta name="twitter:description" content="Professional home services in [City], TX. Same-day appointments, free estimates, and clear, upfront pricing. Call (555) 000-0000." />
-  <meta name="twitter:image" content="https://yourbusiness.com/brand_assets/og-image.jpg" /><!-- PLACEHOLDER: same 1200×630 image -->
+  <meta name="twitter:title" content="HVAC &amp; AC Repair in San Benito, TX | Texas Heatwave AC and Heating" />
+  <meta name="twitter:description" content="Family-owned, licensed &amp; insured HVAC for San Benito &amp; the Rio Grande Valley. AC repair, installation, heating &amp; more. Call (956) 536-8353." />
+  <!-- PLACEHOLDER: same 1200x630 og-image, not yet created -->
+  <meta name="twitter:image" content="https://placehold.co/1200x630/1B3A6B/FFA11D?text=Texas+Heatwave+%C2%B7+San+Benito%2C+TX" />
+
+  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->
 
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            glass:  { DEFAULT: '#E63946', 400: '#E04250', 300: '#EC5A66', 200: '#F2C9CD', 100: '#FCEEEF' },
-            ink:    { DEFAULT: '#1A1A2E', 800: '#1A1A2E', 700: '#26263E', 600: '#2E2E46' },
-            steel:  { DEFAULT: '#26263E', 700: '#2E2E46', 600: '#34344E' },
-            ember:  { DEFAULT: '#E63946', 400: '#D62F3D', 300: '#F2737D' },
-            slate:  { light: '#5B5B68', muted: '#8E8E9C' },
+            /* Brand palette — LOCKED (extracted from logo, July 4 2026) */
+            navy:   { DEFAULT: '#1B3A6B', deep: '#14294D', 700: '#244A86', 400: '#4A6BA0', 200: '#B9C6DB' },
+            accent: { DEFAULT: '#FFA11D', hover: '#EE8D0A', ink: '#B86A10', pale: '#FFF1D9' },
+            emergency: '#C41230', /* RESERVED — emergency/urgency only, not decorative */
+            ink:    { DEFAULT: '#1A1A1A' },
+            slate:  { DEFAULT: '#5B6472', muted: '#8A93A3' },
           },
           fontFamily: {
             display: ['Barlow', 'sans-serif'],
             body:    ['Nunito', 'sans-serif'],
           },
           boxShadow: {
-            'card':    '0 2px 8px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)',
-            'card-lg': '0 8px 32px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.05)',
-            'glow':    '0 0 28px rgba(26,26,46,0.16)',
-            'cta':     '0 4px 20px rgba(230,57,70,0.30)',
+            'card':    '0 2px 8px rgba(27,58,107,0.06), 0 1px 2px rgba(27,58,107,0.04)',
+            'card-lg': '0 8px 32px rgba(27,58,107,0.10), 0 2px 6px rgba(27,58,107,0.05)',
+            'cta':     '0 4px 20px rgba(255,161,29,0.34)',
           },
           letterSpacing: { tight: '-0.03em' },
           lineHeight:    { body: '1.7' },
@@ -60,81 +64,54 @@
   </script>
 
   <style>
-    /* PROVISIONAL COLORS — replace when client brand colors confirmed */
+    /* ===== Brand tokens — navy primary, gold accent ===== */
     :root {
-      --glass-primary: #E63946;
-      --glass-hover:   #D62F3D;
-      --glass-light:   #EC5A66;
-      --glass-pale:    #F2C9CD;
-      --glass-ultra:   #FCEEEF;
-      --ink:           #1A1A2E;
-      --ink-body:      #1A1A2E;
-      --ember:         #E63946;
-      --ember-hover:   #D62F3D;
-      --slate:         #5B5B68;
-      --slate-muted:   #8E8E9C;
+      --navy:        #1B3A6B;
+      --navy-deep:   #14294D;
+      --navy-700:    #244A86;
+      --accent:      #FFA11D;   /* gold — fills / on-dark only */
+      --accent-hover:#EE8D0A;
+      --accent-ink:  #B86A10;   /* gold text/links on white (contrast-safe) */
+      --emergency:   #C41230;   /* reserved — not used on a satellite */
+      --ink:         #1A1A1A;
+      --slate:       #5B6472;
+      --slate-muted: #8A93A3;
+      --line:        rgba(27,58,107,0.12);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Nunito', sans-serif; background: #fff; color: var(--ink-body); }
+    /* Anchor landing offset so #quote clears the sticky nav when a "Get a Free Quote" button scrolls to it */
+    #quote { scroll-margin-top: 96px; }
+    @media (min-width: 1024px) { #quote { scroll-margin-top: 116px; } }
+    body { font-family: 'Nunito', sans-serif; background: #fff; color: var(--ink); }
     h1,h2,h3,h4 { font-family: 'Barlow', sans-serif; }
 
-    /* ── Section backgrounds ── */
-    .section-dark { background: #FFFFFF; }
-    .section-mid  {
-      background:
-        radial-gradient(ellipse 100% 60% at 50% 0%, rgba(26,26,46,0.05) 0%, transparent 55%),
-        #ECECF1;
+    .dark-section { background: var(--navy); }
+
+    /* ---- Atmospheric depth for light sections (grain + corner wash) ---- */
+    .atmo { position: relative; overflow: hidden; }
+    .atmo > * { position: relative; z-index: 1; }
+    .atmo::before {
+      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      opacity: 0.045; background-size: 160px 160px;
+      background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.85'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'/%3E%3C/svg%3E");
     }
-    .dark-section { background: #1A1A2E; }
+    .atmo::after {
+      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      background: var(--wash, transparent);
+    }
+    .wash-navy-tr  { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(27,58,107,0.06) 0%, transparent 60%); }
+    .wash-navy-bl  { --wash: radial-gradient(ellipse 55% 48% at 0% 100%,   rgba(27,58,107,0.06) 0%, transparent 60%); }
+    .wash-gold-tl  { --wash: radial-gradient(ellipse 55% 48% at 0% 0%,     rgba(255,161,29,0.07) 0%, transparent 60%); }
+    .wash-gold-tr  { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(255,161,29,0.07) 0%, transparent 60%); }
 
-    /* ── Dark-section text overrides ── */
-    .dark-section .text-white        { color: #fff !important; }
-    .dark-section .text-slate-light  { color: #9C9CAC !important; }
-    .dark-section .btn-outline       { color: #fff; border-color: rgba(255,255,255,0.28); }
-    .dark-section .btn-outline:hover { border-color: rgba(255,255,255,0.60); background: rgba(255,255,255,0.06); }
-    .dark-section .divider           { background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent); }
-    .dark-section .section-title-accent { background: linear-gradient(90deg, transparent 0%, var(--ember) 25%, var(--ember) 75%, transparent 100%); }
-
-    /* ── Light-section text overrides ── */
-    .section-dark .text-white,
-    .section-mid  .text-white       { color: var(--ink-body); }
-    .section-dark .text-slate-light,
-    .section-mid  .text-slate-light { color: #54545F; }
-    .hero-bg .text-slate-light      { color: #9A9AA8; }
-
-    /* ── Divider ── */
     .divider {
       height: 1px;
-      background: linear-gradient(90deg, transparent 0%, rgba(26,26,46,0.12) 30%, rgba(26,26,46,0.12) 70%, transparent 100%);
+      background: linear-gradient(90deg, transparent 0%, rgba(27,58,107,0.12) 30%, rgba(27,58,107,0.12) 70%, transparent 100%);
     }
 
-    /* ── Dark CTA ramp ── */
-    .dark-cta-ramp {
-      position: absolute; top: 0; left: 0; right: 0;
-      height: 90px; pointer-events: none; z-index: 3;
-      background: linear-gradient(180deg, rgba(255,255,255,0.04) 0%, transparent 100%);
-    }
-
-    /* ── Nav wordmark ── */
-    .nav-wordmark {
-      font-family: 'Barlow', sans-serif;
-      font-weight: 800; font-size: 24px;
-      letter-spacing: -0.02em; color: #fff; line-height: 1;
-      transition: color 0.25s cubic-bezier(0.4,0,0.2,1);
-    }
-    .nav-wordmark .plus { color: var(--ember); }
-    #navbar.scrolled .nav-wordmark { color: var(--ink-body); }
-
-    .footer-wordmark {
-      font-family: 'Barlow', sans-serif;
-      font-weight: 800; font-size: 28px;
-      letter-spacing: -0.02em; color: #fff; line-height: 1;
-    }
-    .footer-wordmark .plus { color: var(--ember); }
-
-    /* ── Nav ── */
+    /* ===== Nav — transparent over hero, solid navy on scroll ===== */
     #navbar {
       position: fixed; top: 0; left: 0; right: 0; z-index: 50;
       background: transparent;
@@ -143,365 +120,928 @@
                   border-color 0.40s cubic-bezier(0.4,0,0.2,1),
                   box-shadow 0.40s cubic-bezier(0.4,0,0.2,1);
     }
-    #navbar .text-slate-light          { color: rgba(255,255,255,0.68) !important; }
-    #navbar .hover\:text-white:hover   { color: rgba(255,255,255,1) !important; }
-    #navbar #hamburger                 { color: rgba(255,255,255,0.80) !important; border-color: rgba(255,255,255,0.18) !important; }
-    #mobile-menu                       { background: rgba(26,26,46,0.96); backdrop-filter: blur(18px); }
-    #mobile-menu a.mobile-nav-link     { color: rgba(255,255,255,0.68) !important; }
-    #mobile-menu a.mobile-nav-link:hover { color: rgba(255,255,255,1) !important; background: rgba(255,255,255,0.06) !important; }
-    #mobile-menu                       { border-top-color: rgba(255,255,255,0.08) !important; }
-
     #navbar.scrolled {
-      background: rgba(255,255,255,0.72);
-      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
-      border-bottom-color: rgba(26,26,46,0.07);
-      box-shadow: 0 1px 24px rgba(0,0,0,0.06);
+      background: rgba(20,41,77,0.94);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom-color: rgba(255,255,255,0.08);
+      box-shadow: 0 6px 26px rgba(10,20,40,0.28);
     }
-    #navbar.scrolled .text-slate-light         { color: var(--slate) !important; }
-    #navbar.scrolled .hover\:text-white:hover  { color: var(--ink-body) !important; }
-    #navbar.scrolled #hamburger                { color: var(--ink-body) !important; border-color: rgba(26,26,46,0.16) !important; }
-    #navbar.scrolled #mobile-menu              { background: #fff; }
-    #navbar.scrolled #mobile-menu a.mobile-nav-link       { color: var(--slate) !important; }
-    #navbar.scrolled #mobile-menu a.mobile-nav-link:hover { color: var(--ink-body) !important; background: rgba(26,26,46,0.04) !important; }
-    #navbar.scrolled #mobile-menu { border-top-color: rgba(26,26,46,0.08) !important; }
+    .nav-logo { height: 92px; width: auto; display: block; transition: height 0.3s cubic-bezier(0.4,0,0.2,1); }
+    #navbar.scrolled .nav-logo { height: 82px; }
+    @media (max-width: 1023px) { .nav-logo { height: 64px; } #navbar.scrolled .nav-logo { height: 58px; } }
 
-    /* ── Nav animated underline ── */
-    .nav-link { position: relative; }
+    .nav-link {
+      position: relative; color: rgba(255,255,255,0.82); font-weight: 600; font-size: 15px;
+      transition: color 0.2s cubic-bezier(0.4,0,0.2,1);
+    }
+    .nav-link:hover { color: #fff; }
     .nav-link::after {
-      content: ''; position: absolute; bottom: -2px; left: 0;
-      width: 0; height: 2px; background: var(--glass-primary);
+      content: ''; position: absolute; bottom: -6px; left: 0;
+      width: 0; height: 2px; background: var(--accent);
       transition: width 0.25s cubic-bezier(0.4,0,0.2,1);
     }
     .nav-link:hover::after { width: 100%; }
 
-    /* ── Services dropdown (desktop) ── */
+    /* ── Nav dropdowns (Services + Locations) ── */
     .nav-dropdown { position: relative; }
-    .nav-dropdown-trigger { display: inline-flex; align-items: center; gap: 5px; }
+    .nav-dropdown-trigger { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
     .nav-dropdown-trigger .nav-chev { transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); }
     .nav-dropdown:hover .nav-chev,
     .nav-dropdown:focus-within .nav-chev { transform: rotate(180deg); }
     .nav-dropdown-menu {
       position: absolute; top: 100%; left: 50%;
-      margin-top: 14px; min-width: 252px; padding: 8px;
-      background: rgba(26,26,46,0.97); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255,255,255,0.08); border-radius: 14px;
-      box-shadow: 0 18px 48px rgba(0,0,0,0.34), 0 2px 8px rgba(0,0,0,0.18);
+      margin-top: 16px; min-width: 256px; padding: 8px;
+      background: rgba(20,41,77,0.98); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.09); border-radius: 14px;
+      box-shadow: 0 18px 48px rgba(8,16,34,0.44), 0 2px 8px rgba(8,16,34,0.24);
       opacity: 0; visibility: hidden; pointer-events: none;
       transform: translateX(-50%) translateY(8px);
       transition: opacity 0.22s cubic-bezier(0.4,0,0.2,1), transform 0.22s cubic-bezier(0.4,0,0.2,1);
       z-index: 60;
     }
-    .nav-dropdown-menu::before { content: ''; position: absolute; top: -14px; left: 0; right: 0; height: 14px; }
+    .nav-dropdown-menu::before { content: ''; position: absolute; top: -16px; left: 0; right: 0; height: 16px; }
     .nav-dropdown:hover .nav-dropdown-menu,
     .nav-dropdown:focus-within .nav-dropdown-menu {
       opacity: 1; visibility: visible; pointer-events: auto;
       transform: translateX(-50%) translateY(0);
     }
     .nav-dropdown-menu a {
-      display: block; padding: 10px 14px; border-radius: 9px;
+      display: block; padding: 11px 14px; border-radius: 9px;
       font-size: 14px; font-weight: 500; line-height: 1.3; white-space: nowrap;
-      color: rgba(255,255,255,0.70);
-      transition: color 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s cubic-bezier(0.4,0,0.2,1);
+      color: rgba(255,255,255,0.74);
+      transition: color 0.15s, background 0.15s;
     }
-    .nav-dropdown-menu a:hover { color: #fff; background: rgba(255,255,255,0.07); }
-    .nav-dropdown-menu a[aria-current="page"] { color: #fff; font-weight: 700; background: rgba(230,57,70,0.16); }
-    #navbar.scrolled .nav-dropdown-menu {
-      background: rgba(255,255,255,0.98); border-color: rgba(26,26,46,0.08);
-      box-shadow: 0 18px 48px rgba(26,26,46,0.14), 0 2px 8px rgba(26,26,46,0.06);
-    }
-    #navbar.scrolled .nav-dropdown-menu a { color: var(--slate); }
-    #navbar.scrolled .nav-dropdown-menu a:hover { color: var(--ink-body); background: rgba(26,26,46,0.04); }
-    #navbar.scrolled .nav-dropdown-menu a[aria-current="page"] { color: var(--ink-body); background: rgba(230,57,70,0.12); }
+    .nav-dropdown-menu a:hover { color: #fff; background: rgba(255,255,255,0.08); }
+    .nav-dropdown-menu a .menu-sub { display: block; font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.45); margin-top: 1px; }
+    .nav-dropdown-menu a:hover .menu-sub { color: rgba(255,255,255,0.62); }
+    /* Locations dropdown — grouped hub + nested satellites (SHARED structure) */
+    .nav-dropdown-menu--locations { min-width: 272px; }
+    .loc-group + .loc-group { border-top: 1px solid rgba(255,255,255,0.09); margin-top: 4px; padding-top: 4px; }
+    .nav-dropdown-menu a.loc-hub { font-weight: 700; color: rgba(255,255,255,0.92); }
+    .loc-sats { display: flex; flex-direction: column; margin: 2px 0 4px 14px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.14); }
+    .loc-sats a { padding: 8px 12px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.58); }
+    .loc-sats a:hover { color: #fff; background: rgba(255,255,255,0.06); }
+    .loc-sats a[aria-current="page"] { color: #fff; font-weight: 700; background: rgba(255,161,29,0.16); }
 
-    /* ── Services dropdown (mobile) ── */
-    .mobile-services-toggle {
-      display: flex; align-items: center; justify-content: space-between; width: 100%;
-      background: none; border: none; cursor: pointer; font: inherit; text-align: left;
-      color: rgba(255,255,255,0.68);
-      transition: color 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s cubic-bezier(0.4,0,0.2,1);
-    }
-    .mobile-services-toggle:hover { color: #fff; background: rgba(255,255,255,0.06); }
-    .mobile-services-toggle .nav-chev { transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); flex-shrink: 0; }
-    .mobile-services-toggle[aria-expanded="true"] .nav-chev { transform: rotate(180deg); }
-    .mobile-services-submenu {
-      display: none; flex-direction: column; gap: 2px;
-      margin: 2px 0 2px 14px; padding-left: 10px;
-      border-left: 1px solid rgba(255,255,255,0.12);
-    }
-    .mobile-services-submenu.open { display: flex; }
-    .mobile-services-submenu a {
-      padding: 9px 12px; border-radius: 8px; font-size: 14px; font-weight: 500;
-      color: rgba(255,255,255,0.58);
-      transition: color 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s cubic-bezier(0.4,0,0.2,1);
-    }
-    .mobile-services-submenu a:hover { color: #fff; background: rgba(255,255,255,0.06); }
-    .mobile-services-submenu a[aria-current="page"] { color: #fff; font-weight: 700; }
-    #navbar.scrolled .mobile-services-toggle { color: var(--slate); }
-    #navbar.scrolled .mobile-services-toggle:hover { color: var(--ink-body); background: rgba(26,26,46,0.04); }
-    #navbar.scrolled .mobile-services-submenu { border-left-color: rgba(26,26,46,0.10); }
-    #navbar.scrolled .mobile-services-submenu a { color: var(--slate); }
-    #navbar.scrolled .mobile-services-submenu a:hover { color: var(--ink-body); background: rgba(26,26,46,0.04); }
-
-    /* ── Hero — real photo background ── */
-    .hero-bg { background: #1A1A2E; }
-    .hero-vignette {
-      background: radial-gradient(ellipse 120% 100% at 50% 50%, transparent 35%, rgba(0,0,0,0.50) 100%);
-      pointer-events: none;
-    }
-    .hero-bg .trust-badge {
-      background: rgba(230,57,70,0.12);
-      border-color: rgba(230,57,70,0.28);
-      color: var(--glass-pale);
-    }
-    .hero-bg .btn-outline { color: rgba(255,255,255,0.88); border-color: rgba(255,255,255,0.20); }
-    .hero-bg .btn-outline:hover { border-color: rgba(230,57,70,0.50); background: rgba(26,26,46,0.14); transform: translateY(-2px); }
-    @media (max-width: 767px) { .hero-text-block h1 { font-size: 2.15rem !important; } }
-
-    /* ── Buttons ── */
+    /* ===== Buttons ===== */
     .btn-primary {
-      background: var(--ember); color: #fff;
-      font-weight: 700; border-radius: 8px; padding: 14px 28px; font-size: 15px;
-      letter-spacing: 0.01em;
-      box-shadow: 0 4px 18px rgba(230,57,70,0.30);
-      transition: transform 0.18s cubic-bezier(0.4,0,0.2,1),
-                  box-shadow 0.18s cubic-bezier(0.4,0,0.2,1),
-                  background 0.18s cubic-bezier(0.4,0,0.2,1);
-      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: var(--navy);
+      font-weight: 800; border-radius: 8px; padding: 14px 26px; font-size: 15px;
+      letter-spacing: 0.01em; font-family: 'Barlow', sans-serif;
+      box-shadow: 0 4px 18px rgba(255,161,29,0.32);
+      transition: transform 0.18s cubic-bezier(0.4,0,0.2,1), box-shadow 0.18s, background 0.18s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     }
-    .btn-primary:hover  { background: var(--ember-hover); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(230,57,70,0.38); }
-    .btn-primary:active { transform: translateY(0); box-shadow: 0 2px 10px rgba(230,57,70,0.22); }
-    .btn-primary:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+    .btn-primary:hover  { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(255,161,29,0.42); }
+    .btn-primary:active { transform: translateY(0); box-shadow: 0 2px 10px rgba(255,161,29,0.26); }
+    .btn-primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
+    /* Call button — on a satellite this resolves to the Harlingen market number (San Benito is served from Harlingen) */
+    .btn-call {
+      background: rgba(255,255,255,0.06); color: #fff;
+      font-weight: 700; border: 1.5px solid rgba(255,255,255,0.24);
+      border-radius: 8px; padding: 12px 22px; font-size: 15px;
+      transition: transform 0.18s, border-color 0.18s, background 0.18s;
+      display: inline-flex; align-items: center; gap: 10px; text-align: left;
+    }
+    .btn-call:hover { border-color: var(--accent); background: rgba(255,161,29,0.12); transform: translateY(-2px); }
+    .btn-call:active { transform: translateY(0); }
+    .btn-call:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .btn-call .call-city { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); line-height: 1.2; }
+    .btn-call .call-num  { display: block; font-family: 'Barlow', sans-serif; font-weight: 800; font-size: 16px; line-height: 1.2; letter-spacing: -0.01em; }
+
+    /* Outline button — navy on light surfaces */
     .btn-outline {
-      background: transparent; color: var(--ink-body);
-      font-weight: 600; border: 1.5px solid rgba(26,26,46,0.22);
-      border-radius: 8px; padding: 13px 28px; font-size: 15px;
-      transition: transform 0.18s cubic-bezier(0.4,0,0.2,1),
-                  border-color 0.18s cubic-bezier(0.4,0,0.2,1),
-                  background 0.18s cubic-bezier(0.4,0,0.2,1);
-      display: inline-flex; align-items: center; gap: 8px;
+      background: transparent; color: var(--navy);
+      font-weight: 700; border: 1.5px solid rgba(27,58,107,0.28);
+      border-radius: 8px; padding: 13px 26px; font-size: 15px; font-family: 'Barlow', sans-serif;
+      transition: transform 0.18s, border-color 0.18s, background 0.18s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     }
-    .btn-outline:hover  { border-color: var(--glass-primary); background: rgba(26,26,46,0.05); transform: translateY(-2px); }
+    .btn-outline:hover  { border-color: var(--navy); background: rgba(27,58,107,0.05); transform: translateY(-2px); }
     .btn-outline:active { transform: translateY(0); }
-    .btn-outline:focus-visible { outline: 2px solid var(--glass-primary); outline-offset: 3px; }
+    .btn-outline:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
+    .on-dark .btn-outline { color: #fff; border-color: rgba(255,255,255,0.28); }
+    .on-dark .btn-outline:hover { border-color: var(--accent); background: rgba(255,255,255,0.06); }
 
-    /* ── Cards ── */
-    .service-card {
-      background: #fff; border: 1px solid rgba(26,26,46,0.07); border-radius: 16px; padding: 30px;
-      box-shadow: 0 1px 2px rgba(26,26,46,0.05), 0 6px 18px rgba(26,26,46,0.10), 0 16px 40px rgba(26,26,46,0.09), 0 0 0 1px rgba(26,26,46,0.05);
-      transition: transform 0.24s cubic-bezier(0.34,1.56,0.64,1),
-                  box-shadow 0.24s cubic-bezier(0.4,0,0.2,1),
-                  border-color 0.24s cubic-bezier(0.4,0,0.2,1);
+    /* ===== Hero ===== */
+    .hero-bg {
+      position: relative; background: var(--navy-deep);
+      /* SHARED hero photo (brand_assets/hero.jpg) — navy/gold dusk condenser; left-weighted dark space for the headline. Do NOT swap per city. */
+      background-image:
+        linear-gradient(90deg, rgba(12,22,40,0.86) 0%, rgba(12,22,40,0.64) 34%, rgba(12,22,40,0.32) 60%, rgba(12,22,40,0.12) 100%),
+        linear-gradient(180deg, rgba(12,22,40,0.22) 0%, rgba(12,22,40,0.04) 42%, rgba(12,22,40,0.12) 70%, rgba(12,22,40,0.58) 100%),
+        url("/brand_assets/hero.jpg");
+      background-size: cover; background-position: center;
     }
-    .service-card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 4px 12px rgba(0,0,0,0.06), 0 20px 48px rgba(26,26,46,0.13), 0 0 0 1.5px rgba(26,26,46,0.20);
-      border-color: transparent;
+    .hero-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 1;
+      background: radial-gradient(ellipse 120% 100% at 50% 45%, transparent 35%, rgba(8,16,34,0.55) 100%);
     }
-    .service-card:focus-visible { outline: 2px solid var(--glass-primary); outline-offset: 3px; }
+    .hero-eyebrow { color: rgba(255,255,255,0.72); }
+    .hero-eyebrow .dot { color: var(--accent); }
+    @media (max-width: 767px) {
+      .hero-text-block h1 { font-size: 2.2rem !important; }
+      .hero-bg {
+        background-position: 76% center;
+        background-image:
+          linear-gradient(90deg, rgba(12,22,40,0.88) 0%, rgba(12,22,40,0.66) 38%, rgba(12,22,40,0.44) 68%, rgba(12,22,40,0.30) 100%),
+          linear-gradient(180deg, rgba(12,22,40,0.22) 0%, rgba(12,22,40,0.04) 42%, rgba(12,22,40,0.12) 70%, rgba(12,22,40,0.58) 100%),
+          url("/brand_assets/hero.jpg");
+      }
+    }
 
+    /* Breadcrumb (visible trail — mirrors BreadcrumbList schema) */
+    .crumb { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 9px; font-size: 13px; font-weight: 600; }
+    .crumb a { color: rgba(255,255,255,0.7); transition: color 0.15s; }
+    .crumb a:hover { color: #fff; }
+    .crumb .sep { color: rgba(255,255,255,0.38); }
+    .crumb .current { color: var(--accent); }
+
+    /* Hero trust pills */
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 15px; border-radius: 100px; font-size: 13px; font-weight: 600; color: #fff; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.16); }
+    .pill svg { color: var(--accent); flex-shrink: 0; }
+
+    /* ===== Section title accent ===== */
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 13px;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent-ink);
+    }
+    .eyebrow::before { content: ''; width: 26px; height: 2px; background: var(--accent); border-radius: 2px; }
+    .on-dark .eyebrow { color: var(--accent); }
+
+    /* ===== Cards ===== */
     .feature-card {
-      background: #fff; border: 1px solid rgba(26,26,46,0.07); border-radius: 16px; padding: 28px 24px;
-      box-shadow: 0 1px 2px rgba(26,26,46,0.05), 0 6px 18px rgba(26,26,46,0.09), 0 16px 38px rgba(26,26,46,0.08);
+      background: #fff; border: 1px solid rgba(27,58,107,0.08); border-radius: 16px; padding: 28px 24px;
+      box-shadow: 0 1px 2px rgba(27,58,107,0.05), 0 6px 18px rgba(27,58,107,0.08), 0 16px 38px rgba(27,58,107,0.07);
       transition: transform 0.24s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.24s cubic-bezier(0.4,0,0.2,1);
     }
-    .feature-card:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(0,0,0,0.06), 0 16px 36px rgba(26,26,46,0.11); }
+    .feature-card:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(27,58,107,0.07), 0 16px 36px rgba(27,58,107,0.12); }
 
-    /* ── Insurance pill ── */
-    .insurer-pill {
-      background: rgba(26,26,46,0.07); border: 1px solid rgba(26,26,46,0.16);
-      border-radius: 100px; padding: 8px 20px; font-size: 14px; font-weight: 600;
-      color: var(--glass-primary); display: inline-flex; align-items: center;
-      transition: background 0.18s, border-color 0.18s, transform 0.18s cubic-bezier(0.34,1.56,0.64,1);
-    }
-    .insurer-pill:hover { background: rgba(26,26,46,0.14); border-color: rgba(26,26,46,0.30); transform: translateY(-1px); }
-
-    /* ── Badges & accents ── */
-    .trust-badge {
-      background: rgba(26,26,46,0.07); border: 1px solid rgba(26,26,46,0.15);
-      border-radius: 100px; padding: 6px 14px; font-size: 13px; font-weight: 500;
-      color: var(--glass-primary); display: inline-flex; align-items: center; gap: 6px;
-    }
-    .section-title-accent {
-      display: inline-block; width: 64px; height: 3px;
-      background: linear-gradient(90deg, transparent 0%, var(--ember) 25%, var(--ember) 75%, transparent 100%);
-      border-radius: 2px; margin-bottom: 12px;
-    }
     .icon-wrap {
       width: 48px; height: 48px;
-      background: linear-gradient(135deg, rgba(26,26,46,0.10) 0%, rgba(26,26,46,0.06) 100%);
-      border: 1px solid rgba(26,26,46,0.14); border-radius: 12px;
+      background: linear-gradient(135deg, rgba(255,161,29,0.16) 0%, rgba(255,161,29,0.07) 100%);
+      border: 1px solid rgba(255,161,29,0.28); border-radius: 12px;
       display: flex; align-items: center; justify-content: center;
       margin-bottom: 16px; flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(26,26,46,0.09), inset 0 1px 0 rgba(255,255,255,0.60);
-    }
-    .trust-icon {
-      width: 44px; height: 44px;
-      background: linear-gradient(135deg, rgba(26,26,46,0.10) 0%, rgba(26,26,46,0.06) 100%);
-      border: 1px solid rgba(26,26,46,0.14); border-radius: 12px;
-      display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-      box-shadow: 0 2px 8px rgba(26,26,46,0.09), inset 0 1px 0 rgba(255,255,255,0.60);
+      box-shadow: 0 2px 8px rgba(27,58,107,0.08), inset 0 1px 0 rgba(255,255,255,0.6);
     }
     .link-arrow {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 14px; font-weight: 600; color: var(--glass-primary);
-      transition: color 0.18s cubic-bezier(0.4,0,0.2,1), gap 0.18s cubic-bezier(0.4,0,0.2,1);
+      display: inline-flex; align-items: center; gap: 6px; margin-top: auto;
+      font-family: 'Barlow', sans-serif; font-size: 14px; font-weight: 700; color: var(--accent-ink);
+      transition: color 0.18s, gap 0.18s;
     }
-    .link-arrow:hover { color: var(--glass-hover); gap: 10px; }
-    .link-arrow:focus-visible { outline: 2px solid var(--glass-primary); outline-offset: 2px; border-radius: 4px; }
+    .link-arrow:hover { color: var(--accent-hover); gap: 10px; }
 
-    /* ── Area card ── */
-    .area-card {
-      background: linear-gradient(135deg, rgba(26,26,46,0.04) 0%, rgba(26,26,46,0.015) 100%), #fff;
-      border: 1px solid rgba(26,26,46,0.12); border-radius: 18px; padding: 36px 40px;
-      box-shadow: 0 1px 3px rgba(26,26,46,0.05), 0 10px 28px rgba(26,26,46,0.10), 0 22px 56px rgba(26,26,46,0.09), 0 0 0 1px rgba(26,26,46,0.06);
+    /* ===== Hub reference card (satellite → parent hub link band) ===== */
+    .hub-card {
+      background: linear-gradient(135deg, rgba(27,58,107,0.035) 0%, rgba(27,58,107,0.01) 100%), #fff;
+      border: 1px solid rgba(27,58,107,0.12); border-radius: 20px; padding: 34px 36px;
+      box-shadow: 0 1px 3px rgba(27,58,107,0.05), 0 12px 32px rgba(27,58,107,0.10), 0 24px 60px rgba(27,58,107,0.08), 0 0 0 1px rgba(27,58,107,0.05);
     }
-    .area-dot {
-      width: 8px; height: 8px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--glass-primary), var(--glass-hover));
-      box-shadow: 0 0 6px rgba(26,26,46,0.40); flex-shrink: 0;
+    .hub-card .hub-ico {
+      width: 44px; height: 44px; border-radius: 12px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, rgba(255,161,29,0.16), rgba(255,161,29,0.07));
+      border: 1px solid rgba(255,161,29,0.28); color: var(--accent-ink);
+    }
+    /* Call chip (navy on light) reused in the hub band */
+    .hub-call {
+      display: inline-flex; align-items: center; gap: 11px;
+      padding: 11px 17px; border-radius: 10px; background: #fff;
+      border: 1.5px solid rgba(27,58,107,0.18);
+      font-family: 'Barlow', sans-serif; font-weight: 800; color: var(--navy);
+      box-shadow: 0 1px 2px rgba(27,58,107,0.05), 0 6px 16px rgba(27,58,107,0.06);
+      transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s, background 0.18s;
+    }
+    .hub-call:hover { border-color: var(--accent); background: #FFF7EA; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(27,58,107,0.06), 0 12px 26px rgba(255,161,29,0.16); }
+    .hub-call:active { transform: translateY(0); }
+    .hub-call:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .hub-call svg { color: var(--accent-ink); flex-shrink: 0; }
+    .hub-call .hc-city { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); line-height: 1.2; }
+    .hub-call .hc-num  { display: block; font-size: 15px; line-height: 1.2; letter-spacing: -0.01em; }
+
+    /* ===== Request a Free Quote (GHL LeadConnector inline form) ===== */
+    .check-item span.ci-text { color: var(--slate); line-height: 1.5; font-weight: 500; }
+    .check-item span.ci-text b { color: var(--navy); font-weight: 700; }
+    .check-list { display: grid; grid-template-columns: 1fr; gap: 13px 22px; }
+    @media (min-width: 640px) { .check-list { grid-template-columns: 1fr 1fr; } }
+    .check-item { display: flex; align-items: flex-start; gap: 11px; }
+    .check-ico {
+      flex-shrink: 0; width: 26px; height: 26px; border-radius: 8px; margin-top: 1px;
+      display: flex; align-items: center; justify-content: center;
+      background: linear-gradient(135deg, rgba(255,161,29,0.18), rgba(255,161,29,0.08));
+      border: 1px solid rgba(255,161,29,0.32); color: var(--accent-ink);
+    }
+    .quote-form-card {
+      position: relative;
+      background: linear-gradient(180deg, #F6F9FD 0%, #EEF3FA 100%);
+      border: 1px solid rgba(27,58,107,0.10);
+      border-radius: 20px;
+      padding: 14px;
+      box-shadow: 0 1px 3px rgba(27,58,107,0.06), 0 18px 44px rgba(27,58,107,0.14), 0 30px 70px rgba(27,58,107,0.08);
+    }
+    .quote-form-card::before {
+      content: ''; position: absolute; left: 24px; right: 24px; top: 0; height: 3px;
+      border-radius: 0 0 3px 3px;
+      background: linear-gradient(90deg, var(--accent) 0%, #FFC062 100%);
+    }
+    /* CRITICAL: the iframe uses height:100%, so its container needs a real height or it collapses.
+       min-height reserves space before form_embed.js loads; once the loader posts the true content
+       height and sets the iframe's inline height, the container grows past this floor to fit it. */
+    .quote-form-embed { width: 100%; min-height: 654px; }
+    @media (max-width: 640px) { .quote-form-embed { min-height: 700px; } }
+
+    /* Call fallback on the light form section */
+    .quote-call {
+      display: inline-flex; align-items: center; gap: 11px;
+      padding: 11px 17px; border-radius: 10px; background: #fff;
+      border: 1.5px solid rgba(27,58,107,0.18);
+      font-family: 'Barlow', sans-serif; font-weight: 800; color: var(--navy);
+      box-shadow: 0 1px 2px rgba(27,58,107,0.05), 0 6px 16px rgba(27,58,107,0.06);
+      transition: border-color 0.18s, transform 0.18s, box-shadow 0.18s, background 0.18s;
+    }
+    .quote-call:hover { border-color: var(--accent); background: #FFF7EA; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(27,58,107,0.06), 0 12px 26px rgba(255,161,29,0.16); }
+    .quote-call:active { transform: translateY(0); }
+    .quote-call:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .quote-call svg { color: var(--accent-ink); flex-shrink: 0; }
+    .quote-call .qc-city { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-ink); line-height: 1.2; }
+    .quote-call .qc-num  { display: block; font-size: 15px; line-height: 1.2; letter-spacing: -0.01em; }
+
+    /* ===== Final CTA ===== */
+    .final-cta {
+      position: relative; background: var(--navy-deep);
+      /* SHARED final-CTA photo (brand_assets/cta-background.jpeg) — dusk street, navy sky, gold horizon. Do NOT swap per city. */
+      background-image:
+        linear-gradient(180deg,
+          rgba(13,24,44,0.56) 0%,
+          rgba(13,24,44,0.60) 20%,
+          rgba(13,24,44,0.74) 50%,
+          rgba(13,24,44,0.80) 76%,
+          rgba(13,24,44,0.86) 100%),
+        url("/brand_assets/cta-background.jpeg");
+      background-size: cover; background-position: center;
     }
 
-    /* ── Stars ── */
-    .stars { color: #F59E0B; letter-spacing: 1px; }
+    /* ===== Shared media frame (intro photo) ===== */
+    .media-frame {
+      position: relative; border-radius: 20px; overflow: hidden; background: var(--navy);
+      box-shadow: 0 1px 3px rgba(27,58,107,0.06), 0 16px 40px rgba(27,58,107,0.16), 0 30px 70px rgba(27,58,107,0.10), 0 0 0 1px rgba(27,58,107,0.05);
+    }
+    .media-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .media-frame::after {
+      content: ''; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(to top, rgba(20,41,77,0.26) 0%, transparent 42%);
+    }
 
-    /* ── Mobile menu ── */
-    #mobile-menu { display: none; }
+    /* ===== Service text cards (image-free, uniform grid) ===== */
+    .svc-card {
+      position: relative; display: flex; flex-direction: column; background: #fff;
+      border: 1px solid rgba(27,58,107,0.09); border-radius: 16px; padding: 30px 26px 28px;
+      box-shadow: 0 1px 2px rgba(27,58,107,0.05), 0 8px 24px rgba(27,58,107,0.09), 0 18px 44px rgba(27,58,107,0.07);
+      transition: transform 0.24s cubic-bezier(0.34,1.56,0.64,1), box-shadow 0.24s cubic-bezier(0.4,0,0.2,1), border-color 0.24s;
+    }
+    .svc-card:hover { transform: translateY(-5px); box-shadow: 0 4px 12px rgba(27,58,107,0.06), 0 22px 50px rgba(27,58,107,0.14); border-color: rgba(255,161,29,0.40); }
+    .svc-card:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .svc-card .link-arrow { margin-top: auto; padding-top: 18px; }
+    .svc-flagship { border-color: rgba(255,161,29,0.40); }
+    .svc-flagship::before {
+      content: ''; position: absolute; top: 0; left: 26px; right: 26px; height: 3px;
+      border-radius: 0 0 3px 3px; background: linear-gradient(90deg, var(--accent), var(--accent-hover));
+    }
+    .svc-tag {
+      display: inline-flex; align-items: center; align-self: flex-start; margin-bottom: 14px;
+      font-family: 'Barlow', sans-serif; font-weight: 800; font-size: 10.5px; letter-spacing: 0.10em; text-transform: uppercase;
+      padding: 4px 10px; border-radius: 100px; background: #FFF1D9; color: var(--accent-ink); border: 1px solid rgba(255,161,29,0.34);
+    }
+
+    /* ===== FAQ ===== */
+    .faq-item {
+      border: 1px solid rgba(27,58,107,0.10); border-radius: 14px; background: #fff; margin-bottom: 14px;
+      box-shadow: 0 1px 2px rgba(27,58,107,0.04), 0 6px 18px rgba(27,58,107,0.06); overflow: hidden;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+    .faq-item[open] { border-color: rgba(255,161,29,0.34); box-shadow: 0 4px 12px rgba(27,58,107,0.06), 0 14px 34px rgba(27,58,107,0.10); }
+    .faq-item summary {
+      list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 22px 24px; font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 17px; color: var(--navy);
+    }
+    .faq-item summary::-webkit-details-marker { display: none; }
+    .faq-item summary .faq-chev { flex-shrink: 0; transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); color: var(--accent-ink); }
+    .faq-item[open] summary .faq-chev { transform: rotate(180deg); }
+    .faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: 12px; }
+    .faq-item .faq-a { padding: 0 24px 22px; color: var(--slate); line-height: 1.7; }
+
+    /* ===== Mobile menu ===== */
+    #mobile-menu { display: none; background: rgba(20,41,77,0.98); backdrop-filter: blur(18px); border-top: 1px solid rgba(255,255,255,0.08); }
     #mobile-menu.open { display: block; }
-
-    /* ── Scroll animations ── */
-    .fade-up {
-      opacity: 0; transform: translateY(24px);
-      transition: opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1);
+    .mobile-nav-link { display: block; padding: 13px 8px; color: rgba(255,255,255,0.82); font-weight: 600; border-radius: 8px; transition: color 0.15s, background 0.15s; }
+    .mobile-nav-link:hover { color: #fff; background: rgba(255,255,255,0.06); }
+    .mobile-collapse-toggle {
+      display: flex; align-items: center; justify-content: space-between; width: 100%;
+      padding: 13px 8px; background: none; border: none; cursor: pointer; font: inherit; text-align: left;
+      color: rgba(255,255,255,0.82); font-weight: 600; border-radius: 8px;
     }
+    .mobile-collapse-toggle .nav-chev { transition: transform 0.25s; }
+    .mobile-collapse-toggle[aria-expanded="true"] .nav-chev { transform: rotate(180deg); }
+    .mobile-submenu { display: none; flex-direction: column; gap: 2px; margin: 0 0 6px 14px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.14); }
+    .mobile-submenu.open { display: flex; }
+    .mobile-submenu a { padding: 10px 12px; border-radius: 8px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.62); transition: color 0.15s, background 0.15s; }
+    .mobile-submenu a:hover { color: #fff; background: rgba(255,255,255,0.06); }
+    /* Locations (mobile) — grouped hub + nested satellites (SHARED structure) */
+    .mobile-submenu a.m-loc-hub { font-weight: 700; color: rgba(255,255,255,0.82); }
+    .m-loc-sats { display: flex; flex-direction: column; margin: 0 0 6px 12px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.12); }
+    .m-loc-sats a { padding: 8px 12px; font-size: 13px; color: rgba(255,255,255,0.55); }
+    .m-loc-sats a[aria-current="page"] { color: #fff; font-weight: 700; }
+
+    /* ===== Footer ===== */
+    .footer-logo { height: 108px; width: auto; }
+    .footer-link { color: rgba(255,255,255,0.62); transition: color 0.15s; }
+    .footer-link:hover { color: #fff; }
+    .footer-heading { font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+
+    /* ===== Reveal animation ===== */
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1); }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
 
-    /* ── Phone pulse ── */
-    .phone-pulse { animation: pulse-ring 2.5s cubic-bezier(0.4,0,0.6,1) infinite; }
-    @keyframes pulse-ring {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(230,57,70,0.4); }
-      50%       { box-shadow: 0 0 0 10px rgba(230,57,70,0); }
-    }
-
-    /* ── Hero layout left-aligned on desktop ── */
-    @media (min-width: 1024px) {
-      .hero-outer {
-        max-width: none !important; margin-left: 0 !important; margin-right: 0 !important;
-        padding-left: clamp(48px, 5vw, 96px) !important; padding-right: 0 !important;
-      }
-      .hero-text-block { max-width: 600px !important; }
-    }
-
-    /* ── Scrollbar ── */
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: #F3F3F6; }
-    ::-webkit-scrollbar-thumb { background: #D0D0DA; border-radius: 3px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--glass-primary); }
-
-    /* ── Breadcrumb ── */
-    .breadcrumb { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 500; }
-    .breadcrumb a { color: rgba(255,255,255,0.55); transition: color 0.18s; }
-    .breadcrumb a:hover { color: rgba(255,255,255,0.90); }
-    .breadcrumb .sep { color: rgba(255,255,255,0.30); }
-    .breadcrumb .current { color: rgba(255,255,255,0.80); }
-  
-    /* ---- Atmospheric depth for light sections (grain + corner wash) ---- */
-    .atmo { position: relative; overflow: hidden; }
-    .atmo > * { position: relative; z-index: 1; }
-    .atmo::before {
-      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-      opacity: 0.05; background-size: 160px 160px;
-      background-image: url("data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='160'%20height='160'%3E%3Cfilter%20id='n'%3E%3CfeTurbulence%20type='fractalNoise'%20baseFrequency='0.85'%20numOctaves='2'%20stitchTiles='stitch'/%3E%3C/filter%3E%3Crect%20width='100%25'%20height='100%25'%20filter='url(%23n)'/%3E%3C/svg%3E");
-    }
-    .atmo::after {
-      content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
-      background: var(--wash, transparent);
-    }
-    .wash-navy-tr  { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(26,26,46,0.06) 0%, transparent 60%); }
-    .wash-navy-br  { --wash: radial-gradient(ellipse 55% 48% at 100% 100%, rgba(26,26,46,0.06) 0%, transparent 60%); }
-    .wash-navy-bl  { --wash: radial-gradient(ellipse 55% 48% at 0% 100%,   rgba(26,26,46,0.06) 0%, transparent 60%); }
-    .wash-ember-tl { --wash: radial-gradient(ellipse 55% 48% at 0% 0%,     rgba(230,57,70,0.05) 0%, transparent 60%); }
-    .wash-ember-tr { --wash: radial-gradient(ellipse 55% 48% at 100% 0%,   rgba(230,57,70,0.05) 0%, transparent 60%); }
-
-    /* ---- Insurance section: deep-navy treatment (page rhythm) ---- */
-    #insurance.dark-section {
-      background:
-        radial-gradient(ellipse 90% 70% at 12% 0%,   rgba(26,26,46,0.20) 0%, transparent 55%),
-        radial-gradient(ellipse 85% 65% at 100% 100%, rgba(230,57,70,0.08) 0%, transparent 52%),
-        #1A1A2E;
-    }
-    #insurance .area-card {
-      background: linear-gradient(135deg, rgba(255,255,255,0.055) 0%, rgba(255,255,255,0.02) 100%), rgba(22,22,38,0.45);
-      border: 1px solid rgba(255,255,255,0.10);
-      box-shadow: 0 1px 3px rgba(0,0,0,0.30), 0 20px 50px rgba(0,0,0,0.38), inset 0 1px 0 rgba(255,255,255,0.06);
-    }
-    #insurance .area-card > .text-center span { color: #F0888F !important; }
-    #insurance .area-card p { color: #A6A6B6 !important; }
-    #insurance .insurer-pill {
-      background: rgba(255,255,255,0.06); border-color: rgba(255,255,255,0.16); color: #D8D8E2;
-    }
-    #insurance .insurer-pill:hover {
-      background: rgba(255,255,255,0.12); border-color: rgba(230,57,70,0.45); transform: translateY(-1px);
-    }
-
-    /* ---- Why-Us section: deep-navy treatment (page rhythm, matches insurance) ---- */
-    #why-us.dark-section {
-      background:
-        radial-gradient(ellipse 90% 70% at 12% 0%,   rgba(26,26,46,0.20) 0%, transparent 55%),
-        radial-gradient(ellipse 85% 65% at 100% 100%, rgba(230,57,70,0.08) 0%, transparent 52%),
-        #1A1A2E;
-    }
-    #why-us .feature-card {
-      background: linear-gradient(135deg, rgba(255,255,255,0.055) 0%, rgba(255,255,255,0.02) 100%), rgba(22,22,38,0.45);
-      border: 1px solid rgba(255,255,255,0.10);
-      box-shadow: 0 1px 3px rgba(0,0,0,0.30), 0 20px 50px rgba(0,0,0,0.38), inset 0 1px 0 rgba(255,255,255,0.06);
-    }
-    #why-us .feature-card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 1px 3px rgba(0,0,0,0.30), 0 28px 62px rgba(0,0,0,0.46), inset 0 1px 0 rgba(255,255,255,0.08);
-    }
-    #why-us .icon-wrap {
-      background: rgba(26,26,46,0.22);
-      border: 1px solid rgba(230,57,70,0.30);
-      box-shadow: 0 2px 10px rgba(0,0,0,0.25), inset 0 1px 0 rgba(255,255,255,0.07);
-    }
-    #why-us .icon-wrap svg { stroke: var(--glass-light); }
-    #insurance strong { color: var(--ember) !important; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #EEF1F6; }
+    ::-webkit-scrollbar-thumb { background: #C3CDDD; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--navy-700); }
   </style>
+</head>
+<body>
 
-  <!-- Service Structured Data -->
+  <!-- ============================= NAV (SHARED — inherited verbatim from homepage chrome) ============================= -->
+  <nav id="navbar" aria-label="Primary">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="flex items-center justify-between py-2.5">
+        <a href="/" aria-label="Texas Heatwave AC and Heating — home" class="flex items-center shrink-0">
+          <img src="/brand_assets/texasheatwave-logo-nav.png" alt="Texas Heatwave AC and Heating" class="nav-logo" />
+        </a>
+
+        <!-- Desktop nav -->
+        <div class="hidden lg:flex items-center gap-8">
+          <!-- Services dropdown -->
+          <div class="nav-dropdown" tabindex="0">
+            <span class="nav-link nav-dropdown-trigger" role="button" aria-haspopup="true">
+              Services
+              <svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="/services/ac-repair/" role="menuitem">AC Repair</a>
+              <a href="/services/ac-installation-replacement/" role="menuitem">AC Installation &amp; Replacement</a>
+              <a href="/services/heating-repair-installation/" role="menuitem">Heating Repair &amp; Installation</a>
+              <a href="/services/hvac-maintenance-tune-ups/" role="menuitem">HVAC Maintenance &amp; Tune-Ups</a>
+              <a href="/services/emergency-hvac-service/" role="menuitem">Emergency HVAC Service</a>
+              <a href="/services/indoor-air-quality/" role="menuitem">Indoor Air Quality</a>
+            </div>
+          </div>
+
+          <!-- SHARED ZONE: Locations switcher — grouped hubs each with nested satellites. Do NOT modify during
+               satellite clone-and-localize pass (only the aria-current marker moves to the current page: San Benito). -->
+          <div class="nav-dropdown" tabindex="0">
+            <span class="nav-link nav-dropdown-trigger" role="button" aria-haspopup="true">
+              Locations
+              <svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+            <div class="nav-dropdown-menu nav-dropdown-menu--locations" role="menu">
+              <div class="loc-group">
+                <a href="/harlingen/" class="loc-hub" role="menuitem">Harlingen, TX<span class="menu-sub">(956) 536-8353 · Rio Grande Valley</span></a>
+                <div class="loc-sats">
+                  <a href="/san-benito/" role="menuitem" aria-current="page">San Benito</a>
+                  <a href="/weslaco/" role="menuitem">Weslaco</a>
+                  <a href="/brownsville/" role="menuitem">Brownsville</a>
+                </div>
+              </div>
+              <div class="loc-group">
+                <a href="/houston/" class="loc-hub" role="menuitem">Houston, TX<span class="menu-sub">(832) 455-0157 · Greater Houston</span></a>
+                <div class="loc-sats">
+                  <a href="/katy/" role="menuitem">Katy</a>
+                  <a href="/cypress/" role="menuitem">Cypress</a>
+                  <a href="/spring/" role="menuitem">Spring</a>
+                  <a href="/the-woodlands/" role="menuitem">The Woodlands</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /SHARED ZONE: Locations switcher -->
+
+          <a href="/about/" class="nav-link">About</a>
+          <a href="#quote" class="btn-primary">Get a Free Quote</a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button id="hamburger" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border" style="color:rgba(255,255,255,0.9); border-color:rgba(255,255,255,0.2);" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg id="ham-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+          <svg id="ham-close" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden">
+      <div class="px-5 py-4 space-y-1">
+        <button class="mobile-collapse-toggle" data-target="m-services" aria-expanded="false">
+          Services
+          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div id="m-services" class="mobile-submenu">
+          <a href="/services/ac-repair/">AC Repair</a>
+          <a href="/services/ac-installation-replacement/">AC Installation &amp; Replacement</a>
+          <a href="/services/heating-repair-installation/">Heating Repair &amp; Installation</a>
+          <a href="/services/hvac-maintenance-tune-ups/">HVAC Maintenance &amp; Tune-Ups</a>
+          <a href="/services/emergency-hvac-service/">Emergency HVAC Service</a>
+          <a href="/services/indoor-air-quality/">Indoor Air Quality</a>
+        </div>
+        <!-- SHARED ZONE: Locations switcher (mobile) — grouped hubs each with nested satellites (single column).
+             Do NOT modify during satellite clone pass (only the aria-current marker moves to San Benito). -->
+        <button class="mobile-collapse-toggle" data-target="m-locations" aria-expanded="false">
+          Locations
+          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </button>
+        <div id="m-locations" class="mobile-submenu">
+          <a href="/harlingen/" class="m-loc-hub">Harlingen, TX — (956) 536-8353</a>
+          <div class="m-loc-sats">
+            <a href="/san-benito/" aria-current="page">San Benito</a>
+            <a href="/weslaco/">Weslaco</a>
+            <a href="/brownsville/">Brownsville</a>
+          </div>
+          <a href="/houston/" class="m-loc-hub">Houston, TX — (832) 455-0157</a>
+          <div class="m-loc-sats">
+            <a href="/katy/">Katy</a>
+            <a href="/cypress/">Cypress</a>
+            <a href="/spring/">Spring</a>
+            <a href="/the-woodlands/">The Woodlands</a>
+          </div>
+        </div>
+        <!-- /SHARED ZONE: Locations switcher (mobile) -->
+        <a href="/about/" class="mobile-nav-link">About</a>
+        <a href="#quote" class="btn-primary w-full mt-3">Get a Free Quote</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================= HERO ============================= -->
+  <!-- CITY-SWAP: hero — San Benito local angle. Phone stays the Harlingen market number (956) 536-8353. -->
+  <header class="hero-bg on-dark min-h-[82vh] flex items-center" role="banner" aria-label="HVAC and AC Repair in San Benito, Texas">
+    <div class="hero-vignette"></div>
+    <div class="relative z-[2] w-full max-w-[1240px] mx-auto px-5 lg:px-8 pt-32 pb-20 lg:pt-40 lg:pb-28">
+      <div class="hero-text-block max-w-[720px]">
+        <!-- Visible breadcrumb — mirrors BreadcrumbList JSON-LD -->
+        <nav class="crumb mb-6" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span class="sep">/</span>
+          <span class="current" aria-current="page">San Benito</span>
+        </nav>
+
+        <p class="hero-eyebrow text-sm font-semibold tracking-wide mb-5">
+          Rio Grande Valley <span class="dot">·</span> Fully licensed &amp; insured <span class="dot">·</span> Family-owned
+        </p>
+        <h1 class="font-display font-800 text-white leading-[1.05] tracking-tight text-[2.6rem] sm:text-5xl lg:text-6xl mb-6">
+          HVAC &amp; AC Repair in San Benito, TX
+        </h1>
+        <p class="text-lg text-white/85 leading-body mb-9 max-w-[600px]">
+          In San Benito, folks still look out for their neighbors — and when the South Texas heat rolls in and your AC gives out, you want a local crew that treats you the same way. Texas Heatwave keeps San Benito homes and businesses cool through the long Valley summers, with honest work, upfront pricing, and repairs done right the first time. We're based just up US-77/83 in Harlingen, about ten minutes north.
+        </p>
+
+        <!-- CTA — the phone resolves to the Harlingen market number (San Benito is served from Harlingen) -->
+        <div class="flex flex-col sm:flex-row flex-wrap items-start gap-3.5 mb-8">
+          <a href="#quote" class="btn-primary text-base">Get a Free Quote</a>
+          <a href="tel:+19565368353" class="btn-call">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span><span class="call-city">Call Harlingen</span><span class="call-num">(956) 536-8353</span></span>
+          </a>
+        </div>
+
+        <!-- Trust pills -->
+        <div class="flex flex-wrap gap-3">
+          <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>Often same-day service</span>
+          <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>Licensed &amp; insured</span>
+          <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>Honest, upfront pricing</span>
+          <span class="pill"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 15 9l7 .5-5.5 4.5 2 7-6.5-4-6.5 4 2-7L2 9.5 9 9z"></path></svg>100% satisfaction guarantee</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============================= INTRO (San Benito local) ============================= -->
+  <!-- CITY-SWAP: intro — San Benito-specific opening + 1 body photo. -->
+  <section class="atmo wash-gold-tr bg-white py-20 lg:py-28" aria-labelledby="intro-heading">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+        <!-- Body photo (home8). NOTE: current pool image shows mechanical/equipment work; neutral, location-context alt. Flagged for real-photo swap. -->
+        <div class="media-frame fade-up" style="aspect-ratio:5/4;">
+          <img src="/brand_assets/home8.jpg" alt="Texas Heatwave AC and Heating install and service work in a San Benito, TX home's mechanical space" loading="lazy" />
+        </div>
+
+        <div class="fade-up">
+          <span class="eyebrow mb-4">Your San Benito HVAC team</span>
+          <h2 id="intro-heading" class="font-display font-800 text-navy text-3xl lg:text-[2.6rem] leading-tight tracking-tight mb-5">
+            Local AC &amp; heating for our San Benito neighbors
+          </h2>
+          <p class="text-slate text-lg leading-body mb-5">
+            Texas Heatwave serves San Benito from our Harlingen shop, just a short ten-mile run up US-77/83. Owner Miguel Ajpacaja started the family-owned company in 2023 after more than ten years in the trade, and our crew handles it all: from a quick AC repair off Sam Houston Boulevard downtown to a full system replacement out toward Rangerville Road, for homes and businesses across town.
+          </p>
+          <p class="text-slate leading-body mb-5">
+            San Benito is a close-knit Valley town — "Resaca City," with those slow, humid resacas winding through the neighborhoods. That water in the air, the long stretch of triple-digit afternoons, and the dust off the surrounding farm fields all make an air conditioner here run hard for most of the year. When a system never gets a break, small problems turn into big ones fast.
+          </p>
+          <p class="text-slate leading-body">
+            We're fully licensed and insured, we quote before we start, and we back small repairs with a 100% satisfaction guarantee. Straight talk and a fair price, every visit.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SERVICES OFFERED (SHARED structure — links to the 6 brand-wide service pages) ============================= -->
+  <!-- SHARED ZONE: service grid structure + card copy are brand-wide — do NOT rewrite per city during a satellite
+       clone pass (swap only the section heading/intro city references). -->
+  <section id="services" class="atmo wash-navy-bl bg-white py-20 lg:py-28 border-t border-[color:var(--line)]" aria-labelledby="services-heading">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="max-w-[680px] mb-14 fade-up">
+        <span class="eyebrow mb-4">Our HVAC services</span>
+        <h2 id="services-heading" class="font-display font-800 text-navy text-3xl lg:text-[2.6rem] leading-tight tracking-tight mb-4">
+          Complete heating &amp; cooling for San Benito
+        </h2>
+        <p class="text-slate text-lg leading-body">
+          From a fast AC repair on a 100-degree afternoon to a brand-new system install, our team handles it all for San Benito homes and businesses. Pick a service to learn more.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- FLAGSHIP: AC Repair -->
+        <a href="/services/ac-repair/" class="svc-card svc-flagship fade-up">
+          <span class="svc-tag">Most Requested</span>
+          <div class="icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.1 2.1-2.5-.7-.7-2.5 2.1-2.1z"></path></svg>
+          </div>
+          <h3 class="font-display font-800 text-navy text-xl mb-2">AC Repair</h3>
+          <p class="text-slate leading-body">Warm air, odd noises, or a system that won't kick on? We find the cause fast and get cool air flowing again — often the same visit.</p>
+          <span class="link-arrow">Explore AC repair
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </a>
+
+        <a href="/services/ac-installation-replacement/" class="svc-card fade-up">
+          <div class="icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="M2 9h20"></path><path d="M6 14h.01M10 14h.01M14 14h.01"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-xl mb-2">AC Installation &amp; Replacement</h3>
+          <p class="text-slate leading-body">Old unit driving up your bills? We size and install efficient systems built to handle South Texas summers.</p>
+          <span class="link-arrow">Learn more
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </a>
+
+        <a href="/services/heating-repair-installation/" class="svc-card fade-up">
+          <div class="icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V5a2 2 0 0 0-4 0v9.76a4 4 0 1 0 4 0z"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-xl mb-2">Heating Repair &amp; Installation</h3>
+          <p class="text-slate leading-body">Even down here, a winter cold front bites. We repair and install heaters that keep your home warm when the temperature drops.</p>
+          <span class="link-arrow">Learn more
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </a>
+
+        <a href="/services/hvac-maintenance-tune-ups/" class="svc-card fade-up">
+          <div class="icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 8 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H2a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 3.6 8a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H8a1.65 1.65 0 0 0 1-1.51V2a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V8a1.65 1.65 0 0 0 1.51 1H22a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-xl mb-2">HVAC Maintenance &amp; Tune-Ups</h3>
+          <p class="text-slate leading-body">A seasonal tune-up catches small problems early, lowers energy bills, and helps your system last longer.</p>
+          <span class="link-arrow">Learn more
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </a>
+
+        <a href="/services/emergency-hvac-service/" class="svc-card fade-up">
+          <div class="icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-xl mb-2">Emergency HVAC Service</h3>
+          <p class="text-slate leading-body">System down at the worst time? Call us and we'll get to you as fast as we can to make it right.</p>
+          <span class="link-arrow">Learn more
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </a>
+
+        <a href="/services/indoor-air-quality/" class="svc-card fade-up">
+          <div class="icon-wrap">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-xl mb-2">Indoor Air Quality</h3>
+          <p class="text-slate leading-body">Breathe easier with air purifiers, UV systems, better filters, and smart thermostats — including the Reme Halo.</p>
+          <span class="link-arrow">Learn more
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= WHY CHOOSE US (San Benito local trust) ============================= -->
+  <!-- CITY-SWAP: local-copy — San Benito-specific reasons. Confirmed claims only (no 24/7, no review counts). -->
+  <section class="atmo wash-gold-tl bg-white py-20 lg:py-28 border-t border-[color:var(--line)]" aria-labelledby="why-heading">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="max-w-[720px] mb-12 fade-up">
+        <span class="eyebrow mb-4">Why San Benito calls us</span>
+        <h2 id="why-heading" class="font-display font-800 text-navy text-3xl lg:text-[2.4rem] leading-tight tracking-tight mb-5">
+          A Valley crew that treats your home like a neighbor's
+        </h2>
+        <p class="text-slate text-lg leading-body">
+          San Benito is a tight-knit town, and we run every call that way — like we're helping out a neighbor down the street. We also know what our Valley climate does to a system: long runs of heat, thick humidity off the resacas, and farm-field dust that clogs a coil fast. Here's what San Benito homeowners and business owners count on us for.
+        </p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="feature-card fade-up">
+          <div class="icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-lg mb-2">Built for Valley heat &amp; humidity</h3>
+          <p class="text-slate leading-body">Near-year-round run time, humidity off the resacas, and dust off the surrounding farmland wear a system out fast. We service, size, and install for exactly these South Texas conditions.</p>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-lg mb-2">Licensed, insured &amp; state-certified</h3>
+          <p class="text-slate leading-body">Fully licensed and insured, and certified by the state of Texas (TDLR TACLA 132429E). You're covered every time our team is on the job.</p>
+        </div>
+
+        <div class="feature-card fade-up">
+          <div class="icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent-ink)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg>
+          </div>
+          <h3 class="font-display font-700 text-navy text-lg mb-2">Honest pricing, backed by a guarantee</h3>
+          <p class="text-slate leading-body">A local family business, not a call center. We quote before we start, and we stand behind small repairs with a 100% satisfaction guarantee and 30 days of labor coverage.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= HUB REFERENCE BAND (satellite → parent Harlingen hub) ============================= -->
+  <!-- CITY-SWAP: hub-ref — "Serving San Benito from our Harlingen location". The hub target (/harlingen/) and
+       Harlingen phone (956) 536-8353 stay constant. -->
+  <section class="atmo wash-navy-tr bg-white py-16 lg:py-20 border-t border-[color:var(--line)]" aria-labelledby="hub-heading">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="hub-card fade-up">
+        <div class="flex flex-col lg:flex-row lg:items-center gap-8 lg:gap-10">
+          <div class="flex items-start gap-4 flex-1 min-w-0">
+            <span class="hub-ico">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"></path></svg>
+            </span>
+            <div>
+              <span class="eyebrow mb-3">Your local HVAC team</span>
+              <h2 id="hub-heading" class="font-display font-800 text-navy text-2xl lg:text-3xl leading-tight tracking-tight mb-3">
+                Serving San Benito from our Harlingen location
+              </h2>
+              <p class="text-slate leading-body max-w-[620px]">
+                Texas Heatwave is based just up US-77/83 in Harlingen — only about ten miles north — so San Benito gets the same local, licensed crew with a quick drive, no distant call center. Visit our Harlingen page for our full address, hours, map, and service details across the Rio Grande Valley.
+              </p>
+            </div>
+          </div>
+
+          <div class="flex flex-col sm:flex-row lg:flex-col gap-3 lg:shrink-0 lg:min-w-[220px]">
+            <a href="/harlingen/" class="btn-primary w-full sm:flex-1 lg:w-full">Visit our Harlingen page
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="tel:+19565368353" class="hub-call w-full sm:flex-1 lg:w-full">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span><span class="hc-city">Call Harlingen</span><span class="hc-num">(956) 536-8353</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= REQUEST A FREE QUOTE (GHL inline form — SHARED template block) ============================= -->
+  <section id="quote" class="atmo wash-navy-bl bg-white py-20 lg:py-28 border-t border-[color:var(--line)]" aria-labelledby="quote-heading">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+
+        <!-- Pitch / trust column -->
+        <div class="lg:col-span-5 fade-up">
+          <span class="eyebrow mb-4">Get started</span>
+          <h2 id="quote-heading" class="font-display font-800 text-navy text-3xl lg:text-[2.6rem] leading-tight tracking-tight mb-5">
+            Request a free quote
+          </h2>
+          <p class="text-slate text-lg leading-body mb-7">
+            Tell us what's going on with your system and the best way to reach you — we'll get right back with a free, no-obligation quote. Serving San Benito and the surrounding Rio Grande Valley from our Harlingen location.
+          </p>
+
+          <div class="check-list">
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>Free, no-obligation</b> quotes</span></div>
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>Fast response</b> — often same day</span></div>
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>Fully licensed</b> &amp; insured</span></div>
+            <div class="check-item"><span class="check-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span><span class="ci-text"><b>100% satisfaction</b> guarantee</span></div>
+          </div>
+
+          <div class="mt-8 pt-7 border-t border-[color:var(--line)]">
+            <p class="text-navy font-semibold mb-4">Prefer to talk to someone? Call our Harlingen team:</p>
+            <div class="flex flex-col sm:flex-row gap-3">
+              <a href="tel:+19565368353" class="quote-call">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+                <span><span class="qc-city">Call Harlingen</span><span class="qc-num">(956) 536-8353</span></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form column -->
+        <div class="lg:col-span-7 fade-up">
+          <div class="quote-form-card">
+            <div class="quote-form-embed">
+              <!-- LeadConnector inline form embed (fields + submit are managed in GHL — do NOT style the iframe internals) -->
+              <iframe src="https://api.leadconnectorhq.com/widget/form/Ygbi8T9yyLacoVAVs0KH"
+                style="width:100%;height:100%;border:none;border-radius:10px"
+                id="inline-Ygbi8T9yyLacoVAVs0KH" data-layout="{'id':'INLINE'}"
+                data-trigger-type="alwaysShow" data-trigger-value=""
+                data-activation-type="alwaysActivated" data-activation-value=""
+                data-deactivation-type="neverDeactivate" data-deactivation-value=""
+                data-form-name="Website Form (Trial)" data-height="654"
+                data-layout-iframe-id="inline-Ygbi8T9yyLacoVAVs0KH"
+                data-form-id="Ygbi8T9yyLacoVAVs0KH" title="Website Form (Trial)"></iframe>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FAQ (San Benito-scoped) ============================= -->
+  <!-- CITY-SWAP: faq — San Benito-scoped Q&As mirrored EXACTLY in the FAQPage JSON-LD below (visible count == schema count). -->
+  <section class="atmo wash-gold-tl bg-white py-20 lg:py-28 border-t border-[color:var(--line)]" aria-labelledby="faq-heading">
+    <div class="max-w-[860px] mx-auto px-5 lg:px-8">
+      <div class="max-w-[680px] mb-12 fade-up">
+        <span class="eyebrow mb-4">Questions, answered</span>
+        <h2 id="faq-heading" class="font-display font-800 text-navy text-3xl lg:text-[2.6rem] leading-tight tracking-tight mb-4">
+          San Benito HVAC FAQs
+        </h2>
+        <p class="text-slate text-lg leading-body">
+          Straight answers to the questions we hear most from San Benito homeowners and businesses.
+        </p>
+      </div>
+
+      <div class="fade-up">
+        <details class="faq-item">
+          <summary>Do you offer AC repair in San Benito?<svg class="faq-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+          <div class="faq-a">Yes. Texas Heatwave serves San Benito from our Harlingen location, just a short ten-mile run up US-77/83. We repair, install, and maintain AC and heating systems for both homes and businesses across town. Call (956) 536-8353 for a free quote.</div>
+        </details>
+        <details class="faq-item">
+          <summary>How fast can you get to my home in San Benito?<svg class="faq-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+          <div class="faq-a">Because Harlingen is only about ten minutes north on US-77/83, San Benito is one of our quickest runs, and we do our best to get there the same day. AC problems don't wait for a good time, so call early in the day for the best shot at a same-day visit.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Do you serve all of San Benito, including the resaca neighborhoods?<svg class="faq-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+          <div class="faq-a">Yes — all of San Benito, from historic downtown along Sam Houston Boulevard to the resaca-lined neighborhoods and out toward Rangerville Road and the farm areas. We handle everything from a single-home AC repair to light commercial systems for local businesses.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Why does my AC run so hard through a San Benito summer?<svg class="faq-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+          <div class="faq-a">San Benito sits in the heart of the Rio Grande Valley, where the cooling season is long and the humidity off the resacas keeps your system working overtime. Dust off the nearby farmland can clog a coil, too. A unit that rarely rests wears out faster, which is why regular maintenance and quick repairs really pay off here.</div>
+        </details>
+        <details class="faq-item">
+          <summary>Are you licensed and insured?<svg class="faq-chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+          <div class="faq-a">Yes. Texas Heatwave is fully licensed and insured and certified by the state of Texas (TDLR TACLA 132429E). You're covered every time our team is on the job in San Benito.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FINAL CTA (SHARED pattern — phone resolves to the Harlingen market number) ============================= -->
+  <section class="final-cta on-dark relative" aria-labelledby="cta-heading">
+    <div class="relative z-[2] max-w-[1240px] mx-auto px-5 lg:px-8 py-24 lg:py-32 text-center">
+      <div class="max-w-[720px] mx-auto fade-up">
+        <span class="eyebrow justify-center mb-5">Ready when you are</span>
+        <h2 id="cta-heading" class="font-display font-800 text-white text-3xl lg:text-5xl leading-tight tracking-tight mb-5">
+          Need HVAC help in San Benito? Let's get you comfortable
+        </h2>
+        <p class="text-white/85 text-lg leading-body mb-10 max-w-[580px] mx-auto">
+          Our licensed, insured team is ready with fast, honest HVAC service for San Benito and the Rio Grande Valley. Call us or request a free quote — we'll take it from there.
+        </p>
+        <div class="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3.5">
+          <a href="#quote" class="btn-primary text-base">Get a Free Quote</a>
+          <a href="tel:+19565368353" class="btn-call">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+            <span><span class="call-city">Call Harlingen</span><span class="call-num">(956) 536-8353</span></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= FOOTER (SHARED — brand-canonical chrome, full satellite list for BOTH clusters) ============================= -->
+  <footer class="dark-section on-dark text-white pt-20 pb-10" style="background:linear-gradient(180deg, #14294D 0%, #0F2140 100%);">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 pb-14 border-b border-white/10">
+        <!-- Brand -->
+        <div class="lg:col-span-4">
+          <img src="/brand_assets/texasheatwave-logo-footer.png" alt="Texas Heatwave AC and Heating" class="footer-logo mb-5" />
+          <p class="text-white/70 leading-body mb-5 max-w-[320px]">Family-owned AC and heating experts serving Harlingen, Houston, and the communities in between with honest, reliable HVAC service.</p>
+          <p class="text-white/55 text-sm leading-relaxed">Fully licensed &amp; insured<br />Certified by the state of Texas · TDLR TACLA 132429E</p>
+        </div>
+
+        <!-- Locations -->
+        <div class="lg:col-span-4">
+          <p class="footer-heading mb-5">Our Locations</p>
+          <div class="grid sm:grid-cols-2 gap-8">
+            <div>
+              <p class="font-display font-700 text-white text-lg mb-2">Harlingen</p>
+              <p class="text-white/65 text-sm leading-relaxed mb-2">3713 Fugaz Dr<br />Harlingen, TX 78550</p>
+              <a href="tel:+19565368353" class="footer-link font-semibold">(956) 536-8353</a>
+            </div>
+            <div>
+              <p class="font-display font-700 text-white text-lg mb-2">Houston</p>
+              <p class="text-white/65 text-sm leading-relaxed mb-2">18603 Oak Breeze Dr<br />Houston, TX 77084</p>
+              <a href="tel:+18324550157" class="footer-link font-semibold">(832) 455-0157</a>
+            </div>
+          </div>
+          <div class="mt-6 pt-6 border-t border-white/10 space-y-1.5 text-sm">
+            <p class="text-white/65"><a href="mailto:texasheatwaveac@gmail.com" class="footer-link">texasheatwaveac@gmail.com</a></p>
+            <p class="text-white/65">Mon–Sat 8:00 AM – 6:00 PM · Sun closed</p>
+          </div>
+        </div>
+
+        <!-- Services + Areas -->
+        <div class="lg:col-span-4 grid sm:grid-cols-2 gap-8">
+          <div>
+            <p class="footer-heading mb-5">Services</p>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="/services/ac-repair/" class="footer-link">AC Repair</a></li>
+              <li><a href="/services/ac-installation-replacement/" class="footer-link">AC Installation &amp; Replacement</a></li>
+              <li><a href="/services/heating-repair-installation/" class="footer-link">Heating Repair &amp; Installation</a></li>
+              <li><a href="/services/hvac-maintenance-tune-ups/" class="footer-link">HVAC Maintenance &amp; Tune-Ups</a></li>
+              <li><a href="/services/emergency-hvac-service/" class="footer-link">Emergency HVAC Service</a></li>
+              <li><a href="/services/indoor-air-quality/" class="footer-link">Indoor Air Quality</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-heading mb-5">Areas We Serve</p>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="/harlingen/" class="footer-link">Harlingen</a></li>
+              <li><a href="/san-benito/" class="footer-link">San Benito</a></li>
+              <li><a href="/weslaco/" class="footer-link">Weslaco</a></li>
+              <li><a href="/brownsville/" class="footer-link">Brownsville</a></li>
+              <li><a href="/houston/" class="footer-link">Houston</a></li>
+              <li><a href="/katy/" class="footer-link">Katy</a></li>
+              <li><a href="/cypress/" class="footer-link">Cypress</a></li>
+              <li><a href="/spring/" class="footer-link">Spring</a></li>
+              <li><a href="/the-woodlands/" class="footer-link">The Woodlands</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/50">
+        <p>&copy; <span id="year">2026</span> Texas Heatwave AC and Heating. All rights reserved.</p>
+        <p><a href="/about/" class="footer-link">About</a> <span class="mx-2 text-white/20">·</span> Family-owned &amp; operated in Texas</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== JSON-LD block 1 of 3: HVACBusiness reference (San Benito satellite) =====
+       Satellite pages do NOT re-declare a location entity. This node carries the brand Organization @id
+       (/#organization) so it MERGES into the root brand node rather than minting a competing business.
+       areaServed = San Benito only (never the full city list — dilutes relevance). telephone = the
+       Harlingen market number that San Benito is served from. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "name": "Home Services in [City], TX",
-    "serviceType": "Professional Home Services",
-    "description": "Professional home services in [City], TX — covering all six core services, with same-day appointments, a satisfaction guarantee, free estimates, and mobile service across [City] and the [Region].",
-    "url": "https://yourbusiness.com/areas/city-one.html",
-    "provider": {
-      "@type": "LocalBusiness",
-      "@id": "https://yourbusiness.com/#business",
-      "name": "Your Business Name",
-      "telephone": "+15550000000",
-      "email": "hello@yourbusiness.com"
-    },
+    "@type": "HVACBusiness",
+    "@id": "https://www.texasheatwaveac.com/#organization",
+    "name": "Texas Heatwave AC and Heating",
+    "url": "https://www.texasheatwaveac.com/san-benito/",
+    "logo": "https://www.texasheatwaveac.com/brand_assets/texasheatwave-logo.png",
+    "image": "https://www.texasheatwaveac.com/brand_assets/texasheatwave-logo.png",
+    "telephone": "+19565368353",
+    "email": "texasheatwaveac@gmail.com",
+    "description": "Family-owned HVAC company serving San Benito, TX and the Rio Grande Valley from its Harlingen location — AC repair, AC installation and replacement, heating, HVAC maintenance, emergency service, and indoor air quality.",
     "areaServed": {
       "@type": "City",
-      "name": "[City]",
+      "name": "San Benito, TX",
       "containedInPlace": { "@type": "State", "name": "Texas" }
     },
-    "offers": {
-      "@type": "Offer",
-      "priceSpecification": {
-        "@type": "PriceSpecification",
-        "description": "Free estimates and clear, upfront pricing - call for a quote."
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "18:00"
       }
-    }
+    ],
+    "additionalProperty": [
+      { "@type": "PropertyValue", "name": "License", "value": "TDLR TACLA 132429E" }
+    ]
   }
   </script>
 
-  <!-- FAQPage Structured Data — REQUIRED on every city page (min 4 city-scoped
-       Q&As). Keep in sync with the visible #faq section (CITY-SWAP: faq zone). -->
+  <!-- ===== JSON-LD block 2 of 3: FAQPage (mirrors the visible San Benito FAQ exactly — 5 Q&As) ===== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -509,799 +1049,95 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "Do you come to me in [City]?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Yes. Our team runs mobile service across all of [City], so most jobs happen at your home, office, or wherever works for you. Prefer to reach us another way? Just call and we'll sort it out."
-        }
+        "name": "Do you offer AC repair in San Benito?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Texas Heatwave serves San Benito from our Harlingen location, just a short ten-mile run up US-77/83. We repair, install, and maintain AC and heating systems for both homes and businesses across town. Call (956) 536-8353 for a free quote." }
       },
       {
         "@type": "Question",
-        "name": "How fast can you get to my [City] job?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Most [City] jobs are same-day. Call in the morning and we can usually take care of it by that afternoon, depending on what the job needs."
-        }
+        "name": "How fast can you get to my home in San Benito?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Because Harlingen is only about ten minutes north on US-77/83, San Benito is one of our quickest runs, and we do our best to get there the same day. AC problems don't wait for a good time, so call early in the day for the best shot at a same-day visit." }
       },
       {
         "@type": "Question",
-        "name": "Will my insurance cover the cost?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Many projects are covered by insurance, sometimes at little or no cost to you. We work directly with most major carriers, and we tell you your cost before any work begins."
-        }
+        "name": "Do you serve all of San Benito, including the resaca neighborhoods?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes — all of San Benito, from historic downtown along Sam Houston Boulevard to the resaca-lined neighborhoods and out toward Rangerville Road and the farm areas. We handle everything from a single-home AC repair to light commercial systems for local businesses." }
       },
       {
         "@type": "Question",
-        "name": "My problem seems small — should I wait?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Usually not. Small problems tend to get bigger — and more expensive — the longer they wait. Most jobs are quick and quoted upfront, so it's worth calling early."
-        }
+        "name": "Why does my AC run so hard through a San Benito summer?",
+        "acceptedAnswer": { "@type": "Answer", "text": "San Benito sits in the heart of the Rio Grande Valley, where the cooling season is long and the humidity off the resacas keeps your system working overtime. Dust off the nearby farmland can clog a coil, too. A unit that rarely rests wears out faster, which is why regular maintenance and quick repairs really pay off here." }
+      },
+      {
+        "@type": "Question",
+        "name": "Are you licensed and insured?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Texas Heatwave is fully licensed and insured and certified by the state of Texas (TDLR TACLA 132429E). You're covered every time our team is on the job in San Benito." }
       }
     ]
   }
   </script>
 
-  <!-- BreadcrumbList Structured Data -->
+  <!-- ===== JSON-LD block 3 of 3: BreadcrumbList (Home > San Benito) ===== -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yourbusiness.com/" },
-      { "@type": "ListItem", "position": 2, "name": "Service Areas", "item": "https://yourbusiness.com/#service-area" },
-      { "@type": "ListItem", "position": 3, "name": "[City]", "item": "https://yourbusiness.com/areas/city-one.html" }
+      { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.texasheatwaveac.com/" },
+      { "@type": "ListItem", "position": 2, "name": "San Benito", "item": "https://www.texasheatwaveac.com/san-benito/" }
     ]
   }
   </script>
-</head>
-<body class="font-body leading-body">
 
-  <!-- ============================================================
-       STICKY NAVIGATION
-  ============================================================ -->
-  <nav id="navbar" class="py-3">
-    <div class="max-w-6xl mx-auto px-5 flex items-center justify-between">
-
-      <!-- LOGO PLACEHOLDER — replace <span> with <img> when client logo is ready -->
-      <a href="/" class="flex items-center group" aria-label="Your Business Name home">
-        <span class="nav-wordmark">Your Business Name</span>
-      </a>
-
-      <!-- Desktop Nav -->
-      <div class="hidden md:flex items-center gap-7">
-        <div class="nav-dropdown">
-          <a href="/#services" class="nav-link nav-dropdown-trigger text-sm font-medium text-slate-light hover:text-white transition-colors duration-150" aria-haspopup="true">
-            Services
-            <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="nav-dropdown-menu" role="menu" aria-label="Services">
-            <a href="/services/service-one.html" role="menuitem">Service One</a>
-            <a href="/services/service-two.html" role="menuitem">Service Two</a>
-            <a href="/services/service-three.html" role="menuitem">Service Three</a>
-            <a href="/services/service-five.html" role="menuitem">Service Five</a>
-            <a href="/services/service-four.html" role="menuitem">Service Four</a>
-            <a href="/services/service-six.html" role="menuitem">Service Six</a>
-          </div>
-        </div>
-        <!-- SHARED ZONE: Areas We Serve dropdown — do NOT modify during
-             city-page clone-and-localize pass. All city entries constant. -->
-        <div class="nav-dropdown">
-          <a href="/#service-area" class="nav-link nav-dropdown-trigger text-sm font-medium text-slate-light hover:text-white transition-colors duration-150" aria-haspopup="true">
-            Areas We Serve
-            <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="nav-dropdown-menu" role="menu" aria-label="Areas We Serve">
-            <a href="/areas/city-one.html" role="menuitem" aria-current="page">[City]</a>
-            <a href="/areas/city-two.html" role="menuitem">[City 2]</a>
-            <a href="/areas/city-three.html" role="menuitem">[City 3]</a>
-            <a href="/areas/city-four.html" role="menuitem">[City 4]</a>
-            <a href="/areas/city-five.html" role="menuitem">[City 5]</a>
-            <a href="/areas/city-six.html" role="menuitem">[City 6]</a>
-          </div>
-        </div>
-        <!-- END SHARED ZONE: Areas We Serve dropdown -->
-        <a href="/#insurance"   class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">Insurance</a>
-        <a href="/about.html" class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">About</a>
-        <a href="/#reviews"     class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">Reviews</a>
-        <a href="/#contact"     class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary text-sm py-2.5 px-5 phone-pulse ml-4">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          (555) 000-0000
-        </a>
-      </div>
-
-      <!-- Mobile hamburger -->
-      <button id="hamburger" class="md:hidden p-2 rounded-lg border border-white/10 text-white hover:border-white/30 transition-colors duration-150" aria-label="Open menu">
-        <svg id="hamburger-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-      </button>
-    </div>
-
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="md:hidden px-5 pb-4 mt-3 border-t border-white/10">
-      <div class="flex flex-col gap-1 pt-4">
-        <button type="button" class="mobile-services-toggle py-3 px-3 rounded-lg font-medium" aria-expanded="false" aria-controls="mobile-services-submenu">
-          Services
-          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <div id="mobile-services-submenu" class="mobile-services-submenu">
-          <a href="/services/service-one.html">Service One</a>
-          <a href="/services/service-two.html">Service Two</a>
-          <a href="/services/service-three.html">Service Three</a>
-          <a href="/services/service-five.html">Service Five</a>
-          <a href="/services/service-four.html">Service Four</a>
-          <a href="/services/service-six.html">Service Six</a>
-        </div>
-        <!-- SHARED ZONE: Areas We Serve dropdown — do NOT modify during
-             city-page clone-and-localize pass. All city entries constant. -->
-        <button type="button" class="mobile-services-toggle py-3 px-3 rounded-lg font-medium" aria-expanded="false" aria-controls="mobile-areas-submenu">
-          Areas We Serve
-          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-        </button>
-        <div id="mobile-areas-submenu" class="mobile-services-submenu">
-          <a href="/areas/city-one.html" aria-current="page">[City]</a>
-          <a href="/areas/city-two.html">[City 2]</a>
-          <a href="/areas/city-three.html">[City 3]</a>
-          <a href="/areas/city-four.html">[City 4]</a>
-          <a href="/areas/city-five.html">[City 5]</a>
-          <a href="/areas/city-six.html">[City 6]</a>
-        </div>
-        <!-- END SHARED ZONE: Areas We Serve dropdown -->
-        <a href="/#insurance" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Insurance</a>
-        <a href="/about.html" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">About</a>
-        <a href="/#reviews"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Reviews</a>
-        <a href="/#contact"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary mt-3 justify-center">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call (555) 000-0000
-        </a>
-      </div>
-    </div>
-  </nav>
-
-  <!-- ============================================================
-       HERO
-  ============================================================ -->
-  <section class="hero-bg relative min-h-screen flex items-center overflow-hidden" style="padding-top: clamp(88px, 14vw, 128px); padding-bottom: clamp(56px, 8vw, 96px);" aria-label="Home Services in [City], TX">
-
-    <!-- Hero background photo -->
-    <img
-      src="/brand_assets/Hero_background.jpg"
-      alt="Professional home services in [City], TX — Your Business Name serving the [Region]"
-      aria-hidden="true"
-      style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; z-index: 0;"
-    />
-
-    <!-- Overlay -->
-    <div style="position: absolute; inset: 0; z-index: 1; background:
-      linear-gradient(180deg, rgba(15,15,26,0.72) 0%, rgba(15,15,26,0.32) 25%, rgba(15,15,26,0.28) 65%, rgba(15,15,26,0.75) 100%),
-      radial-gradient(ellipse 65% 100% at 0% 50%, rgba(15,15,26,0.78) 0%, transparent 65%);
-    "></div>
-
-    <!-- Edge vignette -->
-    <div class="hero-vignette absolute inset-0 z-[2]"></div>
-
-    <div class="hero-outer relative z-10 max-w-5xl mx-auto px-5 w-full">
-      <div class="hero-text-block max-w-2xl fade-up">
-
-        <!-- Breadcrumb -->
-        <nav class="breadcrumb mb-5" aria-label="Breadcrumb">
-          <a href="/">Home</a>
-          <span class="sep" aria-hidden="true">/</span>
-          <a href="/#service-area">Service Areas</a>
-          <span class="sep" aria-hidden="true">/</span>
-          <span class="current">[City]</span>
-        </nav>
-
-        <!-- Trust badges -->
-        <div class="flex flex-wrap gap-2 mb-7">
-          <span class="trust-badge">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-            Free Estimates
-          </span>
-          <span class="trust-badge">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            Same-Day Service
-          </span>
-          <span class="trust-badge">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Local &amp; Trusted
-          </span>
-        </div>
-
-        <!-- Eyebrow -->
-        <p style="font-family: 'Barlow', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ember); margin-bottom: 20px; text-shadow: 0 1px 8px rgba(0,0,0,0.30);">Trusted Local Home Services</p>
-
-        <h1 class="font-display text-white mb-5" style="font-size: clamp(2.4rem, 6vw, 3.8rem); letter-spacing: -0.03em; line-height: 1.06; font-weight: 800; text-shadow: 0 2px 24px rgba(0,0,0,0.45);">
-          Home Services<br />
-          <span style="color: var(--ember);">in [City], TX</span>
-        </h1>
-
-        <p class="mb-8 max-w-xl" style="color: rgba(255,255,255,0.88); font-size: clamp(1rem, 2.2vw, 1.125rem); line-height: 1.72; text-shadow: 0 1px 8px rgba(0,0,0,0.35);">
-          When you need a job done right in [City], you want a team that shows up on time and stands behind its work. Your Business Name brings same-day home services across [City] — clean, careful work, with most jobs <strong style="color: #fff;">backed by our satisfaction guarantee</strong>.
-        </p>
-
-        <!-- CTAs -->
-        <div class="flex flex-wrap gap-4 mb-10">
-          <a href="tel:+15550000000" class="btn-primary text-base px-7 py-4">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now — (555) 000-0000
-          </a>
-          <a href="/#contact" class="btn-outline text-base px-7 py-4">
-            Get a Free Quote
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="9 18 15 12 9 6"/></svg>
-          </a>
-        </div>
-
-        <!-- Stats row -->
-        <div class="flex flex-wrap gap-8">
-          <div>
-            <div class="font-display font-700 text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Top</div>
-            <div class="text-slate-light text-sm mt-0.5">Five-Star Reviews</div>
-          </div>
-          <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
-          <div>
-            <div class="font-display font-700 text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Mobile</div>
-            <div class="text-slate-light text-sm mt-0.5">Service Available</div>
-          </div>
-          <div class="w-px" style="background: rgba(255,255,255,0.14);"></div>
-          <div>
-            <div class="font-display font-700 text-2xl text-white" style="text-shadow: 0 1px 8px rgba(0,0,0,0.4);">Free</div>
-            <div class="text-slate-light text-sm mt-0.5">Free Estimates</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Ember accent bridge -->
-    <div class="absolute bottom-0 left-0 right-0 z-20" style="height: 4px; background: linear-gradient(90deg, transparent 0%, var(--ember) 18%, var(--ember) 82%, transparent 100%); opacity: 0.90;"></div>
-  </section>
-
-  <!-- ============================================================
-       MAIN CONTENT
-  ============================================================ -->
-  <main id="main-content">
-
-    <!-- SECTION: intro -->
-    <div class="divider"></div>
-    <!-- CITY-SWAP: intro — replace city name, opening hook, distance reference -->
-    <section id="intro" class="section-dark atmo wash-navy-tr py-20" aria-label="Local home services in [City]">
-      <div class="max-w-6xl mx-auto px-5">
-        <div class="grid lg:grid-cols-2 gap-14 items-start">
-
-          <!-- Left: prose -->
-          <div class="fade-up">
-            <div class="section-title-accent mb-3"></div>
-            <h2 class="font-display text-4xl lg:text-[2.75rem] font-700 text-white mb-6" style="letter-spacing: -0.03em; line-height: 1.1;">
-              Your Local Home Services Team in [City]
-            </h2>
-            <p class="text-slate-light text-lg mb-5" style="line-height: 1.7;">
-              Your Business Name is based right here in [City]. We are not a call center or an out-of-town franchise — we live and work in the [Region], and when you call, you talk to the same team that does the work. That is how we earned five-star reviews on Google — one honest job at a time.
-            </p>
-            <p class="text-slate-light text-lg mb-5" style="line-height: 1.7;">
-              Homes in the [Region] take a beating from the weather, and small problems do not stay small for long. Put off a repair and it usually costs more later. We see it every week, and we know how fast you need it handled.
-            </p>
-            <p class="text-slate-light text-lg" style="line-height: 1.7;">
-              From [Neighborhood] to the [Highway] corridor and out toward [Landmark], our team keeps [City] homes in good shape. Most jobs are done the same day you call, and every one is backed by our satisfaction guarantee.
-            </p>
-          </div>
-
-          <!-- Right: trust signals -->
-          <div class="fade-up space-y-4">
-
-            <div class="feature-card flex items-start gap-4">
-              <div class="trust-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              </div>
-              <div>
-                <h3 class="font-display font-700 text-base text-white mb-1">Based Right in [City]</h3>
-                <p class="text-slate-light text-sm" style="line-height: 1.6;">We are local to [City] and the [Region]. We know these neighborhoods, this weather, and what homes here need.</p>
-              </div>
-            </div>
-
-            <div class="feature-card flex items-start gap-4">
-              <div class="trust-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-              </div>
-              <div>
-                <h3 class="font-display font-700 text-base text-white mb-1">Same-Day Service</h3>
-                <p class="text-slate-light text-sm" style="line-height: 1.6;">Call in the morning and most [City] jobs are done by that afternoon — no week-long wait.</p>
-              </div>
-            </div>
-
-            <div class="feature-card flex items-start gap-4">
-              <div class="trust-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <div>
-                <h3 class="font-display font-700 text-base text-white mb-1">Works Directly With Your Insurance</h3>
-                <p class="text-slate-light text-sm" style="line-height: 1.6;">When your project is covered, we bill your carrier directly. Many claims cost you little or nothing out of pocket.</p>
-              </div>
-            </div>
-
-            <div class="feature-card flex items-start gap-4">
-              <div class="trust-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-              </div>
-              <div>
-                <h3 class="font-display font-700 text-base text-white mb-1">Top Five-Star Reviews</h3>
-                <p class="text-slate-light text-sm" style="line-height: 1.6;">Real [City] homeowners, real results. Our team shows up in review after review.</p>
-              </div>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- END CITY-SWAP: intro -->
-
-    <!-- SECTION: services -->
-    <section id="services" class="section-mid atmo wash-ember-tl py-20" aria-label="Home services in [City], TX">
-      <div class="max-w-6xl mx-auto px-5">
-        <div class="text-center mb-12 fade-up">
-          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-700 text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Every Home Service [City] Needs
-          </h2>
-          <p class="text-slate-light text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Whatever your home needs, Your Business Name handles the full job — right here in [City], from the first call to the final walkthrough.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 fade-up">
-
-          <a href="/services/service-one.html" class="service-card block">
-            <div class="icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><rect x="2" y="6" width="20" height="13" rx="3"/><path d="M2 11h20"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-white text-xl mb-2">Service One</h3>
-            <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">When the job calls for a full replacement or install, [City] homeowners count on us. We use quality materials matched to the work, complete most jobs the same day, and leave a clean, precise result.</p>
-            <span class="link-arrow">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-          </a>
-
-          <a href="/services/service-two.html" class="service-card block">
-            <div class="icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M3 17L7 7h10l4 10H3z"/><path d="M11 7.5l1.5 3.5-1 2.5" stroke-width="1.6" opacity="0.65"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-white text-xl mb-2">Service Two</h3>
-            <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">A faster, smaller-scale fix handled the right way. We take care of it efficiently — often in about an hour — and the work in [City] is backed by our satisfaction guarantee.</p>
-            <span class="link-arrow">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-          </a>
-
-          <a href="/services/service-three.html" class="service-card block">
-            <div class="icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><circle cx="12" cy="12" r="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-white text-xl mb-2">Service Three</h3>
-            <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">Restore and protect what you already have. Our team brings it back to like-new condition, and [City] homeowners notice the difference right away — no full replacement needed.</p>
-            <span class="link-arrow">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-          </a>
-
-          <a href="/services/service-five.html" class="service-card block">
-            <div class="icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-white text-xl mb-2">Service Five</h3>
-            <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">When something needs replacing, we handle it the same day across [City] — clean work, nothing left behind, and a precise, factory-grade fit.</p>
-            <span class="link-arrow">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-          </a>
-
-          <a href="/services/service-four.html" class="service-card block">
-            <div class="icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-white text-xl mb-2">Service Four</h3>
-            <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">You should not have to wait around. Our team brings mobile service to your [City] home, office, or job site — wherever works for you.</p>
-            <span class="link-arrow">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-          </a>
-
-          <a href="/services/service-six.html" class="service-card block">
-            <div class="icon-wrap">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M5 17H3a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11a2 2 0 0 1 2 2v3"/><rect x="9" y="11" width="14" height="10" rx="2"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-white text-xl mb-2">Service Six</h3>
-            <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">When you need it handled fast, our team responds quickly — using quality materials and the same careful work we bring to every job in [City]. Just ask and we'll take care of it.</p>
-            <span class="link-arrow">Learn more <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION: insurance -->
-    <section id="insurance" class="dark-section py-20" aria-label="Insurance and financing for home services in [City]">
-      <div class="max-w-6xl mx-auto px-5">
-        <div class="grid lg:grid-cols-2 gap-14 items-center">
-
-          <!-- Left: copy -->
-          <div class="fade-up">
-            <div class="section-title-accent mb-3"></div>
-            <h2 class="font-display text-4xl font-700 text-white mb-6" style="letter-spacing: -0.03em; line-height: 1.1;">
-              Insurance &amp; Financing in [City]
-            </h2>
-            <p class="text-slate-light text-lg mb-5" style="line-height: 1.7;">
-              If your project is covered by your insurance, there is a good chance much of the cost is already taken care of. Your Business Name helps [City] homeowners make sense of what their policy covers — and what it doesn't — before any work begins.
-            </p>
-            <p class="text-slate-light text-lg mb-8" style="line-height: 1.7;">
-              We work directly with your insurance carrier, so you are not stuck sorting out the paperwork alone. We tell you your out-of-pocket cost upfront, before any work starts. Not sure if you are covered? Call and we will check it together.
-            </p>
-            <a href="tel:+15550000000" class="btn-primary text-base px-7 py-4">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              Check Your Coverage — (555) 000-0000
-            </a>
-          </div>
-
-          <!-- Right: insurer pills -->
-          <div class="fade-up">
-            <p class="text-slate-light text-sm font-600 uppercase tracking-widest mb-5">We Work Directly With These Carriers</p>
-            <!-- PLACEHOLDER: replace with the client's actual insurance carriers / financing partners (or remove this section if they don't bill insurance) -->
-            <div class="flex flex-wrap gap-3">
-              <span class="insurer-pill">Allstate</span>
-              <span class="insurer-pill">USAA</span>
-              <span class="insurer-pill">Geico</span>
-              <span class="insurer-pill">Nationwide</span>
-              <span class="insurer-pill">Progressive</span>
-              <span class="insurer-pill">Liberty Mutual</span>
-              <span class="insurer-pill">Farmers Insurance</span>
-              <span class="insurer-pill">Assurance</span>
-            </div>
-            <p class="text-slate-light text-sm mt-5" style="line-height: 1.7;">Don't see your carrier? Call <a href="tel:+15550000000" class="text-white font-600 hover:opacity-80 transition-opacity">(555) 000-0000</a> and we'll check your coverage together.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION: neighborhoods -->
-    <!-- CITY-SWAP: local-anchors — replace highways/neighborhoods/landmarks -->
-    <section id="neighborhoods" class="section-mid atmo wash-navy-br py-20" aria-label="[City] neighborhoods Your Business Name serves">
-      <div class="max-w-6xl mx-auto px-5">
-        <div class="text-center mb-12 fade-up">
-          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-700 text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Home Services in Every [City] Neighborhood
-          </h2>
-          <p class="text-slate-light text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            From one side of town to the other, our team covers all of [City]. Here is where [City] homeowners find us most.
-          </p>
-        </div>
-
-        <!-- TEMPLATE NOTE: give each city page UNIQUE local content — real neighborhoods, landmarks, and highways per city. Do not reuse the same copy across city pages (Google penalizes duplicate "doorway" pages). See CLAUDE.md → City pages anti-duplicate rule. -->
-        <div class="area-card fade-up">
-          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-6">
-
-            <div>
-              <div class="flex items-center gap-2.5 mb-2">
-                <div class="area-dot"></div>
-                <h3 class="font-display font-700 text-base text-white">[Neighborhood] (Central [City])</h3>
-              </div>
-              <p class="text-slate-light text-sm" style="line-height: 1.6; padding-left: 22px;">Our home turf. Jobs in central [City] near [Landmark] are usually same-day.</p>
-            </div>
-
-            <div>
-              <div class="flex items-center gap-2.5 mb-2">
-                <div class="area-dot"></div>
-                <h3 class="font-display font-700 text-base text-white">Downtown [City]</h3>
-              </div>
-              <p class="text-slate-light text-sm" style="line-height: 1.6; padding-left: 22px;">We serve homes and businesses across downtown [City], on-site so you can keep your day moving.</p>
-            </div>
-
-            <div>
-              <div class="flex items-center gap-2.5 mb-2">
-                <div class="area-dot"></div>
-                <h3 class="font-display font-700 text-base text-white">[Neighborhood]</h3>
-              </div>
-              <p class="text-slate-light text-sm" style="line-height: 1.6; padding-left: 22px;">Our team meets [City] customers right at home or work, so a repair never means putting your whole day on hold.</p>
-            </div>
-
-            <div>
-              <div class="flex items-center gap-2.5 mb-2">
-                <div class="area-dot"></div>
-                <h3 class="font-display font-700 text-base text-white">The [Highway] Corridor</h3>
-              </div>
-              <p class="text-slate-light text-sm" style="line-height: 1.6; padding-left: 22px;">Quick to reach along the [Highway] — we cover the busy [City] corridors with same-day service.</p>
-            </div>
-
-            <div>
-              <div class="flex items-center gap-2.5 mb-2">
-                <div class="area-dot"></div>
-                <h3 class="font-display font-700 text-base text-white">[Neighborhood] (South [City])</h3>
-              </div>
-              <p class="text-slate-light text-sm" style="line-height: 1.6; padding-left: 22px;">Out toward [Landmark] and the edge of town, we keep the same fast turnaround and fair pricing.</p>
-            </div>
-
-            <div>
-              <div class="flex items-center gap-2.5 mb-2">
-                <div class="area-dot"></div>
-                <h3 class="font-display font-700 text-base text-white">Across the [Region]</h3>
-              </div>
-              <p class="text-slate-light text-sm" style="line-height: 1.6; padding-left: 22px;">Your Business Name serves the whole [Region] — <a href="/areas/city-one.html" class="font-600 hover:opacity-80 transition-opacity" style="color: var(--glass-primary);">[City]</a>, <a href="/areas/city-two.html" class="font-600 hover:opacity-80 transition-opacity" style="color: var(--glass-primary);">[City 2]</a>, <a href="/areas/city-three.html" class="font-600 hover:opacity-80 transition-opacity" style="color: var(--glass-primary);">[City 3]</a>, <a href="/areas/city-four.html" class="font-600 hover:opacity-80 transition-opacity" style="color: var(--glass-primary);">[City 4]</a>, <a href="/areas/city-five.html" class="font-600 hover:opacity-80 transition-opacity" style="color: var(--glass-primary);">[City 5]</a>, and <a href="/areas/city-six.html" class="font-600 hover:opacity-80 transition-opacity" style="color: var(--glass-primary);">[City 6]</a>. Wherever you are, we come to you.</p>
-            </div>
-
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- END CITY-SWAP: local-anchors -->
-
-    <!-- SECTION: why-us -->
-    <!-- CITY-SWAP: why-city — replace the "why [City] chooses us" angle -->
-    <section id="why-us" class="dark-section atmo py-20" aria-label="Why [City] chooses Your Business Name">
-      <div class="max-w-6xl mx-auto px-5">
-        <div class="text-center mb-12 fade-up">
-          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-700 text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Why [City] Chooses Your Business Name
-          </h2>
-          <p class="text-slate-light text-lg max-w-2xl mx-auto" style="line-height: 1.7;">
-            Your Business Name was built on honesty, attention to detail, and dedication. Every job gets the same care — the kind that keeps [City] coming back.
-          </p>
-        </div>
-
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 fade-up">
-
-          <div class="feature-card text-center">
-            <div class="icon-wrap mx-auto">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-base text-white mb-2">Service You Can Trust</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.6;">You deal with the same team every time — the people [City] homeowners praise across five-star reviews.</p>
-          </div>
-
-          <div class="feature-card text-center">
-            <div class="icon-wrap mx-auto">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-base text-white mb-2">Satisfaction Guaranteed</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.6;">Every job is backed by our satisfaction guarantee. If something isn't right, we come back and make it right.</p>
-          </div>
-
-          <div class="feature-card text-center">
-            <div class="icon-wrap mx-auto">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-base text-white mb-2">Fair, Honest Pricing</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.6;">You get your price before any work starts — no hidden fees, no surprises when the job is done.</p>
-          </div>
-
-          <div class="feature-card text-center">
-            <div class="icon-wrap mx-auto">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--glass-primary)" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-            </div>
-            <h3 class="font-display font-700 text-base text-white mb-2">Quick Response</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.6;">Same-day service across [City]. Our team explains each step so you know exactly what your home needs.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-    <!-- END CITY-SWAP: why-city -->
-
-    <!-- SECTION: faq -->
-    <!-- CITY-SWAP: faq — replace city-scoped FAQ Q&As and areaServed field -->
-    <section id="faq" class="section-mid atmo wash-navy-bl py-20" aria-label="[City] home services FAQ">
-      <div class="max-w-3xl mx-auto px-5">
-        <div class="text-center mb-12 fade-up">
-          <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-          <h2 class="font-display text-4xl font-700 text-white mb-4" style="letter-spacing: -0.03em; line-height: 1.1;">
-            Common Questions About Home Services in [City]
-          </h2>
-        </div>
-
-        <div class="space-y-4 fade-up">
-
-          <div class="feature-card">
-            <h3 class="font-display font-700 text-base text-white mb-2">Do you come to me in [City]?</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.7;">Yes. Our team runs mobile service across all of [City], so most jobs happen at your home, office, or wherever works for you. Prefer to reach us another way? Just call and we'll sort it out.</p>
-          </div>
-
-          <div class="feature-card">
-            <h3 class="font-display font-700 text-base text-white mb-2">How fast can you get to my [City] job?</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.7;">Most [City] jobs are same-day. Call in the morning and we can usually take care of it by that afternoon, depending on what the job needs.</p>
-          </div>
-
-          <div class="feature-card">
-            <h3 class="font-display font-700 text-base text-white mb-2">Will my insurance cover the cost?</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.7;">Many projects are covered by insurance, sometimes at little or no cost to you. We work directly with most major carriers, and we tell you your cost before any work begins.</p>
-          </div>
-
-          <div class="feature-card">
-            <h3 class="font-display font-700 text-base text-white mb-2">My problem seems small — should I wait?</h3>
-            <p class="text-slate-light text-sm" style="line-height: 1.7;">Usually not. Small problems tend to get bigger — and more expensive — the longer they wait. Most jobs are quick and quoted upfront, so it's worth calling early.</p>
-          </div>
-
-        </div>
-      </div>
-    </section>
-    <!-- END CITY-SWAP: faq -->
-
-    <!-- SECTION: final-cta -->
-    <!-- Standard pattern: cta-background.jpg + dark overlay + gradient layers -->
-    <section class="dark-section relative py-24 overflow-hidden" aria-label="Get home services in [City] today">
-      <div class="absolute inset-0" style="background: url('/brand_assets/cta-background.jpg') center center / cover no-repeat;"></div>
-      <div class="absolute inset-0" style="background: rgba(20,20,34,0.62);"></div>
-      <div class="dark-cta-ramp"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 70% 80% at 50% 40%, rgba(26,26,46,0.44) 0%, transparent 65%);"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 50% 45% at 0% 100%, rgba(90,30,40,0.16) 0%, transparent 55%);"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 50% 45% at 100% 100%, rgba(90,30,40,0.12) 0%, transparent 55%);"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 45% 35% at 50% 78%, rgba(230,57,70,0.12) 0%, transparent 55%);"></div>
-      <div class="absolute inset-0" style="background: radial-gradient(ellipse 120% 110% at 50% 50%, transparent 35%, rgba(0,0,0,0.36) 100%); pointer-events: none;"></div>
-
-      <div class="relative z-10 max-w-3xl mx-auto px-5 text-center fade-up">
-        <div class="flex justify-center mb-3"><div class="section-title-accent"></div></div>
-        <h2 class="font-display text-4xl lg:text-5xl font-800 text-white mb-5" style="letter-spacing: -0.03em; line-height: 1.1;">
-          Need Home Services in [City]?<br /><span style="color: var(--ember);">Call Your Business Name Today.</span>
-        </h2>
-        <p class="text-slate-light text-lg mb-10 max-w-xl mx-auto" style="line-height: 1.7;">
-          Same-day service, mobile to your door, and every job backed by our satisfaction guarantee. Our team covers all of [City] and the [Region]. Call now or fill out the quote form and we'll reach out fast.
-        </p>
-        <div class="flex flex-wrap gap-4 justify-center mb-10">
-          <a href="tel:+15550000000" class="btn-primary text-base px-8 py-4">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            Call Now — (555) 000-0000
-          </a>
-          <a href="/#contact" class="btn-outline text-base px-8 py-4">
-            Get a Free Quote
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg>
-          </a>
-        </div>
-        <div class="flex flex-wrap items-center justify-center gap-5">
-          <span class="flex items-center gap-1.5 text-slate-light text-sm">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Free estimates
-          </span>
-          <span style="color: rgba(255,255,255,0.20);">·</span>
-          <span class="flex items-center gap-1.5 text-slate-light text-sm">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Fair, honest pricing
-          </span>
-          <span style="color: rgba(255,255,255,0.20);">·</span>
-          <span class="flex items-center gap-1.5 text-slate-light text-sm">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Mobile service
-          </span>
-          <span style="color: rgba(255,255,255,0.20);">·</span>
-          <span class="flex items-center gap-1.5 text-slate-light text-sm">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-            Same-day availability
-          </span>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
-  <footer class="dark-section pt-16 pb-8 border-t" style="border-color: rgba(255,255,255,0.08);" aria-label="Footer">
-    <div class="max-w-6xl mx-auto px-5">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
-
-        <!-- Brand -->
-        <div class="col-span-2 md:col-span-1">
-          <!-- LOGO PLACEHOLDER — replace <span> with <img> when client logo is ready -->
-          <a href="/" class="flex items-center mb-2" aria-label="Your Business Name home">
-            <span class="footer-wordmark">Your Business Name</span>
-          </a>
-          <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--ember); margin-bottom: 14px; opacity: 0.85;">Trusted Local Home Services</p>
-          <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">Professional home services you can count on — serving [City] and the surrounding [Region].</p>
-          <div class="space-y-2">
-            <a href="tel:+15550000000" class="flex items-center gap-2 text-white text-sm font-medium hover:opacity-80 transition-opacity duration-150">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              (555) 000-0000
-            </a>
-            <a href="mailto:hello@yourbusiness.com" class="flex items-center gap-2 text-slate-light text-sm hover:text-white transition-colors duration-150">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              hello@yourbusiness.com
-            </a>
-          </div>
-        </div>
-
-        <!-- Services -->
-        <div>
-          <h2 class="font-display font-700 text-white text-sm uppercase tracking-widest mb-4">Services</h2>
-          <ul class="space-y-2.5">
-            <li><a href="/services/service-two.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Two</a></li>
-            <li><a href="/services/service-one.html"       class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service One</a></li>
-            <li><a href="/services/service-three.html"        class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Three</a></li>
-            <li><a href="/services/service-four.html"    class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Four</a></li>
-            <li><a href="/services/service-five.html"           class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Five</a></li>
-            <li><a href="/services/service-six.html"  class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Six</a></li>
-          </ul>
-        </div>
-
-        <!-- Company -->
-        <div>
-          <h2 class="font-display font-700 text-white text-sm uppercase tracking-widest mb-4">Company</h2>
-          <ul class="space-y-2.5">
-            <li><a href="/#why-us"       class="text-slate-light text-sm hover:text-white transition-colors duration-150">About Us</a></li>
-            <li><a href="/#reviews"      class="text-slate-light text-sm hover:text-white transition-colors duration-150">Reviews</a></li>
-            <li><a href="/#insurance"    class="text-slate-light text-sm hover:text-white transition-colors duration-150">Insurance Partners</a></li>
-            <li><a href="/#service-area" class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Areas</a></li>
-            <li><a href="/#contact"      class="text-slate-light text-sm hover:text-white transition-colors duration-150">Contact</a></li>
-            <li><a href="#"              class="text-slate-light text-sm hover:text-white transition-colors duration-150">Privacy Policy</a></li>
-          </ul>
-        </div>
-
-        <!-- Service Area -->
-        <div>
-          <h2 class="font-display font-700 text-white text-sm uppercase tracking-widest mb-4">Areas We Serve</h2>
-          <ul class="space-y-2.5">
-            <li><a href="/areas/city-one.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City]</a></li>
-            <li><a href="/areas/city-two.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 2]</a></li>
-            <li><a href="/areas/city-three.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 3]</a></li>
-            <li><a href="/areas/city-four.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 4]</a></li>
-            <li><a href="/areas/city-five.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 5]</a></li>
-            <li><a href="/areas/city-six.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 6]</a></li>
-          </ul>
-        </div>
-
-      </div>
-
-      <div class="divider mb-6"></div>
-
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
-        <p class="text-slate-light text-xs text-center sm:text-left">
-          © 2026 Your Business Name. All rights reserved. Serving [City] &amp; the [Region], TX.
-        </p>
-        <div class="flex items-center gap-4">
-          <a href="#" class="text-xs text-slate-light hover:text-white transition-colors duration-150">Privacy Policy</a>
-          <span style="color: rgba(255,255,255,0.20);">·</span>
-          <a href="#" class="text-xs text-slate-light hover:text-white transition-colors duration-150">Terms</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
+  <!-- ===== Scripts (SHARED — inherited verbatim from homepage) ===== -->
   <script>
-    /* ── Sticky nav scrolled state ── */
+    // Nav scroll state
     const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 10);
-    }, { passive: true });
+    const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
 
-    /* ── Mobile hamburger toggle ── */
+    // Mobile menu
     const hamburger = document.getElementById('hamburger');
     const mobileMenu = document.getElementById('mobile-menu');
+    const hamOpen = document.getElementById('ham-open');
+    const hamClose = document.getElementById('ham-close');
     hamburger.addEventListener('click', () => {
       const open = mobileMenu.classList.toggle('open');
-      hamburger.setAttribute('aria-expanded', open);
-    });
-    document.querySelectorAll('.mobile-nav-link').forEach(link => {
-      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
-    });
-
-    document.querySelectorAll('.mobile-services-toggle').forEach(toggle => {
-      const submenu = document.getElementById(toggle.getAttribute('aria-controls'));
-      if (submenu) {
-        toggle.addEventListener('click', () => {
-          const open = submenu.classList.toggle('open');
-          toggle.setAttribute('aria-expanded', open);
-        });
-      }
+      hamburger.setAttribute('aria-expanded', String(open));
+      hamOpen.classList.toggle('hidden', open);
+      hamClose.classList.toggle('hidden', !open);
     });
 
-    /* ── Scroll-triggered fade-up ── */
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
+    // Mobile collapsible submenus
+    document.querySelectorAll('.mobile-collapse-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.target);
+        const open = target.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
       });
+    });
+
+    // Close mobile menu on link tap
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamOpen.classList.remove('hidden');
+      hamClose.classList.add('hidden');
+    }));
+
+    // Fade-up on scroll
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
     }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+    document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 
-  <!-- GHL CHAT WIDGET SCRIPT GOES HERE -->
+  <!-- LeadConnector form embed loader (loaded once — resizes the inline quote form) -->
+  <script src="https://link.msgsndr.com/js/form_embed.js"></script>
 
-  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->
-
+  <!-- GHL CHAT WIDGET SCRIPT GOES HERE (before </body>) -->
 </body>
 </html>
