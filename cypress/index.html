@@ -1008,17 +1008,17 @@
   </footer>
 
   <!-- ===== JSON-LD block 1 of 3: HVACBusiness reference (Cypress satellite) =====
-       Satellite pages do NOT re-declare a location entity. This node carries the brand Organization @id
-       (/#organization) so it MERGES into the root brand node rather than minting a competing business.
+       Satellite pages do NOT re-declare a location entity. This node carries the parent hub's
+       LocalBusiness @id (/houston/#localbusiness) so it MERGES into that hub node rather than minting a competing business.
        areaServed = Cypress only (never the full city list — dilutes relevance). telephone = the
        Houston market number that Cypress is served from.
-       NOTE: CLAUDE.md's satellite-schema note also allows referencing the parent HUB node
-       (/houston/#localbusiness); root /#organization is used here to match the committed service pages. -->
+       Per CLAUDE.md's satellite-schema model, this references the parent HUB node
+       (/houston/#localbusiness). -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "HVACBusiness",
-    "@id": "https://www.texasheatwaveac.com/#organization",
+    "@id": "https://www.texasheatwaveac.com/houston/#localbusiness",
     "name": "Texas Heatwave AC and Heating",
     "url": "https://www.texasheatwaveac.com/cypress/",
     "logo": "https://www.texasheatwaveac.com/brand_assets/texasheatwave-logo.png",
@@ -1142,6 +1142,8 @@
   <!-- LeadConnector form embed loader (loaded once — resizes the inline quote form) -->
   <script src="https://link.msgsndr.com/js/form_embed.js"></script>
 
-  <!-- GHL CHAT WIDGET SCRIPT GOES HERE (before </body>) -->
+<script src="https://widgets.leadconnectorhq.com/loader.js"
+  data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+  data-widget-id="6a43e3a4a69af76b1f230eb6"></script>
 </body>
 </html>

@@ -1,87 +1,116 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Root homepage -->
   <url>
-    <loc>https://yourbusiness.com/</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://www.texasheatwaveac.com/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
+
+  <!-- Service pages (brand-wide) -->
   <url>
-    <loc>https://yourbusiness.com/about.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/services/ac-repair/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.texasheatwaveac.com/services/ac-installation-replacement/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.texasheatwaveac.com/services/heating-repair-installation/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.texasheatwaveac.com/services/hvac-maintenance-tune-ups/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.texasheatwaveac.com/services/emergency-hvac-service/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.texasheatwaveac.com/services/indoor-air-quality/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Location hub pages -->
+  <url>
+    <loc>https://www.texasheatwaveac.com/harlingen/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://yourbusiness.com/services/service-one.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/houston/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+
+  <!-- Satellite city pages (Harlingen cluster) -->
   <url>
-    <loc>https://yourbusiness.com/services/service-two.html</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yourbusiness.com/services/service-three.html</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yourbusiness.com/services/service-four.html</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yourbusiness.com/services/service-five.html</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yourbusiness.com/services/service-six.html</loc>
-    <lastmod>2026-06-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://yourbusiness.com/areas/city-one.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/san-benito/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yourbusiness.com/areas/city-two.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/weslaco/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yourbusiness.com/areas/city-three.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/brownsville/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- Satellite city pages (Houston cluster) -->
+  <url>
+    <loc>https://www.texasheatwaveac.com/katy/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yourbusiness.com/areas/city-four.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/cypress/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yourbusiness.com/areas/city-five.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/spring/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yourbusiness.com/areas/city-six.html</loc>
-    <lastmod>2026-06-10</lastmod>
+    <loc>https://www.texasheatwaveac.com/the-woodlands/</loc>
+    <lastmod>2026-07-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+
+  <!-- About (brand-level) -->
+  <url>
+    <loc>https://www.texasheatwaveac.com/about/</loc>
+    <lastmod>2026-07-07</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
   </url>
 </urlset>
