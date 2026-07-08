@@ -3,35 +3,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thank You | Your Business Name Home Services in [City], TX</title>
-  <meta name="description" content="Thank you for contacting Your Business Name. Our team will be in touch shortly. Need help now in [City]? Call (555) 000-0000." />
+  <title>Thank You | Texas Heatwave AC and Heating</title>
+  <meta name="description" content="Thanks for contacting Texas Heatwave AC and Heating — we'll be in touch shortly. Prefer to call? Harlingen (956) 536-8353 or Houston (832) 455-0157." />
+  <!-- THANK-YOU TRIO (1 of 3): noindex/nofollow — non-negotiable -->
   <meta name="robots" content="noindex, nofollow" />
+  <!-- THANK-YOU TRIO (2 of 3): canonical still set even though noindex -->
+  <link rel="canonical" href="https://www.texasheatwaveac.com/thank-you/" />
+  <!-- THANK-YOU TRIO (3 of 3): excluded from sitemap.xml + Disallow in robots.txt — handled in the sitemap/robots pass (see report). -->
+  <!-- No og:image / Open Graph — this page is never shared. No JSON-LD on this page. -->
+
+  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->
 
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
-            glass:  { DEFAULT: '#E63946', 400: '#E04250', 300: '#EC5A66', 200: '#F2C9CD', 100: '#FCEEEF' },
-            ink:    { DEFAULT: '#1A1A2E', 800: '#1A1A2E', 700: '#26263E', 600: '#2E2E46' },
-            steel:  { DEFAULT: '#26263E', 700: '#2E2E46', 600: '#34344E' },
-            ember:  { DEFAULT: '#E63946', 400: '#D62F3D', 300: '#F2737D' },
-            slate:  { light: '#5B5B68', muted: '#8E8E9C' },
+            /* Brand palette — LOCKED (extracted from logo, July 4 2026) */
+            navy:   { DEFAULT: '#1B3A6B', deep: '#14294D', 700: '#244A86', 400: '#4A6BA0', 200: '#B9C6DB' },
+            accent: { DEFAULT: '#FFA11D', hover: '#EE8D0A', ink: '#B86A10', pale: '#FFF1D9' },
+            emergency: '#C41230',
+            ink:    { DEFAULT: '#1A1A1A' },
+            slate:  { DEFAULT: '#5B6472', muted: '#8A93A3' },
           },
           fontFamily: {
             display: ['Barlow', 'sans-serif'],
             body:    ['Nunito', 'sans-serif'],
-          },
-          boxShadow: {
-            'card':    '0 2px 8px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04)',
-            'card-lg': '0 8px 32px rgba(0,0,0,0.10), 0 2px 6px rgba(0,0,0,0.05)',
-            'glow':    '0 0 28px rgba(26,26,46,0.16)',
-            'cta':     '0 4px 20px rgba(230,57,70,0.30)',
           },
           letterSpacing: { tight: '-0.03em' },
           lineHeight:    { body: '1.7' },
@@ -41,53 +43,28 @@
   </script>
 
   <style>
-    /* PROVISIONAL COLORS — replace when client brand colors confirmed */
+    /* ===== Brand tokens — navy primary, gold accent ===== */
     :root {
-      --glass-primary: #E63946;
-      --glass-hover:   #D62F3D;
-      --glass-light:   #EC5A66;
-      --glass-pale:    #F2C9CD;
-      --glass-ultra:   #FCEEEF;
-      --ink:           #1A1A2E;
-      --ink-body:      #1A1A2E;
-      --ember:         #E63946;
-      --ember-hover:   #D62F3D;
-      --slate:         #5B5B68;
-      --slate-muted:   #8E8E9C;
+      --navy:        #1B3A6B;
+      --navy-deep:   #14294D;
+      --navy-700:    #244A86;
+      --accent:      #FFA11D;
+      --accent-hover:#EE8D0A;
+      --accent-ink:  #B86A10;
+      --ink:         #1A1A1A;
+      --slate:       #5B6472;
+      --slate-muted: #8A93A3;
+      --line:        rgba(27,58,107,0.12);
     }
 
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Nunito', sans-serif; background: #fff; color: var(--ink-body); }
+    body { font-family: 'Nunito', sans-serif; background: var(--navy-deep); color: var(--ink); }
     h1,h2,h3,h4 { font-family: 'Barlow', sans-serif; }
 
-    .dark-section { background: #1A1A2E; }
-    .dark-section .text-white        { color: #fff !important; }
-    .dark-section .text-slate-light  { color: #9C9CAC !important; }
+    .dark-section { background: var(--navy); }
 
-    .divider {
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, rgba(26,26,46,0.12) 30%, rgba(26,26,46,0.12) 70%, transparent 100%);
-    }
-
-    /* ── Nav wordmark ── */
-    .nav-wordmark {
-      font-family: 'Barlow', sans-serif;
-      font-weight: 800; font-size: 24px;
-      letter-spacing: -0.02em; color: #fff; line-height: 1;
-      transition: color 0.25s cubic-bezier(0.4,0,0.2,1);
-    }
-    .nav-wordmark .plus { color: var(--ember); }
-    #navbar.scrolled .nav-wordmark { color: var(--ink-body); }
-
-    .footer-wordmark {
-      font-family: 'Barlow', sans-serif;
-      font-weight: 800; font-size: 28px;
-      letter-spacing: -0.02em; color: #fff; line-height: 1;
-    }
-    .footer-wordmark .plus { color: var(--ember); }
-
-    /* ── Nav ── */
+    /* ===== Nav — transparent over hero, solid navy on scroll ===== */
     #navbar {
       position: fixed; top: 0; left: 0; right: 0; z-index: 50;
       background: transparent;
@@ -96,445 +73,443 @@
                   border-color 0.40s cubic-bezier(0.4,0,0.2,1),
                   box-shadow 0.40s cubic-bezier(0.4,0,0.2,1);
     }
-    #navbar .text-slate-light          { color: rgba(255,255,255,0.68) !important; }
-    #navbar .hover\:text-white:hover   { color: rgba(255,255,255,1) !important; }
-    #navbar #hamburger                 { color: rgba(255,255,255,0.80) !important; border-color: rgba(255,255,255,0.18) !important; }
-    #mobile-menu                       { background: rgba(26,26,46,0.96); backdrop-filter: blur(18px); }
-    #mobile-menu a.mobile-nav-link     { color: rgba(255,255,255,0.68) !important; }
-    #mobile-menu a.mobile-nav-link:hover { color: rgba(255,255,255,1) !important; background: rgba(255,255,255,0.06) !important; }
-    #mobile-menu                       { border-top-color: rgba(255,255,255,0.08) !important; }
-
     #navbar.scrolled {
-      background: rgba(255,255,255,0.72);
-      backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
-      border-bottom-color: rgba(26,26,46,0.07);
-      box-shadow: 0 1px 24px rgba(0,0,0,0.06);
+      background: rgba(20,41,77,0.94);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom-color: rgba(255,255,255,0.08);
+      box-shadow: 0 6px 26px rgba(10,20,40,0.28);
     }
-    #navbar.scrolled .text-slate-light         { color: var(--slate) !important; }
-    #navbar.scrolled .hover\:text-white:hover  { color: var(--ink-body) !important; }
-    #navbar.scrolled #hamburger                { color: var(--ink-body) !important; border-color: rgba(26,26,46,0.16) !important; }
-    #navbar.scrolled #mobile-menu              { background: #fff; }
-    #navbar.scrolled #mobile-menu a.mobile-nav-link       { color: var(--slate) !important; }
-    #navbar.scrolled #mobile-menu a.mobile-nav-link:hover { color: var(--ink-body) !important; background: rgba(26,26,46,0.04) !important; }
-    #navbar.scrolled #mobile-menu { border-top-color: rgba(26,26,46,0.08) !important; }
+    .nav-logo { height: 92px; width: auto; display: block; transition: height 0.3s cubic-bezier(0.4,0,0.2,1); }
+    #navbar.scrolled .nav-logo { height: 82px; }
+    @media (max-width: 1023px) { .nav-logo { height: 64px; } #navbar.scrolled .nav-logo { height: 58px; } }
 
-    /* ── Nav animated underline ── */
-    .nav-link { position: relative; }
+    .nav-link {
+      position: relative; color: rgba(255,255,255,0.82); font-weight: 600; font-size: 15px;
+      transition: color 0.2s cubic-bezier(0.4,0,0.2,1);
+    }
+    .nav-link:hover { color: #fff; }
     .nav-link::after {
-      content: ''; position: absolute; bottom: -2px; left: 0;
-      width: 0; height: 2px; background: var(--glass-primary);
+      content: ''; position: absolute; bottom: -6px; left: 0;
+      width: 0; height: 2px; background: var(--accent);
       transition: width 0.25s cubic-bezier(0.4,0,0.2,1);
     }
     .nav-link:hover::after { width: 100%; }
 
-    /* ── Services dropdown (desktop) ── */
+    /* ── Nav dropdowns (Services + Locations) ── */
     .nav-dropdown { position: relative; }
-    .nav-dropdown-trigger { display: inline-flex; align-items: center; gap: 5px; }
+    .nav-dropdown-trigger { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; }
     .nav-dropdown-trigger .nav-chev { transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); }
     .nav-dropdown:hover .nav-chev,
     .nav-dropdown:focus-within .nav-chev { transform: rotate(180deg); }
     .nav-dropdown-menu {
       position: absolute; top: 100%; left: 50%;
-      margin-top: 14px; min-width: 252px; padding: 8px;
-      background: rgba(26,26,46,0.97); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255,255,255,0.08); border-radius: 14px;
-      box-shadow: 0 18px 48px rgba(0,0,0,0.34), 0 2px 8px rgba(0,0,0,0.18);
+      margin-top: 16px; min-width: 256px; padding: 8px;
+      background: rgba(20,41,77,0.98); backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255,255,255,0.09); border-radius: 14px;
+      box-shadow: 0 18px 48px rgba(8,16,34,0.44), 0 2px 8px rgba(8,16,34,0.24);
       opacity: 0; visibility: hidden; pointer-events: none;
       transform: translateX(-50%) translateY(8px);
       transition: opacity 0.22s cubic-bezier(0.4,0,0.2,1), transform 0.22s cubic-bezier(0.4,0,0.2,1);
       z-index: 60;
     }
-    .nav-dropdown-menu::before { content: ''; position: absolute; top: -14px; left: 0; right: 0; height: 14px; }
+    .nav-dropdown-menu::before { content: ''; position: absolute; top: -16px; left: 0; right: 0; height: 16px; }
     .nav-dropdown:hover .nav-dropdown-menu,
     .nav-dropdown:focus-within .nav-dropdown-menu {
       opacity: 1; visibility: visible; pointer-events: auto;
       transform: translateX(-50%) translateY(0);
     }
     .nav-dropdown-menu a {
-      display: block; padding: 10px 14px; border-radius: 9px;
+      display: block; padding: 11px 14px; border-radius: 9px;
       font-size: 14px; font-weight: 500; line-height: 1.3; white-space: nowrap;
-      color: rgba(255,255,255,0.70);
-      transition: color 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s cubic-bezier(0.4,0,0.2,1);
+      color: rgba(255,255,255,0.74);
+      transition: color 0.15s, background 0.15s;
     }
-    .nav-dropdown-menu a:hover { color: #fff; background: rgba(255,255,255,0.07); }
-    #navbar.scrolled .nav-dropdown-menu {
-      background: rgba(255,255,255,0.98); border-color: rgba(26,26,46,0.08);
-      box-shadow: 0 18px 48px rgba(26,26,46,0.14), 0 2px 8px rgba(26,26,46,0.06);
-    }
-    #navbar.scrolled .nav-dropdown-menu a { color: var(--slate); }
-    #navbar.scrolled .nav-dropdown-menu a:hover { color: var(--ink-body); background: rgba(26,26,46,0.04); }
+    .nav-dropdown-menu a:hover { color: #fff; background: rgba(255,255,255,0.08); }
+    .nav-dropdown-menu a .menu-sub { display: block; font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.45); margin-top: 1px; }
+    .nav-dropdown-menu a:hover .menu-sub { color: rgba(255,255,255,0.62); }
+    .nav-dropdown-menu--locations { min-width: 272px; }
+    .loc-group + .loc-group { border-top: 1px solid rgba(255,255,255,0.09); margin-top: 4px; padding-top: 4px; }
+    .nav-dropdown-menu a.loc-hub { font-weight: 700; color: rgba(255,255,255,0.92); }
+    .loc-sats { display: flex; flex-direction: column; margin: 2px 0 4px 14px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.14); }
+    .loc-sats a { padding: 8px 12px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.58); }
+    .loc-sats a:hover { color: #fff; background: rgba(255,255,255,0.06); }
 
-    /* ── Services dropdown (mobile) ── */
-    .mobile-services-toggle {
-      display: flex; align-items: center; justify-content: space-between; width: 100%;
-      background: none; border: none; cursor: pointer; font: inherit; text-align: left;
-      color: rgba(255,255,255,0.68);
-      transition: color 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s cubic-bezier(0.4,0,0.2,1);
-    }
-    .mobile-services-toggle:hover { color: #fff; background: rgba(255,255,255,0.06); }
-    .mobile-services-toggle .nav-chev { transition: transform 0.25s cubic-bezier(0.4,0,0.2,1); flex-shrink: 0; }
-    .mobile-services-toggle[aria-expanded="true"] .nav-chev { transform: rotate(180deg); }
-    .mobile-services-submenu {
-      display: none; flex-direction: column; gap: 2px;
-      margin: 2px 0 2px 14px; padding-left: 10px;
-      border-left: 1px solid rgba(255,255,255,0.12);
-    }
-    .mobile-services-submenu.open { display: flex; }
-    .mobile-services-submenu a {
-      padding: 9px 12px; border-radius: 8px; font-size: 14px; font-weight: 500;
-      color: rgba(255,255,255,0.58);
-      transition: color 0.15s cubic-bezier(0.4,0,0.2,1), background 0.15s cubic-bezier(0.4,0,0.2,1);
-    }
-    .mobile-services-submenu a:hover { color: #fff; background: rgba(255,255,255,0.06); }
-    #navbar.scrolled .mobile-services-toggle { color: var(--slate); }
-    #navbar.scrolled .mobile-services-toggle:hover { color: var(--ink-body); background: rgba(26,26,46,0.04); }
-    #navbar.scrolled .mobile-services-submenu { border-left-color: rgba(26,26,46,0.10); }
-    #navbar.scrolled .mobile-services-submenu a { color: var(--slate); }
-    #navbar.scrolled .mobile-services-submenu a:hover { color: var(--ink-body); background: rgba(26,26,46,0.04); }
-
-    /* ── Hero — real photo background ── */
-    .hero-bg { background: #1A1A2E; }
-    .hero-vignette {
-      background: radial-gradient(ellipse 120% 100% at 50% 50%, transparent 35%, rgba(0,0,0,0.50) 100%);
-      pointer-events: none;
-    }
-
-    /* ── Buttons ── */
+    /* ===== Buttons ===== */
     .btn-primary {
-      background: var(--ember); color: #fff;
-      font-weight: 700; border-radius: 8px; padding: 14px 28px; font-size: 15px;
-      letter-spacing: 0.01em;
-      box-shadow: 0 4px 18px rgba(230,57,70,0.30);
-      transition: transform 0.18s cubic-bezier(0.4,0,0.2,1),
-                  box-shadow 0.18s cubic-bezier(0.4,0,0.2,1),
-                  background 0.18s cubic-bezier(0.4,0,0.2,1);
-      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent); color: var(--navy);
+      font-weight: 800; border-radius: 8px; padding: 14px 26px; font-size: 15px;
+      letter-spacing: 0.01em; font-family: 'Barlow', sans-serif;
+      box-shadow: 0 4px 18px rgba(255,161,29,0.32);
+      transition: transform 0.18s cubic-bezier(0.4,0,0.2,1), box-shadow 0.18s, background 0.18s;
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
     }
-    .btn-primary:hover  { background: var(--ember-hover); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(230,57,70,0.38); }
-    .btn-primary:active { transform: translateY(0); box-shadow: 0 2px 10px rgba(230,57,70,0.22); }
-    .btn-primary:focus-visible { outline: 2px solid var(--ember); outline-offset: 3px; }
+    .btn-primary:hover  { background: var(--accent-hover); transform: translateY(-2px); box-shadow: 0 8px 26px rgba(255,161,29,0.42); }
+    .btn-primary:active { transform: translateY(0); box-shadow: 0 2px 10px rgba(255,161,29,0.26); }
+    .btn-primary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-    .trust-badge {
-      background: rgba(230,57,70,0.12); border: 1px solid rgba(230,57,70,0.28);
-      border-radius: 100px; padding: 6px 14px; font-size: 13px; font-weight: 500;
-      color: var(--glass-pale); display: inline-flex; align-items: center; gap: 6px;
+    /* Call button (on dark) — one per location, city-labeled */
+    .btn-call {
+      background: rgba(255,255,255,0.06); color: #fff;
+      font-weight: 700; border: 1.5px solid rgba(255,255,255,0.24);
+      border-radius: 8px; padding: 12px 22px; font-size: 15px;
+      transition: transform 0.18s, border-color 0.18s, background 0.18s;
+      display: inline-flex; align-items: center; gap: 10px; text-align: left;
+    }
+    .btn-call:hover { border-color: var(--accent); background: rgba(255,161,29,0.12); transform: translateY(-2px); }
+    .btn-call:active { transform: translateY(0); }
+    .btn-call:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .btn-call .call-city { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); line-height: 1.2; }
+    .btn-call .call-num  { display: block; font-family: 'Barlow', sans-serif; font-weight: 800; font-size: 16px; line-height: 1.2; letter-spacing: -0.01em; }
+
+    /* ===== Thank-you hero ===== */
+    .ty-hero {
+      position: relative; background: var(--navy-deep);
+      background-image:
+        linear-gradient(180deg, rgba(12,22,40,0.82) 0%, rgba(12,22,40,0.62) 42%, rgba(12,22,40,0.86) 100%),
+        radial-gradient(ellipse 60% 60% at 50% 34%, rgba(27,58,107,0.55) 0%, transparent 66%),
+        url("/brand_assets/hero.jpg");
+      background-size: cover; background-position: center;
+    }
+    .ty-vignette {
+      position: absolute; inset: 0; pointer-events: none; z-index: 1;
+      background: radial-gradient(ellipse 120% 100% at 50% 45%, transparent 34%, rgba(8,16,34,0.60) 100%);
+    }
+    .ty-gold-accent {
+      position: absolute; left: 0; right: 0; bottom: 0; height: 4px; z-index: 3; pointer-events: none;
+      background: linear-gradient(90deg, transparent 0%, var(--accent) 18%, var(--accent) 82%, transparent 100%); opacity: 0.9;
     }
 
-    /* ── Phone pulse ── */
-    .phone-pulse { animation: pulse-ring 2.5s cubic-bezier(0.4,0,0.6,1) infinite; }
-    @keyframes pulse-ring {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(230,57,70,0.4); }
-      50%       { box-shadow: 0 0 0 10px rgba(230,57,70,0); }
-    }
-
-    /* ── Success check badge ── */
+    /* Success check badge */
     .check-badge {
-      width: 88px; height: 88px; border-radius: 50%;
-      background: linear-gradient(135deg, rgba(230,57,70,0.22) 0%, rgba(230,57,70,0.10) 100%);
-      border: 1.5px solid rgba(230,57,70,0.45);
+      width: 92px; height: 92px; border-radius: 50%;
+      background: linear-gradient(135deg, rgba(255,161,29,0.26) 0%, rgba(255,161,29,0.10) 100%);
+      border: 1.5px solid rgba(255,161,29,0.55);
       display: flex; align-items: center; justify-content: center;
-      box-shadow: 0 0 36px rgba(230,57,70,0.28), inset 0 1px 0 rgba(255,255,255,0.10);
+      box-shadow: 0 0 42px rgba(255,161,29,0.28), inset 0 1px 0 rgba(255,255,255,0.12);
     }
 
-    .fade-up {
-      opacity: 0; transform: translateY(24px);
-      transition: opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1);
+    /* Eyebrow pill */
+    .pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 100px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #fff; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.16); }
+    .pill svg { color: var(--accent); flex-shrink: 0; }
+
+    /* ===== Mobile menu ===== */
+    #mobile-menu { display: none; background: rgba(20,41,77,0.98); backdrop-filter: blur(18px); border-top: 1px solid rgba(255,255,255,0.08); }
+    #mobile-menu.open { display: block; }
+    .mobile-nav-link { display: block; padding: 13px 8px; color: rgba(255,255,255,0.82); font-weight: 600; border-radius: 8px; transition: color 0.15s, background 0.15s; }
+    .mobile-nav-link:hover { color: #fff; background: rgba(255,255,255,0.06); }
+    .mobile-collapse-toggle {
+      display: flex; align-items: center; justify-content: space-between; width: 100%;
+      padding: 13px 8px; background: none; border: none; cursor: pointer; font: inherit; text-align: left;
+      color: rgba(255,255,255,0.82); font-weight: 600; border-radius: 8px;
     }
+    .mobile-collapse-toggle .nav-chev { transition: transform 0.25s; }
+    .mobile-collapse-toggle[aria-expanded="true"] .nav-chev { transform: rotate(180deg); }
+    .mobile-submenu { display: none; flex-direction: column; gap: 2px; margin: 0 0 6px 14px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.14); }
+    .mobile-submenu.open { display: flex; }
+    .mobile-submenu a { padding: 10px 12px; border-radius: 8px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.62); transition: color 0.15s, background 0.15s; }
+    .mobile-submenu a:hover { color: #fff; background: rgba(255,255,255,0.06); }
+    .mobile-submenu a.m-loc-hub { font-weight: 700; color: rgba(255,255,255,0.82); }
+    .m-loc-sats { display: flex; flex-direction: column; margin: 0 0 6px 12px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.12); }
+    .m-loc-sats a { padding: 8px 12px; font-size: 13px; color: rgba(255,255,255,0.55); }
+
+    /* ===== Footer ===== */
+    .footer-logo { height: 108px; width: auto; }
+    .footer-link { color: rgba(255,255,255,0.62); transition: color 0.15s; }
+    .footer-link:hover { color: #fff; }
+    .footer-heading { font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+
+    /* ===== Reveal animation ===== */
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1); }
     .fade-up.visible { opacity: 1; transform: translateY(0); }
 
-    #mobile-menu { display: none; }
-    #mobile-menu.open { display: block; }
-
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: #F3F3F6; }
-    ::-webkit-scrollbar-thumb { background: #D0D0DA; border-radius: 3px; }
-    ::-webkit-scrollbar-thumb:hover { background: var(--glass-primary); }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #EEF1F6; }
+    ::-webkit-scrollbar-thumb { background: #C3CDDD; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--navy-700); }
   </style>
 </head>
-<body class="font-body leading-body">
+<body>
 
-  <!-- ============================================================
-       STICKY NAVIGATION
-  ============================================================ -->
-  <nav id="navbar" class="py-3">
-    <div class="max-w-6xl mx-auto px-5 flex items-center justify-between">
-
-      <!-- LOGO PLACEHOLDER — replace <span> with <img> when client logo is ready -->
-      <a href="/" class="flex items-center group" aria-label="Your Business Name home">
-        <span class="nav-wordmark">Your Business Name</span>
-      </a>
-
-      <!-- Desktop Nav -->
-      <div class="hidden md:flex items-center gap-7">
-        <div class="nav-dropdown">
-          <a href="/#services" class="nav-link nav-dropdown-trigger text-sm font-medium text-slate-light hover:text-white transition-colors duration-150" aria-haspopup="true">
-            Services
-            <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="nav-dropdown-menu" role="menu" aria-label="Services">
-            <a href="/services/service-one.html" role="menuitem">Service One</a>
-            <a href="/services/service-two.html" role="menuitem">Service Two</a>
-            <a href="/services/service-three.html" role="menuitem">Service Three</a>
-            <a href="/services/service-five.html" role="menuitem">Service Five</a>
-            <a href="/services/service-four.html" role="menuitem">Service Four</a>
-            <a href="/services/service-six.html" role="menuitem">Service Six</a>
-          </div>
-        </div>
-        <!-- SHARED ZONE: Areas We Serve dropdown — do NOT modify during
-             city-page clone-and-localize pass. All city entries constant. -->
-        <div class="nav-dropdown">
-          <a href="/#service-area" class="nav-link nav-dropdown-trigger text-sm font-medium text-slate-light hover:text-white transition-colors duration-150" aria-haspopup="true">
-            Areas We Serve
-            <svg class="nav-chev" width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
-          </a>
-          <div class="nav-dropdown-menu" role="menu" aria-label="Areas We Serve">
-            <a href="/areas/city-one.html" role="menuitem">[City]</a>
-            <a href="/areas/city-two.html" role="menuitem">[City 2]</a>
-            <a href="/areas/city-three.html" role="menuitem">[City 3]</a>
-            <a href="/areas/city-four.html" role="menuitem">[City 4]</a>
-            <a href="/areas/city-five.html" role="menuitem">[City 5]</a>
-            <a href="/areas/city-six.html" role="menuitem">[City 6]</a>
-          </div>
-        </div>
-        <!-- END SHARED ZONE: Areas We Serve dropdown -->
-        <a href="/#insurance"   class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">Insurance</a>
-        <a href="/about.html" class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">About</a>
-        <a href="/#reviews"     class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">Reviews</a>
-        <a href="/#contact"     class="nav-link text-sm font-medium text-slate-light hover:text-white transition-colors duration-150">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary text-sm py-2.5 px-5 phone-pulse ml-4">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          (555) 000-0000
+  <!-- ============================= NAV (SHARED — inherited verbatim from homepage chrome) ============================= -->
+  <nav id="navbar" aria-label="Primary">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="flex items-center justify-between py-2.5">
+        <a href="/" aria-label="Texas Heatwave AC and Heating — home" class="flex items-center shrink-0">
+          <img src="/brand_assets/texasheatwave-logo-nav.png" alt="Texas Heatwave AC and Heating" class="nav-logo" />
         </a>
-      </div>
 
-      <!-- Mobile hamburger -->
-      <button id="hamburger" class="md:hidden p-2 rounded-lg border border-white/10 text-white hover:border-white/30 transition-colors duration-150" aria-label="Open menu">
-        <svg id="hamburger-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
-        </svg>
-      </button>
+        <!-- Desktop nav -->
+        <div class="hidden lg:flex items-center gap-8">
+          <!-- Services dropdown -->
+          <div class="nav-dropdown" tabindex="0">
+            <span class="nav-link nav-dropdown-trigger" role="button" aria-haspopup="true">
+              Services
+              <svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+            <div class="nav-dropdown-menu" role="menu">
+              <a href="/services/ac-repair/" role="menuitem">AC Repair</a>
+              <a href="/services/ac-installation-replacement/" role="menuitem">AC Installation &amp; Replacement</a>
+              <a href="/services/heating-repair-installation/" role="menuitem">Heating Repair &amp; Installation</a>
+              <a href="/services/hvac-maintenance-tune-ups/" role="menuitem">HVAC Maintenance &amp; Tune-Ups</a>
+              <a href="/services/emergency-hvac-service/" role="menuitem">Emergency HVAC Service</a>
+              <a href="/services/indoor-air-quality/" role="menuitem">Indoor Air Quality</a>
+            </div>
+          </div>
+
+          <!-- SHARED ZONE: Locations switcher — grouped hubs each with nested satellites. Do NOT modify during
+               satellite clone-and-localize pass. -->
+          <div class="nav-dropdown" tabindex="0">
+            <span class="nav-link nav-dropdown-trigger" role="button" aria-haspopup="true">
+              Locations
+              <svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </span>
+            <div class="nav-dropdown-menu nav-dropdown-menu--locations" role="menu">
+              <div class="loc-group">
+                <a href="/harlingen/" class="loc-hub" role="menuitem">Harlingen, TX<span class="menu-sub">(956) 536-8353 · Rio Grande Valley</span></a>
+                <div class="loc-sats">
+                  <a href="/san-benito/" role="menuitem">San Benito</a>
+                  <a href="/weslaco/" role="menuitem">Weslaco</a>
+                  <a href="/brownsville/" role="menuitem">Brownsville</a>
+                </div>
+              </div>
+              <div class="loc-group">
+                <a href="/houston/" class="loc-hub" role="menuitem">Houston, TX<span class="menu-sub">(832) 455-0157 · Greater Houston</span></a>
+                <div class="loc-sats">
+                  <a href="/katy/" role="menuitem">Katy</a>
+                  <a href="/cypress/" role="menuitem">Cypress</a>
+                  <a href="/spring/" role="menuitem">Spring</a>
+                  <a href="/the-woodlands/" role="menuitem">The Woodlands</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- /SHARED ZONE: Locations switcher -->
+
+          <a href="/about/" class="nav-link">About</a>
+          <a href="/#quote" class="btn-primary">Get a Free Quote</a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button id="hamburger" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg border" style="color:rgba(255,255,255,0.9); border-color:rgba(255,255,255,0.2);" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg id="ham-open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="17" x2="21" y2="17"></line></svg>
+          <svg id="ham-close" class="hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+        </button>
+      </div>
     </div>
 
-    <!-- Mobile Menu -->
-    <div id="mobile-menu" class="md:hidden px-5 pb-4 mt-3 border-t border-white/10">
-      <div class="flex flex-col gap-1 pt-4">
-        <button type="button" class="mobile-services-toggle py-3 px-3 rounded-lg font-medium" aria-expanded="false" aria-controls="mobile-services-submenu">
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="lg:hidden">
+      <div class="px-5 py-4 space-y-1">
+        <button class="mobile-collapse-toggle" data-target="m-services" aria-expanded="false">
           Services
-          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </button>
-        <div id="mobile-services-submenu" class="mobile-services-submenu">
-          <a href="/services/service-one.html">Service One</a>
-          <a href="/services/service-two.html">Service Two</a>
-          <a href="/services/service-three.html">Service Three</a>
-          <a href="/services/service-five.html">Service Five</a>
-          <a href="/services/service-four.html">Service Four</a>
-          <a href="/services/service-six.html">Service Six</a>
+        <div id="m-services" class="mobile-submenu">
+          <a href="/services/ac-repair/">AC Repair</a>
+          <a href="/services/ac-installation-replacement/">AC Installation &amp; Replacement</a>
+          <a href="/services/heating-repair-installation/">Heating Repair &amp; Installation</a>
+          <a href="/services/hvac-maintenance-tune-ups/">HVAC Maintenance &amp; Tune-Ups</a>
+          <a href="/services/emergency-hvac-service/">Emergency HVAC Service</a>
+          <a href="/services/indoor-air-quality/">Indoor Air Quality</a>
         </div>
-        <!-- SHARED ZONE: Areas We Serve dropdown — do NOT modify during
-             city-page clone-and-localize pass. All city entries constant. -->
-        <button type="button" class="mobile-services-toggle py-3 px-3 rounded-lg font-medium" aria-expanded="false" aria-controls="mobile-areas-submenu">
-          Areas We Serve
-          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+        <!-- SHARED ZONE: Locations switcher (mobile) — grouped hubs each with nested satellites. Do NOT modify during satellite clone pass. -->
+        <button class="mobile-collapse-toggle" data-target="m-locations" aria-expanded="false">
+          Locations
+          <svg class="nav-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </button>
-        <div id="mobile-areas-submenu" class="mobile-services-submenu">
-          <a href="/areas/city-one.html">[City]</a>
-          <a href="/areas/city-two.html">[City 2]</a>
-          <a href="/areas/city-three.html">[City 3]</a>
-          <a href="/areas/city-four.html">[City 4]</a>
-          <a href="/areas/city-five.html">[City 5]</a>
-          <a href="/areas/city-six.html">[City 6]</a>
+        <div id="m-locations" class="mobile-submenu">
+          <a href="/harlingen/" class="m-loc-hub">Harlingen, TX — (956) 536-8353</a>
+          <div class="m-loc-sats">
+            <a href="/san-benito/">San Benito</a>
+            <a href="/weslaco/">Weslaco</a>
+            <a href="/brownsville/">Brownsville</a>
+          </div>
+          <a href="/houston/" class="m-loc-hub">Houston, TX — (832) 455-0157</a>
+          <div class="m-loc-sats">
+            <a href="/katy/">Katy</a>
+            <a href="/cypress/">Cypress</a>
+            <a href="/spring/">Spring</a>
+            <a href="/the-woodlands/">The Woodlands</a>
+          </div>
         </div>
-        <!-- END SHARED ZONE: Areas We Serve dropdown -->
-        <a href="/#insurance" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Insurance</a>
-        <a href="/about.html" class="mobile-nav-link py-3 px-3 rounded-lg font-medium">About</a>
-        <a href="/#reviews"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Reviews</a>
-        <a href="/#contact"   class="mobile-nav-link py-3 px-3 rounded-lg font-medium">Contact</a>
-        <a href="tel:+15550000000" class="btn-primary mt-3 justify-center">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call (555) 000-0000
-        </a>
+        <!-- /SHARED ZONE: Locations switcher (mobile) -->
+        <a href="/about/" class="mobile-nav-link">About</a>
+        <a href="/#quote" class="btn-primary w-full mt-3">Get a Free Quote</a>
       </div>
     </div>
   </nav>
 
-  <!-- ============================================================
-       THANK YOU HERO
-  ============================================================ -->
+  <!-- ============================= THANK-YOU CONFIRMATION ============================= -->
   <main id="main-content">
-    <section class="hero-bg relative min-h-screen flex items-center justify-center overflow-hidden text-center" style="padding-top: clamp(112px, 16vw, 152px); padding-bottom: clamp(72px, 10vw, 112px);" aria-label="Thank you — request received">
+    <section class="ty-hero min-h-screen flex items-center justify-center text-center" aria-label="Request received — thank you">
+      <div class="ty-vignette"></div>
+      <div class="relative z-[2] w-full max-w-[680px] mx-auto px-5 lg:px-8 pt-32 pb-24 lg:pt-40 lg:pb-28 fade-up flex flex-col items-center">
 
-      <!-- Hero background photo -->
-      <img
-        src="/brand_assets/Hero_background.jpg"
-        alt="Open road in the [Region] — Your Business Name serves [City] and the [Region]"
-        aria-hidden="true"
-        style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; z-index: 0;"
-      />
-
-      <!-- Dark overlay -->
-      <div style="position: absolute; inset: 0; z-index: 1; background:
-        linear-gradient(180deg, rgba(15,15,26,0.80) 0%, rgba(15,15,26,0.55) 45%, rgba(15,15,26,0.82) 100%),
-        radial-gradient(ellipse 70% 80% at 50% 40%, rgba(26,26,46,0.30) 0%, transparent 65%);
-      "></div>
-
-      <!-- Edge vignette -->
-      <div class="hero-vignette absolute inset-0 z-[2]"></div>
-
-      <div class="relative z-10 max-w-2xl mx-auto px-5 fade-up flex flex-col items-center">
-
-        <!-- Success check badge -->
+        <!-- Success badge -->
         <div class="check-badge mb-7">
-          <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="var(--ember)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
         </div>
 
-        <!-- Eyebrow -->
-        <span class="trust-badge mb-6">
-          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+        <span class="pill mb-6">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
           Request Received
         </span>
 
-        <h1 class="font-display text-white mb-5" style="font-size: clamp(2.4rem, 6vw, 3.6rem); letter-spacing: -0.03em; line-height: 1.06; font-weight: 800; text-shadow: 0 2px 24px rgba(0,0,0,0.45);">
-          We Got Your Request!
+        <h1 class="font-display font-800 text-white leading-[1.05] tracking-tight text-[2.4rem] sm:text-5xl mb-5" style="text-shadow:0 2px 24px rgba(0,0,0,0.45);">
+          We got your request!
         </h1>
 
-        <p class="mb-9" style="color: rgba(255,255,255,0.88); font-size: clamp(1rem, 2.2vw, 1.15rem); line-height: 1.72; text-shadow: 0 1px 8px rgba(0,0,0,0.35);">
-          Thanks for reaching out to Your Business Name. Our team will be in touch shortly to confirm your details and get you on the schedule — most jobs are handled the same day. Need something handled right now and can't wait? Give us a call and we'll take care of you.
+        <p class="text-lg text-white/85 leading-body mb-10 max-w-[560px]" style="text-shadow:0 1px 8px rgba(0,0,0,0.35);">
+          Thanks for reaching out to Texas Heatwave AC and Heating. One of our team will be in touch shortly to confirm your details and get you taken care of. Need us sooner? Give your nearest location a call — we're happy to help.
         </p>
 
-        <!-- Single CTA -->
-        <a href="tel:+15550000000" class="btn-primary text-base px-8 py-4 phone-pulse">
-          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          Call Now — (555) 000-0000
-        </a>
-
-        <p class="mt-7 text-sm" style="color: rgba(255,255,255,0.62);">
-          Trusted Local Home Services — serving [City] &amp; the [Region].
-        </p>
-      </div>
-
-      <!-- Ember accent bridge -->
-      <div class="absolute bottom-0 left-0 right-0 z-20" style="height: 4px; background: linear-gradient(90deg, transparent 0%, var(--ember) 18%, var(--ember) 82%, transparent 100%); opacity: 0.90;"></div>
-    </section>
-  </main>
-
-  <!-- ============================================================
-       FOOTER
-  ============================================================ -->
-  <footer class="dark-section pt-16 pb-8 border-t" style="border-color: rgba(255,255,255,0.08);" aria-label="Footer">
-    <div class="max-w-6xl mx-auto px-5">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
-
-        <!-- Brand -->
-        <div class="col-span-2 md:col-span-1">
-          <!-- LOGO PLACEHOLDER — replace <span> with <img> when client logo is ready -->
-          <a href="/" class="flex items-center mb-2" aria-label="Your Business Name home">
-            <span class="footer-wordmark">Your Business Name</span>
-          </a>
-          <p style="font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--ember); margin-bottom: 14px; opacity: 0.85;">Trusted Local Home Services</p>
-          <p class="text-slate-light text-sm mb-5" style="line-height: 1.7;">Professional home services you can count on — serving [City] and the surrounding [Region].</p>
-          <div class="space-y-2">
-            <a href="tel:+15550000000" class="flex items-center gap-2 text-white text-sm font-medium hover:opacity-80 transition-opacity duration-150">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.62 3.38 2 2 0 0 1 3.59 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.56a16 16 0 0 0 6.54 6.54l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-              (555) 000-0000
+        <!-- Direct-call options (supporting) -->
+        <div class="w-full mb-9">
+          <p class="text-white/60 text-sm font-semibold uppercase tracking-widest mb-4">Prefer to call us directly?</p>
+          <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <a href="tel:+19565368353" class="btn-call">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span><span class="call-city">Call Harlingen</span><span class="call-num">(956) 536-8353</span></span>
             </a>
-            <a href="mailto:hello@yourbusiness.com" class="flex items-center gap-2 text-slate-light text-sm hover:text-white transition-colors duration-150">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--glass-light)" stroke-width="2.2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-              hello@yourbusiness.com
+            <a href="tel:+18324550157" class="btn-call">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.98.36 1.93.7 2.83a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.24-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.83.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <span><span class="call-city">Call Houston</span><span class="call-num">(832) 455-0157</span></span>
             </a>
           </div>
         </div>
 
-        <!-- Services -->
-        <div>
-          <h2 class="font-display font-700 text-white text-sm uppercase tracking-widest mb-4">Services</h2>
-          <ul class="space-y-2.5">
-            <li><a href="/services/service-two.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Two</a></li>
-            <li><a href="/services/service-one.html"       class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service One</a></li>
-            <li><a href="/services/service-three.html"        class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Three</a></li>
-            <li><a href="/services/service-four.html"    class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Four</a></li>
-            <li><a href="/services/service-five.html"           class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Five</a></li>
-            <li><a href="/services/service-six.html"  class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Six</a></li>
-          </ul>
+        <!-- Single primary CTA — back to homepage -->
+        <a href="/" class="btn-primary text-base px-8 py-4">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+          Back to Home
+        </a>
+
+        <p class="mt-8 text-white/55 text-sm">
+          Family-owned &amp; operated · Serving Harlingen &amp; Houston, TX
+        </p>
+      </div>
+      <div class="ty-gold-accent"></div>
+    </section>
+  </main>
+
+  <!-- ============================= FOOTER (SHARED — brand-canonical chrome, full satellite list for BOTH clusters) ============================= -->
+  <footer class="dark-section text-white pt-20 pb-10" style="background:linear-gradient(180deg, #14294D 0%, #0F2140 100%);">
+    <div class="max-w-[1240px] mx-auto px-5 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-8 pb-14 border-b border-white/10">
+        <!-- Brand -->
+        <div class="lg:col-span-4">
+          <img src="/brand_assets/texasheatwave-logo-footer.png" alt="Texas Heatwave AC and Heating" class="footer-logo mb-5" />
+          <p class="text-white/70 leading-body mb-5 max-w-[320px]">Family-owned AC and heating experts serving Harlingen, Houston, and the communities in between with honest, reliable HVAC service.</p>
+          <p class="text-white/55 text-sm leading-relaxed">Fully licensed &amp; insured<br />Certified by the state of Texas · TDLR TACLA 132429E</p>
         </div>
 
-        <!-- Company -->
-        <div>
-          <h2 class="font-display font-700 text-white text-sm uppercase tracking-widest mb-4">Company</h2>
-          <ul class="space-y-2.5">
-            <li><a href="/#why-us"       class="text-slate-light text-sm hover:text-white transition-colors duration-150">About Us</a></li>
-            <li><a href="/#reviews"      class="text-slate-light text-sm hover:text-white transition-colors duration-150">Reviews</a></li>
-            <li><a href="/#insurance"    class="text-slate-light text-sm hover:text-white transition-colors duration-150">Insurance Partners</a></li>
-            <li><a href="/#service-area" class="text-slate-light text-sm hover:text-white transition-colors duration-150">Service Areas</a></li>
-            <li><a href="/#contact"      class="text-slate-light text-sm hover:text-white transition-colors duration-150">Contact</a></li>
-            <li><a href="#"              class="text-slate-light text-sm hover:text-white transition-colors duration-150">Privacy Policy</a></li>
-          </ul>
+        <!-- Locations -->
+        <div class="lg:col-span-4">
+          <p class="footer-heading mb-5">Our Locations</p>
+          <div class="grid sm:grid-cols-2 gap-8">
+            <div>
+              <p class="font-display font-700 text-white text-lg mb-2">Harlingen</p>
+              <p class="text-white/65 text-sm leading-relaxed mb-2">3713 Fugaz Dr<br />Harlingen, TX 78550</p>
+              <a href="tel:+19565368353" class="footer-link font-semibold">(956) 536-8353</a>
+            </div>
+            <div>
+              <p class="font-display font-700 text-white text-lg mb-2">Houston</p>
+              <p class="text-white/65 text-sm leading-relaxed mb-2">18603 Oak Breeze Dr<br />Houston, TX 77084</p>
+              <a href="tel:+18324550157" class="footer-link font-semibold">(832) 455-0157</a>
+            </div>
+          </div>
+          <div class="mt-6 pt-6 border-t border-white/10 space-y-1.5 text-sm">
+            <p class="text-white/65"><a href="mailto:texasheatwaveac@gmail.com" class="footer-link">texasheatwaveac@gmail.com</a></p>
+            <p class="text-white/65">Mon–Sat 8:00 AM – 6:00 PM · Sun closed</p>
+          </div>
         </div>
 
-        <!-- Service Area -->
-        <div>
-          <h2 class="font-display font-700 text-white text-sm uppercase tracking-widest mb-4">Areas We Serve</h2>
-          <ul class="space-y-2.5">
-            <li><a href="/areas/city-one.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City]</a></li>
-            <li><a href="/areas/city-two.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 2]</a></li>
-            <li><a href="/areas/city-three.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 3]</a></li>
-            <li><a href="/areas/city-four.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 4]</a></li>
-            <li><a href="/areas/city-five.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 5]</a></li>
-            <li><a href="/areas/city-six.html" class="text-slate-light text-sm hover:text-white transition-colors duration-150">[City 6]</a></li>
-          </ul>
+        <!-- Services + Areas -->
+        <div class="lg:col-span-4 grid sm:grid-cols-2 gap-8">
+          <div>
+            <p class="footer-heading mb-5">Services</p>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="/services/ac-repair/" class="footer-link">AC Repair</a></li>
+              <li><a href="/services/ac-installation-replacement/" class="footer-link">AC Installation &amp; Replacement</a></li>
+              <li><a href="/services/heating-repair-installation/" class="footer-link">Heating Repair &amp; Installation</a></li>
+              <li><a href="/services/hvac-maintenance-tune-ups/" class="footer-link">HVAC Maintenance &amp; Tune-Ups</a></li>
+              <li><a href="/services/emergency-hvac-service/" class="footer-link">Emergency HVAC Service</a></li>
+              <li><a href="/services/indoor-air-quality/" class="footer-link">Indoor Air Quality</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="footer-heading mb-5">Areas We Serve</p>
+            <ul class="space-y-2.5 text-sm">
+              <li><a href="/harlingen/" class="footer-link">Harlingen</a></li>
+              <li><a href="/san-benito/" class="footer-link">San Benito</a></li>
+              <li><a href="/weslaco/" class="footer-link">Weslaco</a></li>
+              <li><a href="/brownsville/" class="footer-link">Brownsville</a></li>
+              <li><a href="/houston/" class="footer-link">Houston</a></li>
+              <li><a href="/katy/" class="footer-link">Katy</a></li>
+              <li><a href="/cypress/" class="footer-link">Cypress</a></li>
+              <li><a href="/spring/" class="footer-link">Spring</a></li>
+              <li><a href="/the-woodlands/" class="footer-link">The Woodlands</a></li>
+            </ul>
+          </div>
         </div>
-
       </div>
 
-      <div class="divider mb-6"></div>
-
-      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
-        <p class="text-slate-light text-xs text-center sm:text-left">
-          © 2026 Your Business Name. All rights reserved. Serving [City] &amp; the [Region], TX.
-        </p>
-        <div class="flex items-center gap-4">
-          <a href="#" class="text-xs text-slate-light hover:text-white transition-colors duration-150">Privacy Policy</a>
-          <span style="color: rgba(255,255,255,0.20);">·</span>
-          <a href="#" class="text-xs text-slate-light hover:text-white transition-colors duration-150">Terms</a>
-        </div>
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-white/50">
+        <p>&copy; <span id="year">2026</span> Texas Heatwave AC and Heating. All rights reserved.</p>
+        <p><a href="/about/" class="footer-link">About</a> <span class="mx-2 text-white/20">·</span> Family-owned &amp; operated in Texas</p>
       </div>
     </div>
   </footer>
 
+  <!-- ===== Scripts (SHARED — inherited verbatim from homepage; no JSON-LD on this page) ===== -->
   <script>
-    /* ── Sticky nav scrolled state ── */
+    // Nav scroll state
     const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-      navbar.classList.toggle('scrolled', window.scrollY > 10);
-    }, { passive: true });
+    const onScroll = () => navbar.classList.toggle('scrolled', window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
 
-    /* ── Mobile hamburger toggle ── */
+    // Mobile menu
     const hamburger = document.getElementById('hamburger');
     const mobileMenu = document.getElementById('mobile-menu');
+    const hamOpen = document.getElementById('ham-open');
+    const hamClose = document.getElementById('ham-close');
     hamburger.addEventListener('click', () => {
       const open = mobileMenu.classList.toggle('open');
-      hamburger.setAttribute('aria-expanded', open);
-    });
-    document.querySelectorAll('.mobile-nav-link').forEach(link => {
-      link.addEventListener('click', () => mobileMenu.classList.remove('open'));
-    });
-
-    document.querySelectorAll('.mobile-services-toggle').forEach(toggle => {
-      const submenu = document.getElementById(toggle.getAttribute('aria-controls'));
-      if (submenu) {
-        toggle.addEventListener('click', () => {
-          const open = submenu.classList.toggle('open');
-          toggle.setAttribute('aria-expanded', open);
-        });
-      }
+      hamburger.setAttribute('aria-expanded', String(open));
+      hamOpen.classList.toggle('hidden', open);
+      hamClose.classList.toggle('hidden', !open);
     });
 
-    /* ── Reveal hero content ── */
-    document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
+    // Mobile collapsible submenus
+    document.querySelectorAll('.mobile-collapse-toggle').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = document.getElementById(btn.dataset.target);
+        const open = target.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+    });
+
+    // Close mobile menu on link tap
+    mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      hamOpen.classList.remove('hidden');
+      hamClose.classList.add('hidden');
+    }));
+
+    // Reveal
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
   </script>
 
-  <!-- GHL EXTERNAL TRACKING SCRIPT GOES HERE -->
-
+<script src="https://widgets.leadconnectorhq.com/loader.js"
+  data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+  data-widget-id="6a43e3a4a69af76b1f230eb6"></script>
 </body>
 </html>
