@@ -172,6 +172,13 @@
     .nav-dropdown-menu a:hover { color: #fff; background: rgba(255,255,255,0.08); }
     .nav-dropdown-menu a .menu-sub { display: block; font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.45); margin-top: 1px; }
     .nav-dropdown-menu a:hover .menu-sub { color: rgba(255,255,255,0.62); }
+    /* Locations dropdown — grouped hub + nested satellites (SHARED structure; Houston clone leads with its own group) */
+    .nav-dropdown-menu--locations { min-width: 272px; }
+    .loc-group + .loc-group { border-top: 1px solid rgba(255,255,255,0.09); margin-top: 4px; padding-top: 4px; }
+    .nav-dropdown-menu a.loc-hub { font-weight: 700; color: rgba(255,255,255,0.92); }
+    .loc-sats { display: flex; flex-direction: column; margin: 2px 0 4px 14px; padding-left: 10px; border-left: 1px solid rgba(255,255,255,0.14); }
+    .loc-sats a { padding: 8px 12px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.58); }
+    .loc-sats a:hover { color: #fff; background: rgba(255,255,255,0.06); }
 
     /* ===== Buttons ===== */
     .btn-primary {
@@ -527,15 +534,32 @@
             </div>
           </div>
 
-          <!-- SHARED ZONE: Locations switcher — do NOT modify during satellite clone-and-localize pass -->
+          <!-- SHARED ZONE: Locations switcher — grouped hubs each with nested satellites. Do NOT modify during
+               satellite clone-and-localize pass. Houston-hub clone is a mechanical swap: identical grouped
+               structure, Houston group simply leads. -->
           <div class="nav-dropdown" tabindex="0">
             <span class="nav-link nav-dropdown-trigger" role="button" aria-haspopup="true">
               Locations
               <svg class="nav-chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </span>
-            <div class="nav-dropdown-menu" role="menu">
-              <a href="/harlingen/" role="menuitem">Harlingen, TX<span class="menu-sub">(956) 536-8353 · Rio Grande Valley</span></a>
-              <a href="/houston/" role="menuitem">Houston, TX<span class="menu-sub">(832) 455-0157 · Greater Houston</span></a>
+            <div class="nav-dropdown-menu nav-dropdown-menu--locations" role="menu">
+              <div class="loc-group">
+                <a href="/harlingen/" class="loc-hub" role="menuitem">Harlingen, TX<span class="menu-sub">(956) 536-8353 · Rio Grande Valley</span></a>
+                <div class="loc-sats">
+                  <a href="/san-benito/" role="menuitem">San Benito</a>
+                  <a href="/weslaco/" role="menuitem">Weslaco</a>
+                  <a href="/brownsville/" role="menuitem">Brownsville</a>
+                </div>
+              </div>
+              <div class="loc-group">
+                <a href="/houston/" class="loc-hub" role="menuitem">Houston, TX<span class="menu-sub">(832) 455-0157 · Greater Houston</span></a>
+                <div class="loc-sats">
+                  <a href="/katy/" role="menuitem">Katy</a>
+                  <a href="/cypress/" role="menuitem">Cypress</a>
+                  <a href="/spring/" role="menuitem">Spring</a>
+                  <a href="/the-woodlands/" role="menuitem">The Woodlands</a>
+                </div>
+              </div>
             </div>
           </div>
           <!-- /SHARED ZONE: Locations switcher -->
